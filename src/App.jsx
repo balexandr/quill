@@ -74,7 +74,9 @@ export default function App() {
       // Tandem. The RPC no-ops if it isn't a personal best or top 10.
       getCurrentUser().then((user) => {
         if (!user) return;
-        submitAllTimeScore('quill', toLeaderboardScore(elapsedSeconds))
+        // All-time mixes 5x5 and 6x6 days, so the row shows which grid it was.
+        const s = toLeaderboardScore(elapsedSeconds);
+        submitAllTimeScore('quill', { ...s, scoreDisplay: `${s.scoreDisplay} · ${puzzle.size}x${puzzle.size}` })
           .then((result) => {
             if (result.error) { console.error('submitAllTimeScore failed:', result.error); return; }
             if (result.accepted) setAllTimeRank(result.rank);
