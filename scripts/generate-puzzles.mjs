@@ -1,70 +1,46 @@
-// Offline puzzle generator for Sprout.
+// Offline puzzle generator for Quill (daily mini crossword).
 //
-// Each puzzle is a small crossword built by randomized backtracking: place a
-// seed word, then repeatedly attach perpendicular crossing words from the
-// dictionary at compatible letters, respecting standard crossword adjacency
-// rules (no accidental parallel word collisions — there are no black squares
-// here, so this rule is what keeps the shape legible). The client doesn't
-// see this algorithm at all — it only ever loads the resolved
-// src/data/puzzles.json this script writes.
-import { readFileSync, writeFileSync } from 'fs';
+// Per day: take the next unused category from themes.json (mini list for
+// Sun-Fri 5x5, big list for Saturday 6x6), pick a black-square pattern, mark
+// 2-3 slots as theme slots (their options = that theme's answers), then fill
+// the whole grid from fill-words.json by constraint propagation with
+// cross-day cooldowns. Append-only: existing dates in
+// src/data/puzzles.json are never touched.
+//
+//   node scripts/generate-puzzles.mjs --to=2028-03-31 [--dry] [--progress]
+import { readFileSync, writeFileSync, existsSync, readdirSync } from 'fs';
 import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
+const OUT = join(__dirname, '../src/data/puzzles.json');
+const FIRST_DAY = '2026-12-03';
 
-// NOTE: this EPOCH must stay in sync with src/hooks/useGameState.js — that
-// file computes puzzleNumber from the same constant at runtime. Changing
-// one without the other breaks puzzle numbering (bit us once on `pathways`).
-const EPOCH = '2026-08-03';
-const NUM_DAYS = 180;
+const FILL_REST = 21;   // days before a fill word may reappear
+const THEME_REST = 60;  // days before a theme answer may reappear
 
-const MAX_SPAN = 10; // hard cap on bounding box width/height
+const args = Object.fromEntries(process.argv.slice(2).map((a) => {
+  const [k, v] = a.replace(/^--/, '').split('=');
+  return [k, v ?? true];
+}));
+const TO = args.to || '2028-03-31';
+const THEMES_DIR = join(__dirname, 'themes');
 
-// Minimum days before a word can be reused across the whole run — without
-// this, short common-letter words (ANTS, EGGS, TOFU...) get picked far more
-// often than others since they match nearly every crossing opportunity,
-// and can land on back-to-back or even the same-week days.
-const COOLDOWN_DAYS = 28;
-
-// Difficulty climbs Monday -> Sunday, resets Monday, same weekly cadence
-// established on the `pathways` sibling game.
-const WEEKLY_DIFFICULTY = [
-  { wordCount: 6, minLen: 3, maxLen: 6 },  // Monday
-  { wordCount: 7, minLen: 3, maxLen: 6 },  // Tuesday
-  { wordCount: 8, minLen: 3, maxLen: 7 },  // Wednesday
-  { wordCount: 8, minLen: 4, maxLen: 7 },  // Thursday
-  { wordCount: 9, minLen: 4, maxLen: 7 },  // Friday
-  { wordCount: 10, minLen: 4, maxLen: 8 }, // Saturday
-  { wordCount: 11, minLen: 4, maxLen: 8 }, // Sunday
-];
-
-function difficultyForDate(dateKey) {
-  const utcDay = new Date(`${dateKey}T00:00:00Z`).getUTCDay(); // Sun=0..Sat=6
-  const mondayIndexed = (utcDay + 6) % 7; // Mon=0..Sun=6
-  return WEEKLY_DIFFICULTY[mondayIndexed];
-}
-
-// djb2 string hash -> uint32 seed
+// ---------- utils ----------
 function hashSeed(str) {
   let h = 5381;
-  for (let i = 0; i < str.length; i++) {
-    h = ((h << 5) + h + str.charCodeAt(i)) >>> 0;
-  }
+  for (let i = 0; i < str.length; i++) h = ((h << 5) + h + str.charCodeAt(i)) >>> 0;
   return h >>> 0;
 }
-
-// mulberry32 PRNG
 function mulberry32(seed) {
   let a = seed;
-  return function () {
+  return () => {
     a |= 0; a = (a + 0x6D2B79F5) | 0;
     let t = Math.imul(a ^ (a >>> 15), 1 | a);
     t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
 }
-
 function shuffle(arr, rng) {
   const out = arr.slice();
   for (let i = out.length - 1; i > 0; i--) {
@@ -73,276 +49,470 @@ function shuffle(arr, rng) {
   }
   return out;
 }
+const addDays = (key, n) => {
+  const d = new Date(`${key}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+};
+const dayNum = (key) => Math.round(new Date(`${key}T00:00:00Z`) / 86400000);
+const isSaturday = (key) => new Date(`${key}T00:00:00Z`).getUTCDay() === 6;
 
-function pick(arr, rng) {
-  return arr[Math.floor(rng() * arr.length)];
-}
-
-// ── Dictionary ──────────────────────────────────────────────────────────
-// Each puzzle now draws its whole word list from a single category (e.g.
-// "Down on the Farm") instead of pulling unrelated words from one global
-// pool — the category name is shown to players at the top of the board, so
-// a day's words need to actually hold together as a theme.
-function buildCategoryIndex(entries) {
-  const byLength = new Map();
-  const letterIndex = new Map(); // letter -> entries containing it
-
-  for (const entry of entries) {
-    const len = entry.word.length;
-    if (!byLength.has(len)) byLength.set(len, []);
-    byLength.get(len).push(entry);
-
-    const seenLetters = new Set(entry.word);
-    for (const letter of seenLetters) {
-      if (!letterIndex.has(letter)) letterIndex.set(letter, []);
-      letterIndex.get(letter).push(entry);
+// ---------- patterns ----------
+// Slots of a block pattern (Set of "r,c"). Returns null if any white run < 3
+// or the white cells aren't connected.
+function slotsFor(n, blocks) {
+  const white = (r, c) => r >= 0 && c >= 0 && r < n && c < n && !blocks.has(`${r},${c}`);
+  const slots = [];
+  for (const dir of ['across', 'down']) {
+    for (let a = 0; a < n; a++) {
+      let b = 0;
+      while (b < n) {
+        const [r, c] = dir === 'across' ? [a, b] : [b, a];
+        if (!white(r, c)) { b++; continue; }
+        let len = 0;
+        while (b + len < n && (dir === 'across' ? white(a, b + len) : white(b + len, a))) len++;
+        if (len < 3) return null;
+        slots.push({ direction: dir, row: r, col: c, length: len });
+        b += len;
+      }
     }
   }
-
-  return { entries, byLength, letterIndex };
-}
-
-function loadDictionary() {
-  const raw = JSON.parse(readFileSync(join(__dirname, 'dictionary.json'), 'utf8'));
-  const byCategory = new Map(); // category name -> { entries, byLength, letterIndex }
-
-  for (const e of raw) {
-    const entry = { word: e.word.toUpperCase(), clue: e.clue };
-    if (!byCategory.has(e.category)) byCategory.set(e.category, []);
-    byCategory.get(e.category).push(entry);
-  }
-
-  const categories = [...byCategory.keys()];
-  const indexByCategory = new Map();
-  for (const [cat, entries] of byCategory) indexByCategory.set(cat, buildCategoryIndex(entries));
-
-  return { categories, indexByCategory };
-}
-
-// ── Grid helpers ────────────────────────────────────────────────────────
-function key(r, c) { return `${r},${c}`; }
-
-function cellsFor(direction, row, col, length) {
+  // connectivity
   const cells = [];
-  for (let k = 0; k < length; k++) {
-    cells.push(direction === 'across' ? [row, col + k, k] : [row + k, col, k]);
-  }
-  return cells;
-}
-
-// Validate placing `word` (direction/row/col/length) into the grid, crossing
-// the existing letter at (crossR, crossC) via the word's own index `j`.
-// Returns the placement's cell list + updated bbox on success, or null.
-function tryPlace({ word, direction, row, col, length, j }, occupied, bbox) {
-  const cells = cellsFor(direction, row, col, length);
-
-  let { minR, maxR, minC, maxC } = bbox;
-  for (const [r, c] of cells) {
-    minR = Math.min(minR, r); maxR = Math.max(maxR, r);
-    minC = Math.min(minC, c); maxC = Math.max(maxC, c);
-  }
-  if (maxR - minR + 1 > MAX_SPAN || maxC - minC + 1 > MAX_SPAN) return null;
-
-  // Cells immediately beyond each end (along the word's own axis) must be
-  // empty — prevents silently extending an existing word.
-  const before = direction === 'across' ? key(row, col - 1) : key(row - 1, col);
-  const after = direction === 'across' ? key(row, col + length) : key(row + length, col);
-  if (occupied.has(before) || occupied.has(after)) return null;
-
-  for (const [r, c, k] of cells) {
-    const cellKey = key(r, c);
-    if (k === j) {
-      // The one legitimate crossing cell — must already hold this exact
-      // letter (it's occupied by the word we're crossing). No adjacency
-      // check here: the cells alongside it *are* that word's own cells.
-      const existing = occupied.get(cellKey);
-      if (existing !== undefined && existing !== word[k]) return null;
-      continue;
+  for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (white(r, c)) cells.push(`${r},${c}`);
+  const seen = new Set([cells[0]]);
+  const q = [cells[0]];
+  while (q.length) {
+    const [r, c] = q.pop().split(',').map(Number);
+    for (const [dr, dc] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
+      const k = `${r + dr},${c + dc}`;
+      if (white(r + dr, c + dc) && !seen.has(k)) { seen.add(k); q.push(k); }
     }
-    if (occupied.has(cellKey)) return null; // must be empty
-    // Black-square-free adjacency rule: the cells alongside this one
-    // (perpendicular to the word's own axis) must also be empty, or two
-    // parallel words could run touching with no gap between them.
-    const [n1, n2] = direction === 'across'
-      ? [key(r - 1, c), key(r + 1, c)]
-      : [key(r, c - 1), key(r, c + 1)];
-    if (occupied.has(n1) || occupied.has(n2)) return null;
   }
-
-  return { cells, bbox: { minR, maxR, minC, maxC } };
+  if (seen.size !== cells.length) return null;
+  return slots;
 }
 
-function commit(placed, occupied, cells, word) {
-  for (const [r, c, k] of cells) occupied.set(key(r, c), word[k]);
-}
-
-// ── Puzzle generation for one date ─────────────────────────────────────
-function generatePuzzle(dateKey, dict, dayIndex, lastUsedDay) {
-  const { wordCount, minLen, maxLen } = difficultyForDate(dateKey);
-  const rng = mulberry32(hashSeed(dateKey));
-
-  const lengthsInRange = [];
-  for (let l = minLen; l <= maxLen; l++) if (dict.byLength.has(l)) lengthsInRange.push(l);
-
-  const maxAttempts = 60;
-  const stepBudget = 4000;
-
-  const isOnCooldown = (word) => {
-    const last = lastUsedDay.get(word);
-    return last !== undefined && dayIndex - last < COOLDOWN_DAYS;
+function buildPatterns(n, maxBlocks) {
+  const orbits = [];
+  const done = new Set();
+  for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) {
+    const k = `${r},${c}`;
+    if (done.has(k)) continue;
+    const m = `${n - 1 - r},${n - 1 - c}`;
+    done.add(k); done.add(m);
+    orbits.push(k === m ? [k] : [k, m]);
+  }
+  const out = [];
+  const rec = (i, chosen, count) => {
+    if (i === orbits.length) {
+      const blocks = new Set(chosen.flat());
+      const slots = slotsFor(n, blocks);
+      if (slots) out.push({ n, blocks: [...blocks], slots });
+      return;
+    }
+    rec(i + 1, chosen, count);
+    const o = orbits[i];
+    if (count + o.length <= maxBlocks) rec(i + 1, [...chosen, o], count + o.length);
   };
+  rec(0, [], 0);
+  return out;
+}
 
-  for (let attempt = 0; attempt < maxAttempts; attempt++) {
-    const placed = [];
-    const occupied = new Map();
-    const usedWords = new Set();
-    const frontier = []; // { word, direction, row, col, length, ownIndex }
-    let steps = 0;
+// Any (not just symmetric) block layout for small grids: enumerate every
+// subset of up to maxBlocks cells. Keeps layouts where no full row/column is
+// black and the white area is connected with runs >= 3.
+function buildFreePatterns(n, maxBlocks) {
+  const cells = [];
+  for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) cells.push(`${r},${c}`);
+  const out = [];
+  const rec = (start, chosen) => {
+    const slots = slotsFor(n, new Set(chosen));
+    if (slots) out.push({ n, blocks: [...chosen], slots });
+    if (chosen.length === maxBlocks) return;
+    for (let i = start; i < cells.length; i++) rec(i + 1, [...chosen, cells[i]]);
+  };
+  rec(0, []);
+  return out;
+}
 
-    // Seed: bias toward the longer half of the day's range for a good
-    // starting crossing surface.
-    const seedLenPool = lengthsInRange.filter((l) => l >= Math.ceil((minLen + maxLen) / 2));
-    const seedLen = pick(seedLenPool.length ? seedLenPool : lengthsInRange, rng);
-    const seedCandidates = dict.byLength.get(seedLen) || [];
-    if (!seedCandidates.length) continue;
-    const availableSeedCandidates = seedCandidates.filter((e) => !isOnCooldown(e.word));
-    const seedEntry = pick(availableSeedCandidates.length ? availableSeedCandidates : seedCandidates, rng);
-
-    const seed = {
-      id: 'w0', answer: seedEntry.word, clue: seedEntry.clue,
-      direction: 'across', row: 0, col: 0, length: seedEntry.word.length,
-    };
-    for (const [r, c, k] of cellsFor('across', 0, 0, seed.length)) occupied.set(key(r, c), seed.answer[k]);
-    placed.push(seed);
-    usedWords.add(seed.answer);
-    for (let i = 0; i < seed.length; i++) frontier.push({ parent: seed, index: i });
-
-    let bbox = { minR: 0, maxR: 0, minC: 0, maxC: seed.length - 1 };
-    let failed = false;
-
-    while (placed.length < wordCount) {
-      if (frontier.length === 0) { failed = true; break; }
-      if (++steps > stepBudget) { failed = true; break; }
-
-      const pickIdx = Math.floor(rng() * frontier.length);
-      const { parent, index } = frontier[pickIdx];
-      frontier.splice(pickIdx, 1);
-
-      const letter = parent.answer[index];
-      const crossR = parent.direction === 'across' ? parent.row : parent.row + index;
-      const crossC = parent.direction === 'across' ? parent.col + index : parent.col;
-      const newDirection = parent.direction === 'across' ? 'down' : 'across';
-
-      const candidates = shuffle(
-        (dict.letterIndex.get(letter) || []).filter(
-          (e) => !usedWords.has(e.word) && !isOnCooldown(e.word) && e.word.length >= minLen && e.word.length <= maxLen
-        ),
-        rng
-      );
-
-      let placedThisRound = false;
-      for (const candidate of candidates) {
-        const matchIndices = [];
-        for (let k = 0; k < candidate.word.length; k++) if (candidate.word[k] === letter) matchIndices.push(k);
-        const shuffledIndices = shuffle(matchIndices, rng);
-
-        for (const j of shuffledIndices) {
-          const row = newDirection === 'across' ? crossR : crossR - j;
-          const col = newDirection === 'across' ? crossC - j : crossC;
-          const result = tryPlace(
-            { word: candidate.word, direction: newDirection, row, col, length: candidate.word.length, j },
-            occupied, bbox
-          );
-          if (!result) continue;
-
-          commit(placed, occupied, result.cells, candidate.word);
-          bbox = result.bbox;
-          const newWord = {
-            id: `w${placed.length}`, answer: candidate.word, clue: candidate.clue,
-            direction: newDirection, row, col, length: candidate.word.length,
-          };
-          placed.push(newWord);
-          usedWords.add(candidate.word);
-          for (let k = 0; k < newWord.length; k++) if (k !== j) frontier.push({ parent: newWord, index: k });
-          placedThisRound = true;
-          break;
-        }
-        if (placedThisRound) break;
-      }
-      // If nothing validated for this frontier point, it's simply discarded
-      // (already spliced out above) — loop continues with the next point.
+// Random block layouts for bigger grids, where full enumeration is too big.
+// Seed a few blocks (biased to edges), then repair: any white run shorter
+// than 3 gets blacked out, repeated until the layout is legal.
+function shortRunCells(n, blocks) {
+  const bad = [];
+  const white = (r, c) => !blocks.has(`${r},${c}`);
+  for (const dir of [0, 1]) for (let a = 0; a < n; a++) {
+    let b = 0;
+    while (b < n) {
+      const [r, c] = dir ? [b, a] : [a, b];
+      if (!white(r, c)) { b++; continue; }
+      let len = 0;
+      while (b + len < n && (dir ? white(b + len, a) : white(a, b + len))) len++;
+      if (len < 3) for (let k = 0; k < len; k++) bad.push(dir ? `${b + k},${a}` : `${a},${b + k}`);
+      b += len;
     }
-
-    if (failed || placed.length < wordCount) continue;
-
-    // Normalize: shift so min row/col = 0.
-    const { minR, minC, maxR, maxC } = bbox;
-    const words = placed.map((w) => ({
-      id: w.id, answer: w.answer, clue: w.clue, direction: w.direction,
-      row: w.row - minR, col: w.col - minC, length: w.length,
-    }));
-
-    return {
-      seedWordId: 'w0',
-      width: maxC - minC + 1,
-      height: maxR - minR + 1,
-      words,
-    };
   }
-
-  throw new Error(`Failed to generate a puzzle for ${dateKey} after ${maxAttempts} attempts`);
+  return bad;
+}
+function sampleFreePatterns(n, minBlocks, maxBlocks, want, seed) {
+  const rng = mulberry32(seed);
+  const out = [];
+  const seen = new Set();
+  for (let tries = 0; tries < want * 50 && out.length < want; tries++) {
+    const set = new Set();
+    const seeds = 2 + Math.floor(rng() * 5);
+    for (let i = 0; i < seeds; i++) {
+      const edge = rng() < 0.7;
+      let r = Math.floor(rng() * n), c = Math.floor(rng() * n);
+      if (edge) { if (rng() < 0.5) r = rng() < 0.5 ? 0 : n - 1; else c = rng() < 0.5 ? 0 : n - 1; }
+      set.add(`${r},${c}`);
+      if (rng() < 0.6) set.add(`${n - 1 - r},${n - 1 - c}`);
+    }
+    let bad;
+    while ((bad = shortRunCells(n, set)).length && set.size <= maxBlocks) set.add(bad[Math.floor(rng() * bad.length)]);
+    if (set.size < minBlocks || set.size > maxBlocks) continue;
+    const key = [...set].sort().join(' ');
+    if (seen.has(key)) continue;
+    seen.add(key);
+    const slots = slotsFor(n, set);
+    if (slots) out.push({ n, blocks: [...set], slots });
+  }
+  return out;
 }
 
-function formatDateKey(date) {
-  return date.toISOString().slice(0, 10);
+// ---------- fill ----------
+const FILL = JSON.parse(readFileSync(join(__dirname, 'fill-words.json'), 'utf8'));
+const RANK = new Map(FILL.map((w, i) => [w, i]));
+const byLen = {};
+for (const w of FILL) (byLen[w.length] ||= []).push(w);
+// index[len][pos][letter] -> Set of words
+const index = {};
+for (const [len, ws] of Object.entries(byLen)) {
+  index[len] = [];
+  for (let p = 0; p < len; p++) {
+    const m = {};
+    for (const w of ws) (m[w[p]] ||= new Set()).add(w);
+    index[len][p] = m;
+  }
 }
 
-// A fixed shuffle of the category list (seeded, so it's reproducible run to
-// run) rather than alphabetical order — otherwise the same categories would
-// always land on the same weekday every single week.
-function shuffledCategoryOrder(categories) {
-  const rng = mulberry32(hashSeed('sprout-category-rotation'));
-  return shuffle(categories, rng);
+function cellsOf(s) {
+  const out = [];
+  for (let k = 0; k < s.length; k++) out.push(s.direction === 'across' ? `${s.row},${s.col + k}` : `${s.row + k},${s.col}`);
+  return out;
 }
 
-function main() {
-  const dict = loadDictionary();
-  const categoryOrder = shuffledCategoryOrder(dict.categories);
-  const puzzles = {};
-  const lastUsedDay = new Map(); // word -> day index it was last used, for the cooldown check
-  const start = new Date(`${EPOCH}T00:00:00Z`);
+function candidates(slot, grid, banned) {
+  const cells = cellsOf(slot);
+  let pool = null;
+  for (let p = 0; p < cells.length; p++) {
+    const ch = grid.get(cells[p]);
+    if (!ch) continue;
+    const set = index[slot.length]?.[p]?.[ch];
+    if (!set) return [];
+    if (!pool) pool = [...set];
+    else pool = pool.filter((w) => set.has(w));
+    if (!pool.length) return [];
+  }
+  if (!pool) pool = byLen[slot.length] || [];
+  return pool.filter((w) => !banned.has(w));
+}
 
-  for (let i = 0; i < NUM_DAYS; i++) {
-    const d = new Date(start);
-    d.setUTCDate(d.getUTCDate() + i);
-    const dateKey = formatDateKey(d);
+// Constraint-propagation fill. Each slot keeps a domain of still-possible
+// words; each cell keeps a 26-bit mask of still-possible letters. Narrowing
+// one side narrows the other until nothing changes, so dead ends surface
+// long before the search walks into them.
+const A = 65;
+function maskOfWord(w, p) { return 1 << (w.charCodeAt(p) - A); }
 
-    // One category per day, rotating through the full list. If that
-    // category's word pool can't fill the day's grid (rare, on the
-    // hardest weekend tiers), fall back to the next category in line
-    // rather than ever throwing — still fully deterministic per run.
-    let puzzle = null;
-    let category = null;
-    for (let offset = 0; offset < categoryOrder.length; offset++) {
-      const candidateCategory = categoryOrder[(i + offset) % categoryOrder.length];
-      try {
-        puzzle = generatePuzzle(dateKey, dict.indexByCategory.get(candidateCategory), i, lastUsedDay);
-        category = candidateCategory;
-        break;
-      } catch {
-        // try the next category
+function slotCellIdx(slots, n) {
+  return slots.map((s) => cellsOf(s).map((k) => { const [r, c] = k.split(',').map(Number); return r * n + c; }));
+}
+
+function propagate(st, slotsCells, cellSlots, queue) {
+  const inQ = new Set(queue);
+  while (queue.length) {
+    const i = queue.shift(); inQ.delete(i);
+    const cells = slotsCells[i];
+    // filter domain by cell masks
+    let dom = st.dom[i];
+    dom = dom.filter((w) => {
+      for (let p = 0; p < cells.length; p++) if (!(st.mask[cells[p]] & maskOfWord(w, p))) return false;
+      return true;
+    });
+    if (st.used.size) dom = dom.filter((w) => !st.used.has(w) || st.word[i] === w);
+    if (!dom.length) return false;
+    st.dom[i] = dom;
+    if (dom.length === 1 && !st.word[i]) {
+      st.word[i] = dom[0];
+      if (st.used.has(dom[0])) return false;
+      st.used.add(dom[0]);
+      // other slots must drop this word
+      for (let j = 0; j < st.dom.length; j++) if (j !== i && !st.word[j] && !inQ.has(j)) { queue.push(j); inQ.add(j); }
+    }
+    // tighten cell masks from domain
+    for (let p = 0; p < cells.length; p++) {
+      let m = 0;
+      for (const w of dom) m |= maskOfWord(w, p);
+      const k = cells[p];
+      const nm = st.mask[k] & m;
+      if (nm !== st.mask[k]) {
+        if (!nm) return false;
+        st.mask[k] = nm;
+        for (const j of cellSlots[k]) if (j !== i && !inQ.has(j)) { queue.push(j); inQ.add(j); }
       }
     }
-    if (!puzzle) throw new Error(`Failed to generate a puzzle for ${dateKey} in any category`);
-
-    puzzle.category = category;
-    puzzles[dateKey] = puzzle;
-    for (const w of puzzle.words) lastUsedDay.set(w.answer, i);
   }
-
-  const outPath = join(__dirname, '..', 'src', 'data', 'puzzles.json');
-  writeFileSync(outPath, JSON.stringify(puzzles, null, 2));
-  console.log(`Generated ${NUM_DAYS} puzzles -> ${outPath}`);
+  return true;
 }
 
-main();
+function cloneState(st) {
+  return { dom: st.dom.slice(), mask: st.mask.slice(), word: st.word.slice(), used: new Set(st.used) };
+}
+
+function solve(st, slotsCells, cellSlots, rng, budget) {
+  let best = -1;
+  for (let i = 0; i < st.dom.length; i++) {
+    if (st.word[i]) continue;
+    if (best < 0 || st.dom[i].length < st.dom[best].length) best = i;
+  }
+  if (best < 0) return st;
+  if (--budget.n <= 0) return null;
+  const order = st.dom[best]
+    .map((w) => [w, (RANK.get(w) ?? 500) * (0.4 + rng())])
+    .sort((x, y) => x[1] - y[1])
+    .slice(0, Number(args.branch || 30))
+    .map(([w]) => w);
+  for (const w of order) {
+    const nx = cloneState(st);
+    nx.dom[best] = [w];
+    nx.word[best] = w;
+    nx.used.add(w);
+    const cells = slotsCells[best];
+    let ok = true;
+    for (let p = 0; p < cells.length; p++) {
+      const m = nx.mask[cells[p]] & maskOfWord(w, p);
+      if (!m) { ok = false; break; }
+      nx.mask[cells[p]] = m;
+    }
+    if (!ok) continue;
+    const q = [];
+    for (let j = 0; j < nx.dom.length; j++) if (j !== best && !nx.word[j]) q.push(j);
+    if (!propagate(nx, slotsCells, cellSlots, q)) continue;
+    const res = solve(nx, slotsCells, cellSlots, rng, budget);
+    if (res) return res;
+  }
+  return null;
+}
+
+// Fill every unassigned slot. grid: Map "r,c"->letter (theme letters),
+// assigned: per-slot fixed words. Writes results into assigned/grid.
+function fillGrid(slots, grid, assigned, banned, rng, budget, n, override = {}) {
+  const size = n || Math.max(...slots.map((s) => (s.direction === 'across' ? s.col : s.row) + s.length));
+  const slotsCells = slotCellIdx(slots, size);
+  const cellSlots = Array.from({ length: size * size }, () => []);
+  slotsCells.forEach((cs, i) => cs.forEach((k) => cellSlots[k].push(i)));
+  const st = {
+    dom: slots.map((s, i) => (assigned[i] ? [assigned[i]] : override[i] ? override[i].slice() : (byLen[s.length] || []).filter((w) => !banned.has(w)))),
+    mask: new Array(size * size).fill((1 << 26) - 1),
+    word: assigned.slice(),
+    used: new Set(assigned.filter(Boolean)),
+  };
+  for (const [k, ch] of grid) { const [r, c] = k.split(',').map(Number); st.mask[r * size + c] = 1 << (ch.charCodeAt(0) - A); }
+  if (!propagate(st, slotsCells, cellSlots, slots.map((_, i) => i))) { if (args.debug2) console.error("root dead", slots.map((s, i) => `${s.length}:${override[i] ? "T" + override[i].length : ""}`).join(" ")); return false; }
+  const res = solve(st, slotsCells, cellSlots, rng, budget);
+  if (!res) return false;
+  res.word.forEach((w, i) => { assigned[i] = w; cellsOf(slots[i]).forEach((k, p) => grid.set(k, w[p])); });
+  return true;
+}
+
+// ---------- puzzle ----------
+function numberSlots(n, slots) {
+  const starts = new Map();
+  for (const s of slots) starts.set(`${s.row},${s.col}`, true);
+  const nums = new Map();
+  let k = 1;
+  for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (starts.has(`${r},${c}`)) nums.set(`${r},${c}`, k++);
+  return nums;
+}
+
+function tryBuild(theme, patterns, rng, recentFill, recentTheme) {
+  const usable = theme.answers.filter((a) => !recentTheme.has(a.answer));
+  const byLenT = {};
+  for (const t of usable) (byLenT[t.answer.length] ||= []).push(t.answer);
+  const allTheme = new Set(theme.answers.map((a) => a.answer));
+  const tries = Number(args.attempts || (patterns[0].n === 6 ? 1500 : 1000));
+  for (let attempt = 0; attempt < tries; attempt++) {
+    // start with open layouts, allow more black squares as attempts fail
+    const minB = patterns.minBlocks ?? (patterns.minBlocks = Math.min(...patterns.map((p) => p.blocks.length)));
+    const maxB = patterns.maxBlocks ?? (patterns.maxBlocks = Math.max(...patterns.map((p) => p.blocks.length)));
+    const cap = minB + 2 + Math.floor((attempt / tries) * 1.5 * (maxB - minB));
+    const pool = patterns.filter((p) => p.blocks.length <= cap);
+    const pat = pool[Math.floor(rng() * pool.length)];
+    const want = attempt % 3 === 2 ? 2 : Math.min(3, usable.length); // mostly aim for 3
+    const slots = pat.slots;
+    // theme slots: distinct slots whose length has theme answers; across first
+    const open = shuffle(slots.map((_, i) => i).filter((i) => byLenT[slots[i].length]), rng)
+      .map((i) => [i, byLenT[slots[i].length].length + (slots[i].direction === 'across' ? 1 : 0) + rng() * 3])
+      .sort((x, y) => y[1] - x[1])
+      .map(([i]) => i);
+    if (open.length < want) continue;
+    // don't let 3 theme slots need more distinct answers of a length than exist
+    const pick = [];
+    const need = {};
+    for (const i of open) {
+      const L = slots[i].length;
+      if ((need[L] || 0) >= byLenT[L].length) continue;
+      need[L] = (need[L] || 0) + 1;
+      pick.push(i);
+      if (pick.length === want) break;
+    }
+    if (pick.length < want) continue;
+    const override = {};
+    for (const i of pick) override[i] = shuffle(byLenT[slots[i].length], rng);
+    const assigned = slots.map(() => null);
+    const grid = new Map();
+    const banned = new Set([...recentFill, ...allTheme]);
+    const budget = { n: Number(args.budget || 3000) };
+    if (!fillGrid(slots, grid, assigned, banned, rng, budget, pat.n, override)) { if (args.debug) console.error('fill fail', want, budget.n); continue; }
+    if (new Set(assigned).size !== assigned.length) continue;
+    // no shared stems inside one grid (OWL + OWLS, ATE + SLATE)
+    if (assigned.some((a, i) => assigned.some((b, j) => i !== j && b.includes(a)))) { if (args.debug) console.error('stem fail'); continue; }
+    const themeBy = new Map(usable.map((t) => [t.answer, t]));
+    const nums = numberSlots(pat.n, slots);
+    const pickSet = new Set(pick);
+    const words = slots.map((s, i) => {
+      const num = nums.get(`${s.row},${s.col}`);
+      const t = pickSet.has(i) ? themeBy.get(assigned[i]) : null;
+      return {
+        id: `${num}${s.direction === 'across' ? 'A' : 'D'}`,
+        answer: assigned[i],
+        clue: t ? t.clue : null,
+        direction: s.direction,
+        row: s.row,
+        col: s.col,
+        length: s.length,
+        number: num,
+        ...(t ? { theme: true } : {}),
+      };
+    }).sort((a, b) => (a.direction === b.direction ? a.number - b.number : a.direction === 'across' ? -1 : 1));
+    return { size: pat.n, category: theme.title, words };
+  }
+  return null;
+}
+
+function loadThemes() {
+  const out = { mini: [], big: [] };
+  const maxLen = { mini: 5, big: 6 };
+  const files = readdirSync(THEMES_DIR).filter((f) => /^(mini|big)-.*\.txt$/.test(f)).sort();
+  for (const f of files) {
+    const kind = f.startsWith('mini') ? 'mini' : 'big';
+    let cur = null;
+    for (const raw of readFileSync(join(THEMES_DIR, f), 'utf8').split('\n')) {
+      const line = raw.trim();
+      if (!line) continue;
+      if (line.startsWith('# ')) { cur = { title: line.slice(2).trim(), answers: [], file: f }; out[kind].push(cur); continue; }
+      const m = line.match(/^([A-Z]+):\s*(.+)$/);
+      if (!m || !cur) throw new Error(`${f}: bad line "${line}"`);
+      if (m[1].length >= 3 && m[1].length <= maxLen[kind]) cur.answers.push({ answer: m[1], clue: m[2] });
+    }
+  }
+  return out;
+}
+
+// ---------- main ----------
+// themes/mini-*.txt and themes/big-*.txt, in file order:
+//   # Title
+//   ANSWER: clue
+const themes = loadThemes();
+const existing = existsSync(OUT) && !args.fresh ? JSON.parse(readFileSync(OUT, 'utf8')) : {};
+const puzzles = {};
+for (const [k, v] of Object.entries(existing)) if (k >= FIRST_DAY) puzzles[k] = v;
+
+const usedTitles = new Set(Object.values(puzzles).map((p) => p.category));
+const queue = {
+  mini: themes.mini.filter((t) => !usedTitles.has(t.title)),
+  big: themes.big.filter((t) => !usedTitles.has(t.title)),
+};
+
+const P5 = buildFreePatterns(5, Number(args.max5 || 5)).filter((p) => p.blocks.length >= 2);
+// Saturday: 6x6. Sampled layouts with at most 11 blocks.
+const P6 = [...buildPatterns(6, 11), ...sampleFreePatterns(6, 4, 11, 3000, 7)];
+if (args.progress) console.error(`patterns: 5x5=${P5.length} 6x6=${P6.length}`);
+
+const fillLast = new Map();
+const themeLast = new Map();
+const keys = Object.keys(puzzles).sort();
+for (const k of keys) {
+  for (const w of puzzles[k].words) (w.theme ? themeLast : fillLast).set(w.answer, dayNum(k));
+}
+
+// --redo=DATE,DATE: rebuild those days in place (same category), honoring
+// rest periods against every other day, before and after.
+if (args.redo) {
+  for (const d of String(args.redo).split(',')) {
+    const old = puzzles[d];
+    if (!old) { console.error(`no puzzle on ${d}`); process.exit(1); }
+    const theme = [...themes.mini, ...themes.big].find((t) => t.title === old.category);
+    const dn = dayNum(d);
+    const rf = new Set(), rt = new Set();
+    for (const [k, p] of Object.entries(puzzles)) {
+      if (k === d) continue;
+      for (const w of p.words) if (Math.abs(dn - dayNum(k)) < (w.theme ? THEME_REST : FILL_REST)) (w.theme ? rt : rf).add(w.answer);
+    }
+    let built = null;
+    for (let s = 0; s < 20 && !built; s++) built = tryBuild(theme, isSaturday(d) ? P6 : P5, mulberry32(hashSeed(`${d}:redo:${s}`)), rf, rt);
+    // fall back to a category no day has used yet
+    const used = new Set(Object.values(puzzles).map((p) => p.category));
+    const spare = (isSaturday(d) ? themes.big : themes.mini).filter((t) => !used.has(t.title));
+    for (let i = 0; i < spare.length && !built; i++) built = tryBuild(spare[i], isSaturday(d) ? P6 : P5, mulberry32(hashSeed(`${d}:spare:${i}`)), rf, rt);
+    if (!built) { console.error(`redo failed ${d}`); process.exit(1); }
+    puzzles[d] = built;
+    console.error(`redid ${d}: ${old.words.map((w) => w.answer).join(' ')} -> ${built.words.map((w) => w.answer).join(' ')}`);
+  }
+  if (!args.dry) writeFileSync(OUT, JSON.stringify(puzzles, null, 1) + '\n');
+  process.exit(0);
+}
+
+let day = keys.length ? addDays(keys[keys.length - 1], 1) : FIRST_DAY;
+const failures = [];
+const backoff = new Map();
+const save = () => { if (!args.dry) writeFileSync(OUT, JSON.stringify(puzzles, null, 1) + '\n'); };
+let made = 0;
+while (day <= TO) {
+  const big = isSaturday(day);
+  const q = big ? queue.big : queue.mini;
+  const dn = dayNum(day);
+  const recentFill = new Set([...fillLast].filter(([, d]) => dn - d < FILL_REST).map(([w]) => w));
+  const recentTheme = new Set([...themeLast].filter(([, d]) => dn - d < THEME_REST).map(([w]) => w));
+  let built = null;
+  // Themes that just failed sit out a while (doubling) instead of eating
+  // 1000 attempts every single day.
+  const eligible = q.filter((t) => (backoff.get(t.title)?.until ?? 0) <= dn);
+  const order = [...eligible, ...q.filter((t) => !eligible.includes(t))];
+  for (let ti = 0; ti < order.length && !built; ti++) {
+    const t = order[ti];
+    const rng = mulberry32(hashSeed(`${day}:${ti}:${args.salt || ''}`));
+    built = tryBuild(t, big ? P6 : P5, rng, recentFill, recentTheme);
+    if (built) { q.splice(q.indexOf(t), 1); backoff.delete(t.title); }
+    else {
+      const b = backoff.get(t.title) || { wait: 4 };
+      b.wait = Math.min(b.wait * 2, 60);
+      b.until = dn + b.wait;
+      backoff.set(t.title, b);
+      failures.push(`${day} skip "${t.title}"`);
+    }
+  }
+  if (!built) { save(); console.error(`FAILED ${day}: no theme fit (queue ${q.length})`); process.exit(1); }
+  puzzles[day] = built;
+  for (const w of built.words) (w.theme ? themeLast : fillLast).set(w.answer, dn);
+  made++;
+  if (made % 15 === 0) save(); // checkpoint: a rerun without --fresh resumes here
+  if (args.progress) process.stderr.write(`\r${day} ${made}`);
+  day = addDays(day, 1);
+}
+if (args.progress) console.error('');
+if (failures.length) console.error(failures.join('\n'));
+console.error(`made ${made}; themes left mini=${queue.mini.length} big=${queue.big.length}`);
+save();

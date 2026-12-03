@@ -1,0 +1,521 @@
+# Hidden Ear
+BEARD: Lumberjack's chin growth
+HEART: Valentine shape
+PEARL: Oyster's gem
+LEARN: Study up
+YEARN: Long for
+EARTH: Our planet
+TEARS: Crying drops
+SWEAR: Take an oath
+SMEAR: Smudge
+CLEAR: See-through
+BEARS: Honey lovers
+SPEAR: Fishing pole with a point
+WEARY: Bone-tired
+
+# Hidden Ice
+DICE: Craps cubes
+MICE: Cheese thieves
+RICE: Sushi grain
+NICE: Kind
+SLICE: Pizza piece
+PRICE: Tag number
+TWICE: Two times
+SPICE: Cumin or cinnamon
+JUICE: OJ
+VOICE: Singer's instrument
+LICE: Head pests
+
+# Hidden Owl
+BOWL: Cereal holder
+HOWL: Wolf's cry
+FOWL: Poultry
+GROWL: Angry dog sound
+JOWL: Jaw droop
+SCOWL: Angry look
+PROWL: Sneak around hunting
+YOWL: Cat's cry
+BOWLS: Cereal holders
+OWLET: Baby hooter
+
+# Hidden Ant
+PANT: Breathe hard
+WANT: Desire
+PLANT: Fern or ficus
+GIANT: Beanstalk dweller
+CHANT: Crowd's repeated cry
+SLANT: Tilt
+PANTS: Trousers
+RANT: Angry tirade
+GRANT: Bestow
+ANTIC: Caper
+ANTSY: Fidgety
+ANTE: Poker stake
+
+# Hidden Arm
+ALARM: Wake-up call
+FARM: Barnyard
+HARM: Hurt
+WARM: Toasty
+CHARM: Bracelet trinket
+SWARM: Bee mob
+ARMY: Soldiers
+ARMOR: Knight's suit
+FARMS: Ranches
+CHARMS: Lucky trinkets
+
+# Hidden Ape
+CAPE: Superhero's cloak
+TAPE: Sticky roll
+GAPE: Stare open-mouthed
+SHAPE: Circle or square
+GRAPE: Raisin, once
+DRAPE: Curtain
+APEX: Peak
+APES: Gorillas
+CAPER: Heist
+TAPES: Cassettes
+DRAPES: Curtains
+
+# Hidden Ram
+TRAM: Streetcar
+CRAM: Study all night
+DRAMA: Theater genre
+FRAME: Picture border
+RAMP: Wheelchair slope
+GRAM: Metric weight
+CRAMP: Muscle knot
+RAMEN: Noodle soup
+TRAMP: Hike heavily
+RAMS: Butting sheep
+GRAMS: Weights
+
+# Hidden Eel
+HEEL: Shoe back
+FEEL: Touch
+KEEL: Boat's spine
+PEEL: Banana skin
+REEL: Fishing spool
+STEEL: Strong alloy
+WHEEL: Car circle
+KNEEL: Get on one knee
+REELS: Film spools
+HEELS: Pumps
+FEELS: Senses
+
+# Hidden Rat
+RATE: Speed
+CRATE: Wooden box
+GRATE: Shred cheese
+BRAT: Spoiled kid
+RATIO: Proportion
+ORATE: Speak grandly
+RATED: Scored
+CRATER: Moon hole
+PIRATE: Swashbuckler
+
+# Hidden Pea
+PEACE: Calm
+PEACH: Fuzzy fruit
+SPEAK: Talk
+PEAK: Summit
+PEARL: Gem from a shell
+PEAR: Bartlett
+SPEAR: Pointed weapon
+PEAS: Pod veggies
+SPEARS: Asparagus stalks
+
+# Hidden One
+BONE: Dog's chew
+CONE: Ice cream holder
+HONEY: Bee product
+MONEY: Cash
+STONE: Rock
+PHONE: Call device
+ALONE: Solo
+NONE: Zero
+TONE: Mood
+ZONE: Area
+OZONE: Sky layer
+GONE: Departed
+
+# Hidden Ten
+OFTEN: Frequently
+TENT: Campsite shelter
+TENOR: High male voice
+TEND: Look after
+TENSE: Nervous
+TENTH: Ordinal after ninth
+TENET: Principle
+TENDS: Nurtures
+TENTS: Shelters
+STENO: Shorthand writer
+
+# Hidden Hat
+CHAT: Talk
+THAT: Not this
+WHAT: Pardon?
+HATCH: Escape door
+HATE: Loathe
+HATED: Despised
+CHATS: Talks
+HATS: Caps
+
+# Animal Sounds
+MOO: Cow's call
+OINK: Pig's call
+BAA: Sheep's call
+NEIGH: Horse's call
+HISS: Snake's sound
+ROAR: Lion's call
+BARK: Dog's call
+MEOW: Cat's call
+PURR: Happy cat sound
+QUACK: Duck's call
+HOOT: Owl's call
+CHIRP: Cricket's sound
+HONK: Goose's call
+CLUCK: Hen's call
+BRAY: Donkey's call
+CROAK: Frog's call
+
+# Things That Go Bump in the Night
+CREAK: Floorboard sound
+HOOT: Owl at midnight
+HOWL: Wolf's cry
+SNORE: Sleeper's rumble
+DRIP: Leaky faucet sound
+THUD: Heavy drop
+GHOST: Spooky visitor
+BOO: Scary greeting
+TICK: Clock sound
+SCREAM: Horror sound
+RATTLE: Chain sound
+
+# Once Upon a Time
+WOLF: Huffer and puffer
+SPELL: Enchantment
+TOWER: Rapunzel's home
+FROG: Kiss it, find a prince
+KING: Fairy tale ruler
+CROWN: Royal headpiece
+OGRE: Swamp monster
+TROLL: Bridge lurker
+WITCH: Cauldron stirrer
+WAND: Fairy godmother's tool
+APPLE: Poisoned fruit
+BEAN: Magic sprout seed
+GIANT: Fee-fi-fo-fum
+DRAGON: Hoard guarder
+
+# Abracadabra
+WAND: Magician's stick
+HAT: Rabbit's hideout
+CAPE: Magician's cloak
+TRICK: Sleight of hand
+CARD: Pick one, any one
+RABBIT: Pulled from a hat
+DOVE: Bird from a sleeve
+SPELL: Hocus-pocus
+SAW: Cut in half with it
+VANISH: Disappear
+COIN: Pulled from an ear
+SCARF: Endless one from a sleeve
+
+# Under the Big Top
+CLOWN: Red-nosed joker
+TENT: Big top
+RING: Performance circle
+LION: Tamed beast
+NET: Trapeze safety
+HOOP: Jumped through, on fire
+SEAL: Ball-balancing mammal
+BEAR: Unicycle-riding animal
+TAMER: Lion handler
+CANNON: Human ___ball
+STILTS: Tall walker's gear
+JUGGLE: Toss and catch
+
+# Party Time
+CAKE: Candle holder
+CANDLE: Wish lighter
+GIFT: Wrapped present
+CARD: Signed greeting
+HAT: Cone on your head
+WISH: Made before blowing
+ICING: Cake coat
+GAMES: Pin the tail, e.g.
+STREAMER: Party decoration
+FAVOR: Goody bag item
+PUNCH: Bowl drink
+TOAST: Raised glasses
+
+# The Thanksgiving Table
+TURKEY: Main course
+YAMS: Candied side
+PIE: Pumpkin dessert
+GRAVY: Boat contents
+CORN: Kernel side
+PECAN: Pie nut
+ROLLS: Bread basket
+SQUASH: Gourd side
+CIDER: Apple drink
+HAM: Alternative roast
+BEANS: Green casserole
+STUFFING: Bird filling
+
+# Bundle Up
+SCARF: Neck warmer
+MITTEN: Thumb-only glove
+BOOT: Snow footwear
+HAT: Head warmer
+COAT: Outerwear
+PARKA: Hooded jacket
+SLED: Hill rider
+SKATE: Ice blade
+SKI: Slope board
+GLOVE: Hand warmer
+FLEECE: Fuzzy layer
+SWEATER: Knit top
+
+# Trick or Treat
+MASK: Face disguise
+CAPE: Vampire wear
+GHOST: Sheet costume
+WITCH: Pointy-hat costume
+BAT: Night flier
+CANDY: Bag haul
+BROOM: Witch's ride
+SKULL: Bony head
+BONES: Skeleton parts
+FANGS: Vampire teeth
+MUMMY: Wrapped costume
+WEB: Spider's home
+OWL: Night hooter
+
+# Be My Valentine
+ROSE: Red flower
+CARD: Mushy note
+CUPID: Arrow shooter
+HEART: Love symbol
+KISS: X on a note
+CANDY: Box of sweets
+DATE: Dinner for two
+LOVE: Amore
+ARROW: Cupid's shot
+LACE: Frilly trim
+POEM: Roses are red...
+HUG: Squeeze
+
+# Spring Cleaning
+MOP: Floor swabber
+BROOM: Sweeper
+DUST: Wipe the shelves
+SPONGE: Scrubber
+SOAP: Suds maker
+BUCKET: Mop holder
+RAG: Old cloth
+SCRUB: Clean hard
+VACUUM: Rug cleaner
+SWEEP: Broom work
+POLISH: Shine
+WIPE: Clean the counter
+
+# Ice Cream Parlor
+CONE: Crunchy holder
+SCOOP: Round serving
+CHERRY: Sundae topper
+SUNDAE: Topped treat
+FUDGE: Hot topping
+MALT: Shake cousin
+FLOAT: Root beer treat
+SHAKE: Thick drink
+NUTS: Crunchy topping
+CUP: Coneless option
+WAFFLE: ___ cone
+SPOON: Tasting tool
+
+# Quiet, Please
+BOOK: Checked-out item
+SHELF: Book holder
+CARD: Library ___
+DESK: Checkout counter
+ATLAS: Map book
+NOVEL: Fiction book
+STACKS: Shelved rows
+LOAN: Borrowing period
+FINE: Late fee
+PAGE: Leaf
+INDEX: Back-of-book list
+
+# Lab Coat Required
+FLASK: Lab container
+BEAKER: Measuring glass
+ATOM: Tiny particle
+CELL: Life's unit
+LENS: Microscope part
+MAGNET: Attractor
+SLIDE: Microscope glass
+BURNER: Bunsen ___
+GOGGLES: Eye protection
+TUBE: Test ___
+DATA: Results
+
+# Math Class
+SUM: Total
+ANGLE: Degree measure
+RATIO: Proportion
+GRAPH: Chart
+PLUS: Addition sign
+MINUS: Subtraction sign
+ZERO: Nothing
+PRIME: Seven, e.g.
+CUBE: Third power
+ODD: Like three
+EVEN: Like four
+DIGIT: Zero through nine
+TOTAL: Sum
+
+# It's All Greek
+ALPHA: First letter
+BETA: Second letter
+GAMMA: Third letter
+DELTA: Fourth letter
+RHO: P-shaped letter
+TAU: T-shaped letter
+PHI: Circle-with-line letter
+CHI: X-shaped letter
+PSI: Trident letter
+OMEGA: Last letter
+ETA: Seventh letter
+IOTA: Tiny letter
+ZETA: Sixth letter
+
+# Your Move
+KING: Must be protected
+QUEEN: Most powerful piece
+ROOK: Castle
+PAWN: Foot soldier
+KNIGHT: Horse piece
+BISHOP: Diagonal mover
+CHECK: Threat
+MATE: Game ender
+BOARD: Sixty-four squares
+CLOCK: Timer
+DRAW: Tie
+
+# Shall We Dance?
+TANGO: Argentine dance
+SALSA: Latin dance
+WALTZ: Three-count dance
+POLKA: Accordion dance
+RUMBA: Cuban dance
+SWING: Big-band dance
+DISCO: Seventies dance
+BALLET: Tutu dance
+TAP: Shoe-clicking dance
+JIVE: Jitterbug
+MAMBO: Cha-cha cousin
+LIMBO: How low can you go?
+HULA: Grass-skirt dance
+
+# Turn It Up
+JAZZ: Improv genre
+POP: Top 40 genre
+ROCK: Guitar genre
+BLUES: Sad genre
+FOLK: Acoustic genre
+SOUL: Motown genre
+FUNK: Groove genre
+DISCO: Mirror-ball genre
+RAP: Rhyming genre
+PUNK: Mohawk genre
+METAL: Loud genre
+GOSPEL: Church genre
+OPERA: Aria genre
+
+# Precious Stones
+RUBY: Red gem
+OPAL: Milky gem
+JADE: Green gem
+ONYX: Black gem
+PEARL: Oyster gem
+TOPAZ: Yellow gem
+AMBER: Fossil resin gem
+GARNET: January gem
+AGATE: Banded gem
+BERYL: Emerald's mineral
+GEM: Jewel
+
+# Heavy Metal
+GOLD: First-place metal
+IRON: Steel base
+TIN: Can metal
+ZINC: Penny metal
+LEAD: Pencil misnomer
+COPPER: Penny color
+STEEL: Girder metal
+BRASS: Trumpet metal
+NICKEL: Five-cent coin
+SILVER: Second place
+CHROME: Shiny trim
+BRONZE: Third place
+
+# Out on a Limb
+OAK: Acorn tree
+ELM: Shade tree
+ASH: Bat wood
+FIR: Christmas tree
+PINE: Evergreen
+BIRCH: White-bark tree
+MAPLE: Syrup tree
+CEDAR: Closet wood
+WILLOW: Weeping tree
+PALM: Beach tree
+ASPEN: Quaking tree
+YEW: Bow wood
+BEECH: Smooth-bark tree
+
+# Spice Rack
+SAGE: Stuffing herb
+DILL: Pickle herb
+MINT: Mojito herb
+BASIL: Pesto herb
+THYME: Herb that sounds like time
+CLOVE: Ham-studding spice
+CUMIN: Chili spice
+CHIVE: Baked potato topper
+ANISE: Licorice flavor
+CURRY: Indian blend
+SALT: Shaker staple
+MACE: Nutmeg cousin
+
+# Fruit Bowl
+KIWI: Fuzzy green fruit
+LIME: Green citrus
+PLUM: Prune source
+PEAR: Bosc
+FIG: Newton filling
+DATE: Desert fruit
+MANGO: Tropical fruit
+GRAPE: Vine fruit
+LEMON: Sour citrus
+MELON: Honeydew
+PEACH: Georgia fruit
+APPLE: Orchard fruit
+GUAVA: Pink tropical fruit
+
+# Eat Your Veggies
+KALE: Leafy green
+CORN: Cob veggie
+LEEK: Onion cousin
+BEET: Red root
+PEA: Pod pellet
+YAM: Sweet tuber
+OKRA: Gumbo pod
+ONION: Tear-jerker
+SQUASH: Gourd
+CARROT: Bunny's snack
+RADISH: Peppery root
+CELERY: Crunchy stalk
+BEAN: Lima or pinto

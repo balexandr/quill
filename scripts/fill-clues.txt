@@ -1,0 +1,2803 @@
+# One clue per fill word: WORD: clue
+ABLE: Capable
+ABOUT: Roughly
+ABOVE: Overhead
+ABUT: Border on
+ACNE: Teen skin woe
+ACRE: About 43,560 square feet
+ACRES: Farm measurements
+ACT: Play division
+ACTS: Plays a part
+ADDED: Tacked on
+ADIEU: French farewell
+ADORE: Love dearly
+ADULT: Grown-up
+AFT: Toward the stern
+AGO: In the past
+AIMED: Pointed at a target
+ALE: Pub brew
+ALERT: Wide awake
+ALLEY: Bowling lane
+ALLOT: Hand out
+ALMOST: Nearly
+ALOFT: Up in the air
+ALONE: By oneself
+ALOUD: Out loud
+ALSO: Too
+ALTO: Choir voice below soprano
+AMP: Guitar booster
+AMPLE: Plenty
+AORTA: Body's main artery
+APE: Mimic
+APT: Fitting
+ARC: Rainbow shape
+AREA: Length times width
+ARENA: Concert venue
+ARGUE: Bicker
+ARTS: Painting and sculpture
+ASH: Fireplace residue
+ASIDE: Stage whisper
+ATE: Had dinner
+ATOM: Tiny building block
+BAG: Grocery sack
+BALM: Soothing ointment
+BAN: Prohibit
+BARON: Noble below a viscount
+BET: Wager
+BIDS: Auction offers
+BLAME: Point the finger at
+BOAST: Brag
+BYE: See ya!
+CAB: Taxi
+CAN: Is able to
+CANES: Candy ___
+CANOE: Paddled boat
+CAPS: Bottle tops
+CAUSE: Reason
+CHAI: Spiced tea
+CHANGE: Coins in a pocket
+CHASE: Run after
+CHILI: Bowl with beans
+CHORE: Household task
+CIDER: Apple drink
+CLAD: Dressed
+CLAW: Crab pincer
+CLUMP: Clod
+COAST: Shore
+COAT: Winter wear
+COBRA: Hooded snake
+COGS: Gear teeth
+COIL: Spring shape
+COLA: Fizzy drink
+COLT: Young horse
+CORAL: Reef material
+COULD: Was able to
+CREEK: Small stream
+CUP: Mug
+DAD: Pop
+DARE: Truth or ___
+DEED: Good ___, kind act
+DEER: Doe or buck
+DEN: Fox's home
+DENT: Fender ding
+DEPOT: Bus station
+DID: Pulled off
+DOLLS: Playthings with outfits
+DOT: Period
+DRY: Not wet
+DUMPS: Down in the ___
+EAGER: Raring to go
+EAR: Corn unit
+EASED: Lessened
+EAST: Sunrise direction
+EAVES: Roof overhangs
+ECHO: Canyon repeat
+EERIE: Spooky
+ELK: Big deer
+ELM: Shade tree
+END: Finish
+EONS: Ages and ages
+ERR: Make a mistake
+ESSAY: School paper
+EVERY: Each
+EYE: Look at
+EYED: Looked over
+EYES: Peepers
+FAUCET: Sink tap
+FEED: Give food to
+FEEL: Touch
+FENCE: Yard border
+FLAIR: Natural talent
+FLAK: Criticism
+FLORA: Plant life
+FLU: Seasonal bug
+FOAL: Baby horse
+FOOLS: April ___
+GASP: Sharp breath
+GEEK: Tech whiz
+GROOM: Man at the altar
+GRUEL: Thin porridge
+GUAVA: Tropical fruit
+HALO: Angel's ring
+HAS: Owns
+HATS: Caps and berets
+HAUNT: Spook
+HELP: Assist
+HER: That woman
+HONOR: Respect
+HOOD: Car's engine cover
+HORSE: Stable animal
+HOT: Steamy
+HOW: In what way
+HULA: Hawaiian dance
+HUMS: Sings with closed lips
+ICE: Frozen water
+ICON: Desktop picture
+ILLS: Ailments
+INCHES: Ruler marks
+IRATE: Furious
+ISLE: Small island
+KEEN: Sharp
+KEY: Lock opener
+LAP: Once around the track
+LAPSE: Slip
+LAUGHS: Ha-has
+LAY: Put down
+LEMUR: Ring-tailed primate
+LESS: Fewer
+LEVEE: Flood barrier
+LIPS: Kissers
+LOGO: Brand symbol
+LONER: Solitary sort
+LOOM: Weaving frame
+LOT: Parking area
+LOVES: Adores
+MAD: Angry
+MAP: Atlas page
+MARE: Female horse
+MAST: Sail holder
+MEN: Guys
+MERGE: Join lanes
+MINED: Dug for ore
+MOLES: Lawn tunnelers
+MORAL: Lesson of a fable
+MOUSE: Computer clicker
+NEEDS: Requires
+NEST: Bird's home
+NICE: Kind
+NINE: Baseball team count
+NOT: In no way
+OAK: Acorn tree
+OATS: Oatmeal grain
+OBOE: Double-reed woodwind
+ODD: Strange
+ODE: Poem of praise
+OGRE: Fairy tale brute
+OHM: Unit of resistance
+OILED: Lubricated
+OKRA: Gumbo pod
+OMEGA: Last Greek letter
+OMIT: Leave out
+ONE: Single
+ORAL: Spoken
+ORDER: Waiter's request
+ORE: Mined rock
+OUGHT: Should
+OUT: Not home
+PACE: Walking speed
+PAIN: Ache
+PEA: Pod pellet
+PEGS: Tent stakes
+PEN: Ballpoint
+PET: Dog or cat
+PHOTO: Snapshot
+PINES: Evergreens
+PLAY: Have fun
+PLEA: Appeal
+PLOT: Story line
+POETS: Verse writers
+POLLS: Voting places
+POLO: Sport on horseback
+PONY: Small horse
+PRAY: Hope fervently
+PRO: Expert
+PULSE: Heartbeat
+RAG: Dust cloth
+RAGED: Stormed
+RARE: Hard to find
+RATIO: Proportion
+READ: Peruse
+REEF: Coral ridge
+RESET: Start over
+ROSE: Thorny flower
+ROT: Decay
+SAD: Unhappy
+SAGE: Wise person
+SCAR: Old wound mark
+SEA: Ocean
+SEED: Planted bit
+SET: Ready, ___, go
+SEVEN: Lucky number
+SEW: Stitch
+SHADE: Tree's cool spot
+SHARE: Split
+SHE: That woman
+SHOO: Go away!
+SHOT: Attempt
+SILOS: Grain towers
+SIP: Small drink
+SIREN: Ambulance wail
+SKI: Slope glider
+SLOPE: Hillside
+SLUSH: Melting snow
+SMALL: Little
+SOLO: Alone
+SPA: Pampering place
+SPARK: Fire starter
+SPOT: Dalmatian mark
+STAIN: Spill mark
+STALL: Horse's room
+STOIC: Unflappable
+STRAY: Wander off
+SWAP: Trade
+TAG: Playground game
+TALL: Lofty
+TAN: Summer glow
+TANGO: Dance for two
+TAP: Faucet
+TEA: Steeped drink
+TECH: Gadgets, collectively
+TEE: Golf peg
+TEMPO: Musical speed
+TEN: Perfect score
+TEST: Exam
+THERE: Not here
+TIE: Draw
+TIFF: Spat
+TILL: Cash drawer
+TON: Heavy weight
+TONE: Mood
+TOPIC: Subject
+TOWED: Hauled away
+TREE: Oak or maple
+TREK: Long hike
+TRIBE: Clan
+TRIO: Threesome
+TROVE: Treasure ___
+TWO: Pair
+ULTRA: Extreme
+UNTIL: Up to
+USED: Secondhand
+USUAL: Normal
+WAGON: Little red ___
+WAITS: Hangs around
+WAS: Existed
+WEB: Spider's trap
+WED: Married
+WENT: Left
+WHITES: Egg parts
+WIGS: Hairpieces
+WITH: Alongside
+WRITE: Pen
+YES: Uh-huh
+YET: So far
+YOGA: Mat exercise
+AND: Plus
+THAT: Not this
+WHAT: Pardon?
+THIS: Not that
+FOR: In favor of
+HAVE: Own
+YOUR: Belonging to you
+ARE: Exist
+KNOW: Be aware of
+BUT: However
+ALL: Every bit
+JUST: Fair
+HERE: Not there
+THEY: Those folks
+LIKE: Enjoy
+GET: Obtain
+RIGHT: Correct
+HIM: That guy
+NOW: At this moment
+COME: Arrive
+WELL: Water source
+GOT: Received
+WANT: Desire
+SEE: Spot
+GOOD: Not bad
+WHO: Which person?
+WHY: For what reason?
+FROM: Starting at
+LET: Allow
+HIS: Belonging to him
+WHEN: At what time?
+GOING: Leaving
+TIME: What a clock tells
+BACK: Spine side
+LOOK: Glance
+WOULD: Conditional helper verb
+THEM: Those people
+WHERE: In what place?
+WERE: Existed
+TAKE: Grab
+THEN: Next
+HAD: Owned
+BEEN: Has ___ there
+OUR: Belonging to us
+TELL: Inform
+REALLY: Truly
+MAN: Guy
+SOME: A few
+SAY: Speak
+HEY: Hi there!
+NEED: Require
+TOO: Also
+MORE: Extra
+WAY: Path
+DOWN: Feeling blue
+MAKE: Create
+VERY: Extremely
+NEVER: Not ever
+ONLY: Sole
+PEOPLE: Folks
+OVER: Finished
+LITTLE: Small
+PLEASE: Magic word
+LOVE: Zero in tennis
+SHOULD: Ought to
+MEAN: Unkind
+SAID: Spoke
+SORRY: Apologetic
+GIVE: Donate
+OFF: Not on
+THANK: Express gratitude to
+ANY: Whichever
+EVEN: Like two or four
+MUCH: A lot
+DOING: Up to
+SURE: Certain
+THING: Object
+THESE: Those, but closer
+FIRST: Gold medal place
+INTO: Inside of
+STILL: Motionless
+FIND: Locate
+LIFE: Existence
+DAY: Sunrise to sunset
+WORK: Job
+THEIR: Belonging to them
+AGAIN: Once more
+MAYBE: Perhaps
+MUST: Have to
+BEFORE: Earlier than
+OTHER: Different
+WAIT: Hold on
+STOP: Red sign word
+CALL: Phone
+AFTER: Following
+WON: Came in first
+TALK: Chat
+AWAY: Not home
+THAN: Compared with
+HOME: Where the heart is
+NIGHT: Dark hours
+PUT: Place
+GREAT: Terrific
+LAST: Final
+BETTER: Improved
+TOLD: Informed
+NEW: Brand-___
+THINGS: Stuff
+ALWAYS: Every time
+KEEP: Hold on to
+LONG: Lengthy
+YEARS: Decade units
+LEAVE: Depart
+DOES: Carries out
+MONEY: Cash
+AROUND: Nearby
+NAME: What you're called
+PLACE: Spot
+EVER: At any time
+FATHER: Dad
+MADE: Created
+WHICH: What one?
+BIG: Large
+DONE: Finished
+HELLO: Greeting
+GIRL: Young lady
+FINE: Okay
+THANKS: Much obliged
+WANTED: Poster word
+KIND: Gentle
+COMING: On the way
+HOUSE: Home
+BEING: Creature
+COURSE: Meal part
+STAY: Remain
+LEFT: Departed
+ENOUGH: Sufficient
+CAME: Arrived
+MAY: Spring month
+MOTHER: Mom
+WRONG: Incorrect
+WORLD: Globe
+BAD: Not good
+MIGHT: Strength
+THREE: Trio
+TODAY: This day
+LISTEN: Hear me out
+HEAR: Listen
+ASK: Inquire
+OWN: Possess
+SAME: Identical
+SHOW: Display
+ELSE: Otherwise
+FOUND: Located
+NEXT: Following
+CARE: Concern
+CAR: Auto
+TRY: Attempt
+WOMAN: Lady
+MANY: Lots
+MIND: Brain
+FRIEND: Pal
+BEST: Top
+BOY: Lad
+JOB: Work
+SAW: Toothy tool
+FAMILY: Kin
+BABY: Infant
+ROOM: Space
+MOVE: Relocate
+MOST: Majority
+SEEN: Spotted
+LIVE: Not taped
+MISS: Fail to hit
+BOTH: The two
+ONCE: One time
+READY: Prepared
+HEAD: Noggin
+CALLED: Phoned
+IDEA: Notion
+KNEW: Was aware
+HOLD: Grip
+HAPPY: Glad
+DOOR: Entry
+SUCH: Like that
+PRETTY: Lovely
+TOOK: Grabbed
+WHOLE: Entire
+START: Begin
+USE: Employ
+WHILE: During
+SINCE: From then on
+WIFE: Spouse
+DAYS: Weekdays, e.g.
+GUESS: Estimate
+MATTER: Stuff
+MEET: Get together
+BRING: Carry along
+RUN: Jog
+HARD: Not soft
+MYSELF: Me, reflexively
+SCHOOL: Class place
+GONE: Departed
+SAYING: Proverb
+PHONE: Call
+LOOKS: Appearance
+FEW: Not many
+OPEN: Not shut
+ANYONE: Anybody
+HOPE: Wish
+FACE: Visage
+LOST: Missing
+POLICE: Cops
+EXCUSE: Alibi
+TURN: Rotate
+WANTS: Desires
+SAYS: Speaks
+TRUE: Not false
+HEART: Ticker
+SOON: Shortly
+EACH: Every
+WORRY: Fret
+LATER: See you ___
+YEAR: Twelve months
+WATCH: Wrist timepiece
+MUSIC: Tunes
+HAND: Applause, informally
+HAVING: Owning
+DOCTOR: Physician
+SIT: Take a seat
+EAT: Dine
+YOUNG: Youthful
+SECOND: Runner-up spot
+WATER: H2O
+PERSON: Individual
+KIDS: Children
+LATE: Tardy
+STUFF: Things
+UNDER: Beneath
+MINUTE: Sixty seconds
+PAY: Wages
+CRAZY: Wild
+FORGET: Fail to remember
+KID: Joke around
+GAVE: Donated
+HAPPEN: Occur
+FIVE: Fingers on a hand
+DRINK: Beverage
+FAR: Distant
+KNOWS: Is aware
+ITS: Belonging to it
+SHUT: Closed
+HIT: Smash success
+TAKING: Grabbing
+EASY: Simple
+TIMES: Multiplied by
+CHECK: Bank slip
+HANDS: Clock pointers
+DEAL: Bargain
+MEANS: Way
+POINT: Tip
+INSIDE: Indoors
+MAKES: Builds
+ASKED: Inquired
+MINE: Ore source
+MAKING: Creating
+BODY: Torso and limbs
+AFRAID: Scared
+SLEEP: Snooze
+CHANCE: Opportunity
+DEAR: Letter opener
+QUITE: Very
+FOUR: Quartet
+ANYWAY: Regardless
+CLOSE: Near
+PARTY: Celebration
+FUN: Enjoyment
+WORD: Promise
+COMES: Arrives
+SHALL: Will
+STORY: Tale
+NUMBER: Digit
+LEAST: Smallest amount
+HURT: Injured
+WISH: Hope
+MOMENT: Instant
+FIGHT: Brawl
+WEEK: Seven days
+GIRLS: Young ladies
+REST: Relax
+FIRE: Flames
+GAME: Contest
+NOBODY: No one
+SIDE: Flank
+STAND: Rise
+THOUGH: However
+CUT: Slice
+SISTER: Sibling
+CHILD: Kid
+GOES: Leaves
+HOURS: Business times
+SPEAK: Talk
+BEHIND: In back of
+TRUTH: Fact
+LADY: Woman
+GETS: Obtains
+REASON: Logic
+BREAK: Recess
+CITY: Metropolis
+WALK: Stroll
+TOWN: Village
+TRUST: Faith
+MET: Encountered
+OFFICE: Workplace
+YOURS: Sign-off word
+HIGH: Tall
+WOW: Amazing!
+COUPLE: Pair
+HALF: Fifty percent
+COOL: Chilly
+FREE: No charge
+EITHER: One or the other
+SEEMS: Appears
+POWER: Strength
+BUY: Purchase
+HONEY: Bee product
+TRIED: Attempted
+FRONT: Forward part
+TEAM: Squad
+ANSWER: Reply
+BOYS: Lads
+LINE: Queue
+SEND: Mail
+NEWS: Headlines
+BED: Sleep spot
+HURRY: Rush
+FULL: Stuffed
+MONTHS: Calendar units
+SAVE: Rescue
+BECOME: Turn into
+ALONG: Forward
+HATE: Loathe
+FOOD: Grub
+LIGHT: Not heavy
+DOG: Pooch
+CLEAR: See-through
+FACT: Truth
+SIX: Half dozen
+FUNNY: Hilarious
+BLACK: Ink color
+ALIVE: Living
+PICK: Choose
+LIVING: Alive
+AHEAD: In front
+LOSE: Misplace
+PLAN: Scheme
+DINNER: Evening meal
+SORT: Organize
+BOSS: Manager
+TAKEN: Seized
+SAFE: Secure
+BOOK: Novel
+SENT: Mailed
+WHITE: Snow color
+HOUR: Sixty minutes
+LIVES: Cats have nine
+SOUNDS: Noises
+SICK: Ill
+SCARED: Frightened
+UNCLE: Aunt's husband
+POOR: Broke
+RED: Ruby color
+PAST: Bygone days
+EARTH: Our planet
+SHOOT: Film a scene
+TOUCH: Feel
+SOUND: Noise
+TOP: Lid
+ASKING: Inquiring
+GLAD: Pleased
+HUMAN: Person
+DRIVE: Steer
+HAIR: Locks
+LUCK: Fortune
+AIR: Breath
+FAST: Quick
+COLD: Chilly
+SEEM: Appear
+WORDS: Vocabulary
+STREET: Road
+DANCE: Boogie
+OTHERS: Everyone else
+CATCH: Grab
+FOLLOW: Trail
+SENSE: Feeling
+LIE: Fib
+MASTER: Expert
+KNOWN: Famous
+DREAM: Night vision
+VOICE: Singer's instrument
+SWEET: Sugary
+RATHER: Somewhat
+FELT: Craft fabric
+SIGN: Signature
+LUCKY: Fortunate
+LONGER: More lengthy
+WORKED: Labored
+QUIET: Silent
+LOOKED: Glanced
+PULL: Tug
+BEAT: Rhythm
+COFFEE: Morning brew
+RETURN: Come back
+SECRET: Hush-hush
+WEEKS: Fortnight halves
+DATE: Calendar square
+SEEING: Dating
+FALL: Autumn
+GIVEN: Granted
+FAULT: Blame
+TAKES: Grabs
+SONG: Tune
+FUTURE: Tomorrow
+LOVED: Adored
+ROAD: Highway
+CALM: Serene
+TURNED: Rotated
+DROP: Bead of liquid
+LADIES: Women
+LEARN: Study
+STEP: Stair
+EARLY: Ahead of time
+CLEAN: Spotless
+PIECE: Part
+THROW: Toss
+LAND: Touch down
+WONDER: Marvel
+WORTH: Value
+GIVING: Generous
+QUICK: Speedy
+MOVING: Touching
+FIGURE: Shape
+STATE: Ohio or Texas
+STRONG: Powerful
+NONE: Zero
+ONES: Singles
+WORKS: Functions
+WEIRD: Odd
+LAW: Rule of the land
+CHIEF: Head honcho
+PASS: Go by
+TIRED: Sleepy
+CLASS: School period
+KEPT: Held on to
+WAKE: Stop sleeping
+WORSE: Not as good
+BUSY: Swamped
+KISS: Smooch
+COURT: Tennis surface
+AGE: Years old
+SHIP: Ocean liner
+MARRY: Wed
+MEANT: Intended
+SELL: Put up for sale
+DARK: Unlit
+MOVIE: Film
+RIDE: Lift
+MOUTH: River's end
+BORN: Delivered
+FILM: Movie
+MONTH: About four weeks
+LYING: Fibbing
+TRAIN: Choo-choo
+WEAR: Have on
+HOTEL: Inn
+ROUND: Circular
+SING: Croon
+BLUE: Sky color
+NEAR: Close by
+BROKE: Penniless
+TABLE: Dining surface
+ROCK: Stone
+BUDDY: Pal
+USING: Employing
+FLOOR: Ground level
+RAN: Sprinted
+SWEAR: Take an oath
+SPEND: Shell out
+RING: Wedding band
+ARMY: Troops
+LEAD: Pencil filler
+FAIR: Just
+SUN: Our star
+FOOL: Jester
+CLUB: Golf stick
+GROUP: Bunch
+JOIN: Sign up
+FEAR: Dread
+PEACE: Calm
+FORCE: Might
+SHORT: Not tall
+ENJOY: Relish
+CRIME: Law-breaking act
+COUNT: Tally
+LUNCH: Midday meal
+RADIO: AM or FM
+BALL: Fancy dance
+PAPER: Newsprint
+BOAT: Dinghy
+GOLD: First-place metal
+BAR: Candy ___
+FISH: Angle
+EIGHT: Octet number
+FELL: Tumbled
+COVER: Book jacket
+DEEP: Profound
+STAR: Twinkler
+AGREE: Concur
+STICK: Twig
+OFFER: Bid
+SMART: Clever
+HIDE: Conceal
+BANK: Riverside
+TRIP: Journey
+RELAX: Chill out
+BRAIN: Thinker
+FIX: Repair
+ANGRY: Mad
+PARK: Green space
+SOUL: Spirit
+AGENT: Spy
+BLOW: Puff
+DRESS: Gown
+SCENE: Movie bit
+SAVED: Rescued
+MESS: Clutter
+TOUGH: Hard
+FEELS: Senses
+CELL: Phone type
+CARD: Greeting ___
+FLY: Soar
+LAUGH: Chuckle
+SMELL: Odor
+OFTEN: Frequently
+CALLS: Phones
+SPENT: Used up
+THIRD: Bronze place
+VISIT: Drop by
+MOVED: Relocated
+PROVE: Demonstrate
+WALL: Room divider
+SEAT: Chair
+CRY: Weep
+LIVED: Resided
+QUEEN: Chess power piece
+COPS: Officers
+SAKE: Benefit
+CARRY: Tote
+TEACH: Instruct
+UPSET: Surprise win
+GREEN: Grass color
+LIKED: Enjoyed
+CUTE: Adorable
+EVIL: Wicked
+JOKE: Gag
+HUGE: Enormous
+HOLY: Sacred
+STORE: Shop
+JAIL: Lockup
+LIKES: Enjoys
+DOUBT: Uncertainty
+CAT: Purring pet
+SHOP: Store
+WROTE: Penned
+QUIT: Stop
+FIELD: Meadow
+WINE: Merlot, e.g.
+SOUTH: Down on a map
+SLOW: Not fast
+GLASS: Window material
+CASH: Bills
+WHOSE: Belonging to whom
+PLANE: Jet
+PUSH: Shove
+NORTH: Up on a map
+MADAM: Ma'am
+GIFT: Present
+TRUCK: Pickup
+BEAR: Grizzly
+BOARD: Plank
+GRAB: Snatch
+BEER: Pub pint
+STUCK: Jammed
+MAGIC: Sorcery
+RULES: Game instructions
+REACH: Extend
+WIND: Breeze
+GIVES: Donates
+UPON: On top of
+BUS: City transit
+DIRTY: Grimy
+LOTS: Plenty
+SHOES: Footwear
+JUMP: Leap
+RID: Free of
+KNOCK: Rap on the door
+OWE: Be in debt
+GROW: Sprout
+WORST: Least good
+RIVER: Flowing water
+AUNT: Uncle's wife
+FAT: Plump
+FINAL: Last
+MOON: Night light
+ARMS: Limbs
+TURNS: Rotates
+MATCH: Game
+GRAND: Impressive
+PRESS: Push
+FOOT: Twelve inches
+TYPE: Kind
+RINGS: Jewelry
+NAMED: Called
+RACE: Sprint
+RISK: Gamble
+BOOKS: Library holdings
+FIT: In shape
+SMOKE: Chimney output
+FAVOR: Good turn
+SMILE: Grin
+GUARD: Sentry
+BEGIN: Start
+ENEMY: Foe
+ALLOW: Permit
+APART: Separated
+DUTY: Obligation
+SUIT: Business attire
+BELL: Ringer
+WEST: Sunset direction
+LEGS: Table supports
+HERO: Saver
+STAGE: Platform
+BUNCH: Cluster
+LOW: Not high
+ADMIT: Confess
+NAMES: Labels
+ARM: Limb
+STEAL: Swipe
+KICK: Punt
+TWICE: Two times
+CROSS: Annoyed
+WAYS: Methods
+GAS: Fuel
+WASTE: Squander
+FIRED: Let go
+TASTE: Flavor
+FORM: Shape
+SOLD: Bought by someone
+SILLY: Goofy
+BUILD: Construct
+HOLE: Pit
+TRACK: Running oval
+LOCK: Bolt
+LEG: Limb
+VIDEO: Clip
+FRESH: New
+SKY: Blue above
+STOLE: Swiped
+STUDY: Cram
+BURN: Scorch
+CROWD: Throng
+TREAT: Snack
+ROLL: Dinner bread
+COST: Price
+EMPTY: Vacant
+LEVEL: Flat
+NOSE: Sniffer
+PLANS: Blueprints
+BUILT: Constructed
+BAND: Group
+RAISE: Lift
+POP: Soda
+NECK: Collar spot
+WARM: Toasty
+EXTRA: Spare
+HEAVY: Weighty
+DOGS: Pooches
+WILD: Untamed
+KEEPS: Holds
+CAMP: Tent site
+SHAME: Disgrace
+WHOM: To ___ it may concern
+BIRD: Robin
+KEYS: Piano parts
+RAIN: Showers
+AWFUL: Terrible
+LARGE: Big
+LOCAL: Nearby
+STONE: Rock
+PANTS: Trousers
+SKIN: Hide
+BEACH: Shore
+FAITH: Belief
+BEG: Plead
+COOK: Chef
+HALL: Corridor
+MAIN: Chief
+KNIFE: Cutter
+DEVIL: Imp
+HAT: Cap
+CODE: Cipher
+NOTE: Memo
+DUE: Owed
+STARS: Celebs
+CARS: Autos
+FOLKS: People
+SHOWS: Programs
+BLIND: Window shade
+GHOST: Spirit
+TIGHT: Snug
+TELLS: Informs
+LIES: Fibs
+NOR: Neither's partner
+SPEED: Velocity
+RULE: Govern
+TRIAL: Court case
+SPOKE: Wheel rod
+FILE: Folder
+ANGEL: Halo wearer
+TAPE: Sticky roll
+MILK: Dairy drink
+VOTE: Ballot choice
+SUPER: Great
+PLAYS: Stage shows
+COPY: Duplicate
+PLUS: And
+CAKE: Party dessert
+AMONG: In the midst of
+CREW: Team
+MEAT: Butcher's goods
+SIZE: Dimensions
+COLOR: Hue
+LOUD: Noisy
+SIGHT: Vision
+GAMES: Contests
+COACH: Trainer
+SERVE: Tennis start
+IDEAS: Notions
+OLDER: Senior
+PACK: Wolf group
+TRICK: Prank
+TEETH: Smile parts
+TRULY: Sincerely
+NURSE: Caregiver
+FAKE: Phony
+OIL: Lube
+ONTO: On top of
+VIEW: Vista
+CHAIR: Seat
+HURTS: Aches
+FILL: Top off
+BROWN: Chocolate color
+HEADS: Coin side
+SHIRT: Tee
+GUEST: Visitor
+CARDS: Deck
+BALLS: Spheres
+ENDED: Finished
+WASH: Clean
+HEAT: Warmth
+AWARE: Conscious
+MALE: Man
+BASE: Foundation
+LIFT: Raise
+LAB: Science room
+PROOF: Evidence
+CREAM: Dairy topping
+TOTAL: Sum
+THREW: Tossed
+BIRTH: Delivery
+NOISE: Racket
+NUTS: Crazy
+BIRDS: Fliers
+OURS: Belonging to us
+BUCKS: Dollars
+UGLY: Unsightly
+FOCUS: Concentrate
+OPENS: Unlocks
+EXIST: Be
+DRAW: Sketch
+ENDS: Finishes
+JOY: Delight
+ISSUE: Magazine copy
+SWORD: Blade
+WEAK: Frail
+TINY: Wee
+DESK: Work table
+POOL: Swim spot
+GANG: Crew
+BITE: Chomp
+MAYOR: City leader
+STAFF: Employees
+LINES: Script parts
+UNIT: Single thing
+FAN: Admirer
+FATE: Destiny
+SPLIT: Divide
+ADD: Sum up
+ALARM: Wake-up call
+SLEPT: Snoozed
+ENTER: Go in
+BRAVE: Bold
+PIG: Oinker
+MODEL: Runway walker
+FLAT: Apartment
+BASED: Founded
+CARES: Worries
+PATH: Trail
+SOFT: Gentle
+HARM: Hurt
+STYLE: Fashion
+SEES: Spots
+SPARE: Extra tire
+SHAKE: Milk drink
+LOOSE: Slack
+SNOW: Winter flakes
+LAKE: Inland water
+ROOF: House top
+PAINT: Color
+PAL: Buddy
+NAKED: Bare
+POST: Mail
+SUGAR: Sweetener
+DOORS: Entries
+WET: Soaked
+BLOCK: City square
+FANCY: Elegant
+CHEF: Cook
+DIG: Excavate
+CHEST: Treasure box
+TRADE: Swap
+GATE: Fence opening
+EARS: Hearing pair
+STORM: Tempest
+HILL: Small mountain
+EGGS: Dozen
+LOVER: Sweetheart
+BREAD: Loaf
+LEGAL: Lawful
+ILL: Sick
+MOOD: Frame of mind
+OWNER: Proprietor
+LOSS: Defeat
+RENT: Monthly payment
+TREES: Forest
+RUSH: Hurry
+ROUGH: Coarse
+PAIR: Duo
+RUNS: Jogs
+FARM: Ranch
+BIKE: Two-wheeler
+GREW: Got bigger
+PARTS: Pieces
+CASES: Suitcases
+RUIN: Wreck
+CLOCK: Timepiece
+OCEAN: Atlantic or Pacific
+TOUR: Guided trip
+THIEF: Robber
+SMITH: Metal worker
+BONES: Skeleton parts
+PLANT: Fern or ivy
+BLESS: Gesundheit alternative
+CRASH: Collision
+LOWER: Reduce
+EVENT: Happening
+SHAPE: Form
+ROYAL: Kingly
+CHEAP: Inexpensive
+TEARS: Crying drops
+AVOID: Steer clear of
+JOBS: Careers
+GROWN: Adult
+GIANT: Huge
+WOODS: Forest
+SCARE: Spook
+STOPS: Halts
+FINDS: Discoveries
+CHINA: Fine dishes
+BATH: Tub soak
+HIRED: Employed
+SITE: Location
+LED: Guided
+HORN: Car honker
+PITY: Sympathy
+RISE: Get up
+FIXED: Repaired
+DATA: Facts and figures
+JURY: Twelve in a box
+WALLS: Room sides
+MEAL: Dinner
+SCARY: Frightening
+GRAVE: Serious
+ROLE: Part
+FACES: Mugs
+BADLY: Poorly
+SHOCK: Jolt
+PIZZA: Pie with slices
+IMAGE: Picture
+PLATE: Dish
+MERCY: Compassion
+SHOTS: Photos
+TRAP: Snare
+BANG: Loud noise
+DROVE: Steered
+SOUP: Bowl of broth
+SAT: Took a seat
+WOUND: Coiled
+HUNT: Search
+RAT: Rodent
+TERMS: Conditions
+CRACK: Split
+CHOSE: Picked
+STOOD: Was upright
+BELOW: Under
+MARCH: Parade step
+PURE: Clean
+MAIL: Letters
+SPELL: Witch's chant
+FREAK: Fanatic
+WOOD: Lumber
+AWAKE: Up
+FIRM: Solid
+PRIME: Peak
+PIANO: Keyboard instrument
+MOVES: Dance steps
+GODS: Olympians
+VALUE: Worth
+UNION: Merger
+MEDIA: Press
+TAXI: Cab
+IRON: Press clothes
+SONGS: Tunes
+PRIDE: Lion group
+PILLS: Tablets
+SWIM: Do laps
+HOOK: Coat holder
+METAL: Iron or tin
+LAID: Placed
+TEXT: Message
+RATE: Speed
+ZERO: Nothing
+CANDY: Sweets
+BONE: Dog's chew
+TIED: Even
+EDGE: Rim
+LOAD: Burden
+BOOM: Loud blast
+BAGS: Luggage
+TIP: Gratuity
+FAIL: Flunk
+BRIDE: Gown wearer
+CLAIM: Assert
+SOLVE: Crack
+THEME: Topic
+FALSE: Untrue
+CAST: Actors
+THOU: You, old-style
+EGG: Omelet base
+PUNCH: Party drink
+WOKE: Got up
+FALLS: Niagara feature
+WITCH: Broom rider
+WARN: Caution
+DUST: Shelf film
+TEAR: Rip
+TIRES: Wheels
+TOAST: Browned bread
+WISE: Sage
+NOTES: Memos
+ROOMS: Hotel units
+HATED: Loathed
+RICE: Sushi grain
+STEPS: Stairs
+BEAST: Monster
+COW: Moo maker
+FILES: Folders
+SIGNS: Posters
+DRAG: Pull
+HUNG: Suspended
+EVE: Night before
+JAPAN: Glossy black lacquer
+SHIFT: Work period
+EXACT: Precise
+GOAL: Target
+SCORE: Points
+ROW: Line of seats
+MARKS: Grades
+SALE: Discount event
+CURE: Remedy
+ARMED: Equipped
+GRADE: Score
+JUICE: OJ
+WIDE: Broad
+TOWER: Tall structure
+WHEEL: Tire
+FRUIT: Apple or pear
+TALKS: Chats
+RANGE: Stove
+PIE: Dessert
+YOUTH: Young people
+POT: Pan
+EATEN: Consumed
+KNEES: Leg joints
+MASS: Bulk
+ALIEN: Martian
+HELPS: Assists
+ROUTE: Path
+TRACE: Hint
+NASTY: Mean
+TESTS: Exams
+ROCKS: Stones
+DUMP: Landfill
+RUDE: Impolite
+CLUE: Hint
+AMEN: Prayer ender
+MERRY: Jolly
+ZONE: Area
+SNAKE: Serpent
+LILY: Easter flower
+ACTOR: Performer
+ANGER: Rage
+SHARP: Keen
+SQUAD: Team
+WAVE: Surf
+KINDS: Types
+BORED: Uninterested
+CHAIN: Links
+BULL: Ring charger
+FULLY: Completely
+CURSE: Hex
+HIRE: Employ
+PUTS: Places
+BLOWS: Puffs
+SONS: Boys
+HUG: Embrace
+LOSER: Runner-up, harshly
+CLIMB: Scale
+SEEK: Search
+EARN: Make
+TRASH: Garbage
+PRIZE: Award
+DEBT: What's owed
+WIRE: Cable
+THEE: You, old-style
+STOCK: Inventory
+FACTS: Truths
+TAIL: Wagger
+BRAVO: Well done!
+WINGS: Plane parts
+TANK: Fish home
+GLORY: Fame
+APPLE: Orchard fruit
+ROPE: Cord
+DUCK: Quacker
+YARD: Three feet
+LACK: Shortage
+FILMS: Movies
+SALT: Shaker staple
+FLESH: Skin
+SAND: Beach stuff
+HATES: Loathes
+FED: Nourished
+SHIPS: Fleet
+CHAT: Talk
+MUMMY: Wrapped pharaoh
+BAY: Inlet
+SLIP: Trip
+PINK: Rosy
+PANIC: Alarm
+MINDS: Brains
+BELT: Waist strap
+TIGER: Striped cat
+SAINT: Holy one
+TASK: Chore
+SOLID: Firm
+DOLL: Toy figure
+MAID: Housekeeper
+BOW: Gift topper
+CHICK: Baby bird
+DEMON: Fiend
+THIN: Slim
+CROWN: Royal topper
+DOZEN: Twelve
+SWING: Porch seat
+DIRT: Soil
+HITS: Smash songs
+DENY: Refuse
+MIXED: Blended
+STAYS: Remains
+WINS: Victories
+LETS: Allows
+CRUEL: Mean
+MASK: Disguise
+BURY: Inter
+LOAN: Borrowed money
+DISH: Plate
+ASKS: Inquires
+DAILY: Every day
+BOUND: Leap
+NAVY: Dark blue
+GUIDE: Lead
+GUTS: Courage
+COUCH: Sofa
+CHEER: Root
+SHOE: Sneaker
+TITLE: Name
+SHY: Bashful
+FEVER: High temperature
+FLASH: Instant
+SIDES: Flanks
+BOWL: Cereal holder
+DRAMA: Theater
+LAWS: Rules
+JOINT: Knee or elbow
+BOOTS: Footwear
+CIVIL: Polite
+LION: King of beasts
+SHINE: Gleam
+JOKES: Gags
+TRAIL: Path
+FLAG: Banner
+SHOUT: Yell
+GEAR: Equipment
+LANE: Road strip
+BLAST: Explosion
+AGES: Eons
+BARS: Candy units
+FIFTH: After fourth
+TERM: Semester
+SELF: Ego
+RIP: Tear
+SWEAT: Perspire
+COSTS: Prices
+GYM: Workout spot
+CRUSH: Squash
+SUITS: Business outfits
+CAVE: Cavern
+WING: Bird part
+NOBLE: Aristocrat
+MIX: Blend
+GOLF: Links game
+FOX: Sly animal
+TAX: Levy
+GROSS: Yucky
+SKULL: Head bone
+SHOWN: Displayed
+BAT: Cave flier
+PRINT: Type
+BILLS: Dollars
+SAUCE: Gravy
+GRASS: Lawn
+CHEAT: Copy answers
+CAP: Hat
+STEEL: Strong alloy
+WIPE: Clean
+BURNS: Scorches
+CABIN: Log home
+BOND: Tie
+SHEEP: Wool source
+DECK: Patio
+FANS: Admirers
+BRAND: Label
+CATS: Felines
+FUEL: Gas
+VIRUS: Bug
+PLAIN: Simple
+ROBOT: Machine
+LAD: Boy
+MILE: 5,280 feet
+WALKS: Strolls
+SEAL: Barking swimmer
+WORE: Had on
+PURSE: Handbag
+CELLS: Jail rooms
+EXIT: Way out
+TOY: Plaything
+GAIN: Profit
+LINK: Chain part
+TEAMS: Squads
+BEEF: Steak meat
+USES: Employs
+WAVES: Surf
+EQUAL: Even
+CHILL: Relax
+SPIT: Roasting rod
+BUG: Insect
+NERVE: Courage
+STAKE: Tent peg
+PORT: Harbor
+UNITS: Measures
+BAIL: Release money
+CAGE: Bird home
+SEATS: Chairs
+AIM: Goal
+THICK: Dense
+SPORT: Game
+BASIC: Simple
+NAIL: Fastener
+EASE: Comfort
+FORTH: Forward
+FETCH: Retrieve
+BANKS: Riversides
+GUILT: Remorse
+TUNE: Melody
+WOO: Court
+BLOWN: Puffed
+HAIL: Ice pellets
+BOOTH: Stall
+POUR: Rain hard
+WRAP: Burrito cousin
+TRUNK: Elephant's nose
+HOMES: Houses
+DRANK: Sipped
+OWNS: Has
+THUS: Therefore
+PIPE: Tube
+GRAY: Ash color
+GOODS: Merchandise
+SALAD: Greens
+LOYAL: Faithful
+PIT: Peach center
+HILLS: Small mountains
+EXAM: Test
+FAIRY: Pixie
+FRAME: Picture border
+HABIT: Routine
+FLOW: Stream
+HOLES: Gaps
+LEND: Loan
+STRIP: Band
+MONK: Friar
+SOULS: Spirits
+BELLY: Tummy
+TRIES: Attempts
+WARD: Hospital wing
+HOPES: Wishes
+SINK: Basin
+LIMIT: Cap
+GIFTS: Presents
+HOPED: Wished
+WIVES: Spouses
+POPE: Vatican head
+CRIED: Wept
+BELLS: Chimes
+HOST: Party giver
+ODDS: Chances
+MUD: Wet dirt
+SETS: Tennis units
+CLOUD: Sky puff
+HERS: Not his
+FLIES: Soars
+HID: Concealed
+YELL: Shout
+RATS: Rodents
+PITCH: Throw
+HOLDS: Grips
+ACE: Top card
+ACES: Nails the test
+ACHE: Throb
+ACHY: Sore all over
+ACTED: Performed
+ADAPT: Adjust
+ADDS: Tacks on
+ADEPT: Skilled
+AFAR: From a distance
+AIDE: Assistant
+AIRS: Broadcasts
+AISLE: Grocery row
+AKIN: Related
+ALAS: Sadly
+ALDER: Birch relative
+ALIAS: Fake name
+ALIENS: Martians
+ALOE: Sunburn soother
+ALOOF: Distant
+ALTAR: Wedding spot
+AMASS: Pile up
+AMUSE: Entertain
+ANEW: Once more
+ANGST: Teen worry
+ANISE: Licorice flavor
+ANT: Picnic pest
+AREAS: Zones
+ARIA: Opera solo
+ARISE: Get up
+ASPIRE: Aim high
+ASSET: Plus
+ATLAS: Map book
+ATOMS: Tiny particles
+ATONE: Make amends
+ATOP: On top of
+ATTAIN: Reach
+ATTIC: Top-floor storage
+AUDIO: Sound
+AUDIT: Tax review
+AUTO: Car
+AVERT: Head off
+AWARD: Prize
+BADGE: Sheriff's star
+BARGE: Flat cargo boat
+BASIS: Foundation
+BEDS: Bunks
+BEE: Honey maker
+BEES: Hive dwellers
+BETA: Second Greek letter
+BETS: Wagers
+BIB: Baby's napkin
+BIN: Storage box
+BLED: Ran, like dye
+BONDS: Ties
+BONUS: Extra pay
+BRACE: Support
+BRAN: Cereal fiber
+BREED: Dog type
+BULGE: Bump
+CADDY: Golf bag carrier
+CANE: Walking stick
+CARED: Gave a hoot
+CARP: Koi relative
+CHAMP: Winner
+CHOSEN: Picked
+CITE: Quote
+CLAN: Family group
+CLAP: Applaud
+COATED: Covered
+COCA: Andean shrub
+COLON: Punctuation mark
+COLUMN: Pillar
+COMIC: Funny person
+CONES: Pine tree output
+COT: Camp bed
+CRAVE: Long for
+CRAZE: Fad
+CROW: Black bird
+CURRY: Spicy dish
+CYNIC: Doubter
+DALES: Valleys
+DASH: Sprint
+DEEDS: Acts
+DELAY: Postpone
+DELTA: River mouth
+DENTS: Dings
+DINER: Roadside eatery
+DIRE: Dreadful
+DITTO: Same here
+DODO: Extinct bird
+DOE: Female deer
+DONOR: Giver
+DOVES: Peace birds
+DREAD: Fear
+DYE: Hair color
+EASEL: Painter's stand
+EDGES: Borders
+EGO: Self-image
+ELF: Santa's helper
+ELITE: Top tier
+ELKS: Big deer
+ERASE: Rub out
+ERRORS: Mistakes
+ERUPT: Blow up
+ESTATE: Property
+ESTER: Fruity-smelling compound
+ETHOS: Spirit of a group
+FADE: Dim
+FADING: Dimming
+FAINT: Swoon
+FROST: Ice crystals
+FRY: Cook in oil
+FUDGE: Chocolate treat
+FUR: Coat of hair
+GAG: Joke
+GAP: Space
+GAUGE: Meter
+GEESE: Honkers
+GEL: Hair goo
+GENES: DNA bits
+GENIE: Wish granter
+GLOVE: Mitt
+GORGE: Canyon
+GREY: Ash color, in Britain
+GRIT: Determination
+GUIDED: Led
+GUM: Chewy treat
+HAIRY: Furry
+HAM: Overactor
+HEAVE: Hoist
+HEED: Pay attention to
+HIDDEN: Concealed
+HOIST: Lift
+HOSE: Garden sprayer
+HOSED: Sprayed down
+HOVEL: Shack
+HULL: Ship's body
+ICED: Chilled
+ICES: Chills
+IDEAL: Perfect
+IDLE: Inactive
+IGLOO: Snow house
+INEPT: Clumsy
+INERT: Motionless
+ION: Charged particle
+IRIS: Eye part
+ITEMS: Things
+JUROR: Panel member
+KILT: Scottish skirt
+KNELT: Got down on one knee
+LACES: Shoestrings
+LADEN: Loaded
+LAPEL: Jacket fold
+LARVA: Grub
+LAVA: Volcano flow
+LEAPS: Jumps
+LENSES: Glasses parts
+LINGO: Jargon
+LLAMA: Andean pack animal
+LOADED: Full
+LODGE: Ski cabin
+LONE: Single
+LOOP: Circle
+LOPE: Easy gait
+LORRY: British truck
+LUTE: Old string instrument
+MANTA: Ray type
+MARES: Female horses
+MELEE: Brawl
+MELT: Thaw
+MERIT: Worth
+METER: Parking ___
+MIRE: Bog
+MOB: Crowd
+MONKEY: Banana eater
+MONO: Single-channel sound
+MOO: Cow sound
+MORSE: ___ code
+MUG: Coffee cup
+NEEDED: Required
+NEON: Sign gas
+NESTS: Bird homes
+NET: Goal mesh
+NETS: Catches
+NOISY: Loud
+NOVELS: Books
+NUDGE: Poke
+NYLON: Stocking fabric
+OARS: Rowing gear
+OLIVE: Martini garnish
+OMEN: Sign
+OMENS: Signs
+OOZE: Seep
+OPAL: Iridescent gem
+OPERA: Aria show
+ORANGE: Citrus fruit
+ORB: Sphere
+ORDERS: Commands
+OTTER: River swimmer
+OUTDO: Top
+OVERT: Open
+OWED: In debt
+OXEN: Plow pullers
+PAGES: Book leaves
+PAIL: Bucket
+PALE: Wan
+PAN: Skillet
+PANDA: Bamboo eater
+PANEL: Board
+PANES: Window glass
+PAR: Golf standard
+PECAN: Pie nut
+PEEL: Banana skin
+PELT: Animal hide
+PEP: Energy
+PERIL: Danger
+PESOS: Mexican money
+PEST: Nuisance
+PETS: Cats and dogs
+PINE: Evergreen
+PIPES: Plumbing
+PLUME: Feather
+PLY: Layer
+POISE: Grace
+POLAR: Arctic
+POLE: Flag holder
+POLKA: Lively dance
+PORES: Skin openings
+POSTS: Fence supports
+PREP: Get ready
+PRIEST: Clergyman
+PRINTS: Footmarks
+PUMA: Cougar
+PYRE: Bonfire
+RACES: Contests
+RADAR: Blip detector
+RADON: Radioactive gas
+RAKE: Leaf tool
+RANT: Tirade
+RAP: Knock
+RAVEN: Black bird
+REAP: Harvest
+REDO: Do over
+REDS: Apple colors
+REED: Clarinet part
+REELS: Fishing spools
+RELAY: Baton race
+RERUN: Repeat episode
+RIDGE: Crest
+RISEN: Up
+RODS: Fishing poles
+ROE: Fish eggs
+ROOTS: Origins
+ROSES: Valentine flowers
+ROSY: Pink
+ROTE: Memorization
+RUB: Massage
+RUSE: Trick
+RYE: Deli bread
+SANE: Rational
+SASH: Robe belt
+SCAB: Healing crust
+SCALE: Weigher
+SCOPE: Range
+SEAM: Stitch line
+SEDAN: Four-door car
+SHAH: Former Iranian ruler
+SHEET: Bed linen
+SILO: Grain tower
+SLACK: Loose
+SLAIN: Killed
+SLAM: Shut hard
+SLAP: Smack
+SLEEVE: Shirt arm
+SLING: Arm support
+SLUNG: Hurled
+SNAP: Finger click
+SNEAK: Creep
+SOAK: Drench
+SODAS: Fizzy drinks
+SOLE: Only
+SORE: Achy
+SPAT: Squabble
+SPICE: Seasoning
+SPIRE: Steeple
+SPLAT: Messy sound
+SPREE: Shopping binge
+SPRY: Nimble
+SPUR: Prod
+STEEP: Sharp
+STEW: Hearty dish
+STOOL: Bar seat
+STOW: Put away
+TAB: Bar bill
+TALON: Hawk claw
+TAPAS: Spanish small plates
+TAPES: Records
+TAPS: Faucets
+TARGET: Bull's-eye
+TEASE: Kid
+TENS: Perfect scores
+TENT: Camping shelter
+TENTS: Campsite shelters
+TIDAL: Of the tides
+TIES: Neckwear
+TOES: Little piggies
+TOGA: Roman robe
+TOLL: Road fee
+TOMB: Crypt
+TONGS: Grill tool
+TORE: Ripped
+TORSO: Trunk
+TOTS: Little ones
+TYRE: British wheel
+UDDER: Cow part
+ULCER: Stomach sore
+UNDID: Reversed
+UNDUE: Excessive
+UNITE: Join
+URGES: Impulses
+UTTER: Say
+VALOR: Bravery
+VASE: Flower holder
+VET: Animal doctor
+VILLA: Country house
+VOID: Empty space
+WAGES: Pay
+WAITED: Held on
+WARS: Conflicts
+WEDGE: Cheese slice
+WINDOW: Glass pane
+WIRES: Cables
+WREN: Small songbird
+YEN: Craving
+YULE: Christmas season
+ABACK: Taken ___, surprised
+ABATE: Die down
+ABBEY: Monastery
+ABIDE: Tolerate
+ABODE: Dwelling
+ABUSE: Misuse
+ACED: Nailed, as a test
+ACHED: Throbbed
+ACHES: Pains
+ACID: Lemon juice, chemically
+ACORN: Oak nut
+ACROSS: Clue direction
+ACTION: Lights, camera, ___!
+ACUTE: Sharp
+ADDER: Small venomous snake
+ADHERE: Stick
+ADOPT: Take in
+ADORN: Decorate
+ADULTS: Grown-ups
+AFOOT: Underway
+AGED: Matured, like cheese
+AGILE: Nimble
+AGING: Getting older
+AHOY: Sailor's hello
+AIDS: Helps
+ALBUM: Photo book
+ALERTS: Warnings
+ALIBI: Suspect's story
+ALIKE: Similar
+ALLY: Friend in a fight
+ALPHA: First Greek letter
+ALPINE: Mountainous
+ALTER: Hem, say
+AMBER: Fossil resin
+AMID: In the middle of
+AMISS: Wrong
+ANGELS: Halo wearers
+ANGLE: Corner measure
+ANKLE: Leg joint
+ANNOY: Bug
+ANTS: Picnic pests
+ANVIL: Blacksmith's block
+APES: Gorillas
+APRON: Cook's cover
+ARCH: Curved doorway
+ARDOR: Passion
+ARGON: Noble gas
+ARISES: Comes up
+ARK: Noah's boat
+ARREST: Collar
+ARRIVE: Show up
+ASHES: Fireplace remains
+ASKEW: Crooked
+ASPEN: Quaking tree
+ATOLL: Ring-shaped reef
+AUNTS: Moms' sisters
+AURA: Glow
+AVIAN: Birdlike
+AVID: Keen
+AWAIT: Wait for
+AWE: Wonder
+AWED: Amazed
+AXES: Choppers
+BAKED: Oven-cooked
+BAKING: Making bread
+BARB: Hook point
+BARE: Naked
+BARLEY: Malt grain
+BARN: Hayloft home
+BASH: Party
+BASIL: Pesto herb
+BASIN: Sink
+BASKET: Picnic carrier
+BASTE: Moisten the turkey
+BATON: Relay stick
+BATS: Cave fliers
+BEADY: Small and shiny, like eyes
+BEARS: Grizzlies
+BEAU: Boyfriend
+BEET: Red root
+BEETS: Borscht roots
+BEIGE: Tan shade
+BELAY: Secure a climber's rope
+BELLE: Ball beauty
+BERET: French cap
+BERTH: Ship's bunk
+BESET: Plagued
+BIAS: Slant
+BID: Auction offer
+BINGE: Overdo it
+BINGO: Five in a row!
+BISON: Plains grazer
+BITES: Chomps
+BLEED: Run, like colors
+BLOBS: Gobs
+BLOT: Ink stain
+BLUR: Smudge
+BOA: Feathery scarf
+BOGUS: Fake
+BOILS: Bubbles
+BOO: Spooky shout
+BOOKED: Reserved
+BOOST: Lift
+BORE: Tiresome sort
+BORNE: Carried
+BRIAR: Thorny bush
+BRINE: Pickle juice
+BUDGET: Spending plan
+BURNT: Charred
+CABS: Taxis
+CACTI: Desert plants
+CADET: Trainee officer
+CAGEY: Evasive
+CAKES: Birthday treats
+CALF: Young cow
+CAMEL: Humped beast
+CAMEO: Brief appearance
+CANAL: Man-made waterway
+CANON: Accepted works
+CANT: Hypocritical talk
+CANTO: Long poem section
+CAPE: Superhero cloak
+CAPES: Cloaks
+CARGO: Freight
+CARROT: Bunny's snack
+CART: Shopping ___
+CARVE: Slice the turkey
+CASED: Scoped out
+CEASE: Stop
+CENTS: Pennies
+CHAFF: Husks
+CHAP: Fellow
+CHART: Graph
+CHIN: Jaw point
+CHUG: Gulp down
+CLAMS: Chowder shellfish
+CLASH: Conflict
+CLIP: Paper holder
+CLOAK: Cape
+CLONE: Exact copy
+CLOVE: Garlic bit
+COAL: Lump in a stocking
+COBALT: Deep blue
+COCOA: Hot chocolate
+COD: Fish-and-chips fish
+CODEX: Ancient book
+COIN: Quarter
+COINS: Change
+COLDS: Sniffles
+COLIC: Baby's distress
+COMET: Halley's visitor
+CONE: Ice cream holder
+COOKS: Chefs
+COPING: Managing
+CORK: Bottle stopper
+CORN: Cob veggie
+COTS: Camp beds
+COVE: Small bay
+COVERT: Secret
+COVET: Envy
+COWER: Cringe
+COWS: Herd animals
+CRAB: Pincher
+CRAM: Study hard
+CRANE: Construction lifter
+CRATE: Wooden box
+CREST: Peak
+CRIES: Weeps
+CRUDE: Raw
+CUB: Baby bear
+CURL: Ringlet
+CURVES: Bends
+CUSP: Edge
+DADS: Fathers
+DAM: Beaver's build
+DART: Pub missile
+DARTS: Pub game
+DATED: Old-fashioned
+DEAF: Unable to hear
+DEALT: Handed out
+DEBUT: First appearance
+DEIGN: Stoop
+DELETE: Erase
+DELL: Small valley
+DELVE: Dig in
+DENIM: Jeans fabric
+DENS: Lairs
+DENSE: Thick
+DEUCE: Tie at forty
+DEW: Morning moisture
+DEWY: Moist
+DIGS: Lodgings
+DIM: Faint
+DINED: Ate out
+DOCS: Physicians
+DOILY: Lacy mat
+DOLLY: Hand truck
+DOMAIN: Realm
+DORM: Student housing
+DOSE: Measured amount
+DOTS: Polka ___
+DOVE: Peace bird
+DRAB: Dull
+DRAFT: Breeze
+DRAIN: Sink hole
+DRIES: Air-___
+DRONE: Hum
+DRUID: Celtic priest
+DUEL: Pistols at dawn
+DUET: Song for two
+DUETS: Songs for two
+DUG: Excavated
+DUNCE: Slow student, old-style
+DUO: Pair
+DWARF: Tiny
+DYED: Colored
+EAGLE: Bald bird
+EATS: Grub
+EBONY: Dark wood
+EDGED: Bordered
+EDICT: Decree
+EDIT: Revise
+EDITS: Revisions
+EELS: Slippery swimmers
+ELBOW: Arm joint
+ELDER: Senior
+ELOPE: Run off to wed
+ELUDE: Evade
+ELVES: Santa's helpers
+EMIT: Give off
+EMU: Big flightless bird
+ENACT: Pass, as a law
+ENROLL: Sign up
+ENSUE: Follow
+ENTERS: Comes in
+ENTRY: Doorway
+ENVOY: Diplomat
+ERA: Age
+ERRED: Goofed
+ERROR: Mistake
+ETHIC: Work ___
+EVADE: Dodge
+EVENS: Ties up
+EXERT: Apply
+EXILE: Banish
+FADED: Washed out
+FANG: Snake tooth
+FARCE: Absurd comedy
+FARE: Bus fee
+FARES: Ticket prices
+FARMS: Ranches
+FATAL: Deadly
+FEARS: Phobias
+FEE: Charge
+FEIGN: Fake
+FERAL: Wild
+FEST: Celebration
+FIEND: Monster
+FIERY: Blazing
+FIFE: Small flute
+FIG: Newton fruit
+FILET: Boneless cut
+FILTH: Grime
+FINER: Better
+FINEST: Best
+FIST: Clenched hand
+FLAIL: Thrash
+FLAMES: Fire
+FLAP: Flutter
+FLARE: Signal light
+FLATS: Ballet shoes
+FLEA: Pet pest
+FLEE: Run away
+FLIP: Somersault
+FLIRT: Make eyes at
+FLOOD: Deluge
+FLOP: Dud
+FLORAL: Flowery
+FLOSS: Dental string
+FLUE: Chimney pipe
+FLUTE: Silver woodwind
+FOG: Mist
+FOLLY: Foolishness
+FORD: Cross a stream
+FORGE: Blacksmith's shop
+FORKS: Utensils
+FRAUD: Scam
+FRAY: Fight
+FRET: Worry
+FRIAR: Monk
+FRIES: Burger side
+FRISK: Pat down
+FROG: Pond hopper
+FUSE: Join
+GALA: Fancy party
+GALES: Strong winds
+GALORE: In abundance
+GAMMA: Third Greek letter
+GANGS: Crews
+GAPS: Openings
+GASES: Vapors
+GAUDY: Flashy
+GEARS: Bike parts
+GEM: Jewel
+GILT: Gold-covered
+GIST: Main idea
+GLARE: Dirty look
+GLEE: Joy
+GLOAT: Brag
+GLOBE: World model
+GLOW: Shine
+GLUM: Gloomy
+GNAT: Tiny fly
+GOO: Gunk
+GOOSE: Honker
+GOSH: Golly
+GOWN: Formal dress
+GRAIN: Wheat or oat
+GRASP: Grip
+GRATE: Shred
+GRID: Crossword shape
+GRIDS: Crosswords
+GRIPE: Complain
+GROAN: Moan
+GROWS: Gets bigger
+GUSH: Spurt
+GUST: Wind burst
+GUT: Instinct
+HALE: Healthy
+HANDY: Useful
+HARDY: Sturdy
+HARE: Tortoise's rival
+HARP: Angel's instrument
+HASTE: Hurry
+HAWKS: Raptors
+HEADED: Went
+HEAPS: Piles
+HEDGE: Shrub wall
+HEEDS: Minds
+HEELS: Pumps
+HELMET: Head protector
+HEN: Egg layer
+HENCE: Therefore
+HENNA: Red dye
+HENS: Egg layers
+HIDES: Pelts
+HIKED: Trekked
+HILT: Sword handle
+HIP: Trendy
+HIPPO: River horse
+HISS: Snake sound
+HIVES: Bee homes
+HOES: Garden tools
+HONE: Sharpen
+HONEST: Truthful
+HOODIE: Sweatshirt with a hood
+HOOTS: Owl sounds
+HORNS: Bull's points
+HOSES: Garden sprayers
+HUGS: Squeezes
+HUM: Buzz
+HUMID: Muggy
+HURL: Throw
+ICING: Frosting
+IDIOM: Expression
+IDLY: Lazily
+IDOL: Star
+IMP: Little devil
+INANE: Silly
+INCH: Small step
+INCOME: Earnings
+INK: Pen fluid
+INNER: Inside
+INNS: Lodges
+INPUT: Data entry
+IOTA: Tiny bit
+IRONY: Twist of fate
+ITEM: Thing
+IVORY: Off-white
+JAM: Traffic snarl
+JAR: Pickle holder
+JET: Plane
+JIVE: Swing dance
+JOINED: Signed up
+JUDO: Martial art
+KALE: Leafy green
+KEGS: Barrels
+KICKED: Booted
+KILO: About 2.2 pounds
+KITE: Windy-day flier
+KNIT: Make a scarf
+KNOLL: Grassy mound
+ALPS: Swiss peaks
+BROW: Forehead
+CHOP: Cut up
+CREPT: Tiptoed
+DRAPE: Curtain
+HUFFY: Miffed
+INFER: Deduce
+LABEL: Tag
+LABOR: Work
+LACE: Shoe string
+LACED: Tied, as shoes
+LADLE: Soup scoop
+LADS: Boys
+LAG: Fall behind
+LAIR: Den
+LAKES: Inland waters
+LAMB: Baby sheep
+LAME: Weak, as an excuse
+LAPS: Pool lengths
+LARD: Pig fat
+LASER: Light beam
+LASH: Eyelid hair
+LASSO: Cowboy's rope
+LATEST: Newest
+LATHE: Wood-turning machine
+LEAP: Jump
+LEASE: Rental deal
+LEDGE: Window shelf
+LEECH: Bloodsucker
+LEER: Sly look
+LEMON: Sour fruit
+LENS: Camera part
+LENT: Loaned
+LEVER: Crowbar, e.g.
+LICE: Head pests
+LICKS: Laps up
+LID: Pot top
+LIMBS: Arms and legs
+LINED: Ruled, like paper
+LIP: Mouth edge
+LIRA: Old Italian money
+LISTS: To-dos
+LIVER: Organ
+LIVID: Furious
+LOAF: Bread unit
+LOB: High tennis shot
+LOCKED: Bolted
+LODE: Vein of ore
+LOFTY: High
+LOG: Fire fuel
+LOGOS: Brand symbols
+LOSES: Misplaces
+LOUSE: Head pest
+LUMP: Bump
+LUNAR: Of the moon
+LUNG: Breathing organ
+LUNGE: Fencing move
+LURE: Bait
+LUSH: Green and leafy
+MACRO: Large-scale
+MAGMA: Molten rock
+MAIDEN: First, as a voyage
+MANA: Magic power in games
+MANGO: Tropical fruit
+MANOR: Estate house
+MAPLE: Syrup tree
+MAPS: Atlas pages
+MARS: Red planet
+MATES: Pals
+MATH: Numbers class
+MEATY: Substantial
+MEEK: Timid
+MEMO: Office note
+MEMOS: Office notes
+MENU: List of dishes
+MERE: Simple
+MESA: Flat-topped hill
+MESH: Netting
+MESSY: Untidy
+MICA: Flaky mineral
+MICE: Squeakers
+MILL: Grain grinder
+MIME: Silent performer
+MINCE: Chop fine
+MINES: Ore pits
+MINOR: Under 18
+MINTY: Fresh-tasting
+MINUS: Less
+MIST: Fog
+MITE: Tiny bug
+MITES: Tiny bugs
+MOCHA: Chocolate coffee
+MOCKS: Teases
+MODE: Style
+MOLAR: Back tooth
+MOLE: Lawn tunneler
+MOODS: Frames of mind
+MOORS: Heaths
+MOOSE: Antlered giant
+MOP: Floor cleaner
+MOSS: Forest carpet
+MOTTO: Slogan
+MOUND: Pitcher's spot
+MOURN: Grieve
+MULE: Pack animal
+MULES: Pack animals
+MURAL: Wall painting
+MUSH: Sled dog command
+MUTT: Mixed-breed dog
+NAP: Short sleep
+NASAL: Of the nose
+NAVAL: Of the Navy
+NEEDY: Clingy
+NICKEL: Five cents
+NIECE: Sibling's daughter
+NINTH: After eighth
+NOTCH: Nick
+NOTING: Observing
+NOVEL: Book
+NUMB: Without feeling
+NUT: Bolt partner
+OAKS: Acorn trees
+OASIS: Desert spring
+OATHS: Vows
+OCCUR: Happen
+ODOR: Smell
+ODORS: Smells
+OGLE: Stare rudely
+OGRES: Swamp brutes
+OILS: Paints
+OILY: Greasy
+OLDEN: Long-ago
+ONION: Tear-jerker
+OOZES: Seeps
+OPT: Choose
+ORACLE: Prophet
+ORBIT: Path around
+ORBS: Spheres
+ORGAN: Church instrument
+ORIENT: Get your bearings
+OUNCE: Sixteenth of a pound
+OUST: Kick out
+OUTER: Exterior
+OVAL: Egg shape
+OVEN: Baker's box
+OWES: Is in debt
+OWL: Night hooter
+OWLS: Night hooters
+OWNERS: Proprietors
+PACED: Walked back and forth
+PAD: Notebook
+PADS: Shoulder ___
+PAGAN: Heathen
+PALER: Whiter
+PALMS: Beach trees
+PANE: Window glass
+PANELS: Boards
+PANGS: Sharp pains
+PANS: Skillets
+PANSY: Velvety flower
+PARKA: Hooded coat
+PASTE: Glue
+PATENT: Invention protection
+PATIO: Backyard deck
+PAVE: Blacktop
+PEAK: Summit
+PEAKS: Summits
+PEARL: Oyster gem
+PEAS: Pod veggies
+PEDAL: Bike part
+PEEK: Quick look
+PEELS: Banana skins
+PEEP: Chick sound
+PEER: Equal
+PEG: Hook
+PERCH: Bird's rest
+PERK: Job bonus
+PEWS: Church benches
+PHASE: Stage
+PIER: Dock
+PIETY: Devotion
+PIGGY: ___ bank
+PIGS: Oinkers
+PIKE: Toothy fish
+PILE: Heap
+PILL: Tablet
+PILLOW: Head rest
+PIN: Bowling target
+PINCH: Small amount
+PINS: Bowling targets
+PINTO: Spotted horse
+PIXIE: Sprite
+PLAZA: Town square
+PLEAD: Beg
+POACH: Cook in simmering water
+POD: Pea case
+PODS: Pea cases
+POEM: Verse
+POISED: Composed
+POKED: Prodded
+POKER: Card game
+POLES: Ski sticks
+POLIO: Disease beaten by a vaccine
+POND: Duck's home
+POOLS: Swim spots
+POSE: Model's stance
+POURS: Rains hard
+PRAWN: Big shrimp
+PRICES: Costs
+PRIOR: Earlier
+PROP: Stage item
+PRUNE: Trim
+PULLS: Tugs
+PULP: OJ bits
+PUNT: Fourth-down kick
+PUPS: Young dogs
+PURGE: Clear out
+PURR: Cat's hum
+PURRS: Cat hums
+RABBI: Synagogue leader
+RABID: Fanatical
+RACED: Sped
+RAFT: River floater
+RAGES: Fumes
+RAIDS: Surprise attacks
+RAISED: Lifted
+RAMS: Butting sheep
+RANKS: Ratings
+RAPID: Swift
+RASP: Coarse file
+RATES: Scores
+RAVE: Glowing review
+RAW: Uncooked
+REAR: Back
+REARS: Raises
+REEDS: Marsh grasses
+REEL: Fishing spool
+REGION: Area
+RELIC: Artifact
+RELY: Depend
+RENEW: Extend
+RENTS: Leases
+REPEL: Drive off
+RESIST: Fight back
+RESTS: Takes a break
+REVEL: Celebrate
+REVUE: Variety show
+RHINO: Horned beast
+RIB: Tease
+RIDES: Lifts
+RIFLE: Rummage
+RINSE: Wash off
+RIOTS: Uproars
+RIPE: Ready to eat
+RISES: Gets up
+RITE: Ceremony
+RIVAL: Competitor
+RIVET: Metal pin
+ROACH: Kitchen pest
+ROADS: Streets
+ROAR: Lion's sound
+ROARS: Lion sounds
+ROBE: Bathrobe
+RODE: Traveled by bike
+RODEO: Bronco show
+ROLES: Parts
+ROLLS: Dinner breads
+ROMP: Frolic
+ROOKIE: Newcomer
+ROOST: Chicken's perch
+ROPED: Lassoed
+ROTS: Decays
+ROUTES: Paths
+ROVE: Wander
+ROWED: Paddled
+RUG: Floor cover
+RULED: Governed
+SABER: Curved sword
+SABLE: Dark fur
+SACK: Bag
+SACRED: Holy
+SAGA: Long tale
+SALON: Hair place
+SALTY: Briny
+SALVE: Ointment
+SAMBA: Brazilian dance
+SAP: Tree fluid
+SATED: Full
+SAUNA: Hot room
+SAVER: Penny-pincher
+SAVES: Rescues
+SAWS: Cutters
+SCALP: Head skin
+SCALY: Like a fish
+SCAM: Con
+SCAN: Skim
+SCAT: Shoo!
+SCENT: Aroma
+SCOFF: Jeer
+SCONE: Tea biscuit
+SCORES: Points
+SEASON: Spring or fall
+SECTS: Groups
+SEEDS: Plant starters
+SEEDY: Shady
+SEEPS: Leaks
+SEER: Prophet
+SEGUE: Transition
+SELLS: Peddles
+SENDS: Mails
+SETUP: Arrangement
+SEVER: Cut off
+SHALE: Layered rock
+SHAM: Fake
+SHARD: Glass fragment
+SHAVE: Use a razor
+SHED: Garden shack
+SHEER: See-through
+SHIN: Lower leg front
+SHORTS: Summer pants
+SHOVE: Push
+SHUN: Avoid
+SHUSH: Quiet down
+SIFT: Strain flour
+SINGE: Scorch
+SITAR: Indian lute
+SITES: Locations
+SKATE: Rink glider
+SKIM: Read quickly
+SKINS: Hides
+SKUNK: Stinker
+SLAB: Thick slice
+SLAPS: Smacks
+SLASH: Cut
+SLATE: Gray rock
+SLAW: Cabbage side
+SLED: Snow ride
+SLEET: Icy rain
+SLICE: Pizza piece
+SLIDE: Playground chute
+SLINK: Sneak
+SLOG: Trudge
+SMELT: Small fish
+SMOG: City haze
+SMUG: Self-satisfied
+SNAPS: Clicks fingers
+SNARE: Trap
+SNEER: Scornful look
+SNORE: Sleeper's noise
+SOARS: Flies high
+SOBER: Serious
+SOCK: Foot cover
+SODA: Pop
+SOFA: Couch
+SOWED: Planted
+SPACED: Gapped
+SPADE: Shovel
+SPATE: Rush
+SPATS: Squabbles
+SPED: Raced
+SPIED: Spotted
+SPINAL: Of the backbone
+SPINE: Backbone
+SPIRIT: Ghost
+SPITE: Malice
+SPONGE: Absorbent cleaner
+SPUD: Potato
+SPUN: Twirled
+STALE: Not fresh
+STANCE: Position
+STARTS: Begins
+STASH: Hide away
+STATED: Declared
+STATUE: Sculpture
+STATUS: Standing
+STEED: Horse
+STEM: Flower stalk
+STERN: Back of a boat
+STILLS: Movie photos
+STIR: Mix
+STOOLS: Bar seats
+STOOP: Front step
+STORK: Baby deliverer
+STOVE: Burner
+STOVES: Ranges
+STUB: Ticket part
+SUITE: Hotel rooms
+SUM: Total
+SUNG: Performed vocally
+SURGE: Rush
+SWAB: Cotton tip
+SWAMI: Hindu teacher
+SWAMP: Bog
+SWAN: Graceful bird
+SWANS: Graceful birds
+SWARM: Bee mob
+SWAT: Hit a fly
+SWORDS: Blades
+SYNC: Match up
+SYRUP: Pancake topper
+TACT: Diplomacy
+TALE: Story
+TALES: Stories
+TALKED: Chatted
+TALLY: Count
+TANNED: Bronzed
+TARRY: Linger
+TARTS: Small pies
+TAXES: April bills
+TEAL: Blue-green
+TEAS: Herbal brews
+TEENS: Adolescents
+TEENY: Tiny
+TEND: Look after
+TENDS: Looks after
+TENSE: Nervous
+TESTY: Irritable
+TETRA: Aquarium fish
+THAW: Melt
+THEORY: Idea
+THETA: Greek letter
+THORN: Rose stab
+THUG: Brute
+TIARA: Pageant crown
+TICKS: Clock sounds
+TIDE: Ebb and flow
+TIERS: Layers
+TIGERS: Striped cats
+TILE: Floor square
+TILES: Floor squares
+TIMER: Kitchen countdown
+TIN: Can metal
+TINGE: Tint
+TINS: Cans
+TIRE: Wheel
+TOAD: Warty hopper
+TOE: Little piggy
+TOFU: Bean curd
+TOIL: Labor
+TOILET: Restroom fixture
+TOKEN: Arcade coin
+TOLLS: Bridge fees
+TONIC: Gin's partner
+TOSS: Throw
+TOSSED: Thrown
+TOT: Little one
+TOTEM: Carved pole
+TOW: Haul
+TRACES: Hints
+TRAM: Streetcar
+TRAPS: Snares
+TRAY: Serving platter
+TREAD: Tire grooves
+TREND: Fad
+TRILL: Warble
+TRIPS: Journeys
+TRITE: Overused
+TRIVIA: Quiz-night stuff
+TROOP: Scout group
+TROT: Jog
+TROUT: Freshwater fish
+TRUCE: Ceasefire
+TRUER: More accurate
+TUB: Bath
+TUBA: Big brass
+TUNES: Songs
+TURBO: Engine booster
+TUTU: Ballet skirt
+TWEED: Wool fabric
+TWEET: Bird call
+TWOS: Pairs
+UNDO: Reverse
+UNITY: Togetherness
+UNLESS: Except if
+UNTIE: Loosen
+UPPER: Higher
+URBAN: City-like
+URGE: Impulse
+URNS: Vases
+USHER: Theater guide
+VALET: Car parker
+VAT: Big tub
+VERSE: Poem part
+VEST: Sleeveless jacket
+VIAL: Small bottle
+VIE: Compete
+VIGIL: Watch
+VINE: Grape plant
+VIOLA: Larger violin
+VIRAL: Spreading fast online
+VISOR: Cap brim
+VISTA: View
+VIVID: Bright
+WAILS: Howls
+WAKES: Stirs
+WARE: Pottery
+WARTS: Toad bumps
+WASP: Stinger
+WATTS: Bulb units
+WEAVE: Knit
+WEEDS: Garden pests
+WEPT: Cried
+WHALE: Huge sea mammal
+WHEAT: Bread grain
+WHIFF: Sniff
+WHINE: Complain
+WIDEN: Broaden
+WIDOW: Bereaved wife
+WILY: Crafty
+WIPER: Windshield ___
+WIRED: Jittery
+WISELY: Sensibly
+WISER: Smarter
+WOOL: Sheep's coat
+WORKER: Employee
+WRATH: Fury
+WRIST: Watch spot
+WRIT: Court order
+YARDS: Lawns
+YEARN: Long
+YIELD: Give way
+YODEL: Alpine song
+YOKE: Oxen harness
+YUCCA: Desert plant
+ZETA: Greek letter

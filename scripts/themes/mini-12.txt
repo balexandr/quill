@@ -1,0 +1,431 @@
+# Things a Magician Says
+TADA: Big reveal cry
+PRESTO: Change-o partner
+VOILA: There it is!
+POOF: Vanishing sound
+WATCH: Keep your eyes on me
+PICK: ___ a card
+CARD: Any one will do
+TRICK: Sleight
+HOCUS: ___-pocus
+MAGIC: Abracadabra power
+
+# Things Said at the Plate
+BALL: Missed the zone
+OUT: Three strikes
+SAFE: Made it
+FOUL: Out of bounds
+WALK: Four balls
+BUNT: Tap it
+HIT: Connect
+SWING: Take a cut
+HOMER: Round-tripper
+PITCH: Throw
+BATTER: Hitter
+OUTS: Three per side
+
+# Courtroom Drama
+JUDGE: Gavel holder
+JURY: Twelve peers
+OATH: Sworn promise
+GAVEL: Order hammer
+BENCH: Judge's seat
+CASE: Matter at hand
+TRIAL: Court proceeding
+PLEA: Guilty or not
+BAIL: Release payment
+ORDER: ___ in the court
+SUE: Take to court
+
+# On the Ballot
+VOTE: Cast one
+POLL: Survey
+PARTY: Political group
+SEAT: Office won
+RACE: Election
+TERM: Years in office
+MAYOR: City head
+BOOTH: Voting ___
+ISSUE: Topic
+TALLY: Count
+
+# Newsroom
+STORY: Article
+PAPER: Daily ___
+PRESS: Media
+SCOOP: Exclusive
+INK: Printer stuff
+LEAK: Insider tip
+PRINT: Run it
+QUOTE: Direct words
+
+# Office Space
+DESK: Work table
+CHAIR: Swivel seat
+MEMO: Office note
+EMAIL: Inbox item
+FILE: Folder
+BOSS: Manager
+LUNCH: Midday break
+CUBE: Cubicle
+PAPER: Sheets
+CLIP: Paper holder
+BREAK: Coffee ___
+
+# Job Interview
+SUIT: Formal wear
+TIE: Neckwear
+HIRE: Bring on
+SKILL: Strength
+OFFER: Job ___
+ROLE: Position
+TEAM: Group you'd join
+BOSS: Future manager
+QUIT: Leave a job
+GOAL: Five-year plan
+SHAKE: Firm handshake
+
+# Bank Teller
+CASH: Bills
+CHECK: Written payment
+LOAN: Borrowed sum
+VAULT: Safe room
+SAFE: Lockbox
+COIN: Change
+DEBIT: Card type
+RATE: Interest ___
+FEE: Charge
+SAVE: Put away
+SLIP: Deposit ___
+LINE: Queue
+
+# Post Office
+STAMP: Postage
+MAIL: Letters
+BOX: Package
+ZIP: Postal code
+TAPE: Box sealer
+SCALE: Weigher
+CARD: Postcard
+SHIP: Send
+LABEL: Address sticker
+POST: Send out
+TRUCK: Delivery van
+SORT: Organize
+
+# Hardware Store
+NAIL: Hammer target
+SCREW: Twist fastener
+BOLT: Nut partner
+NUT: Bolt partner
+HINGE: Door pivot
+SAW: Cutter
+PAINT: Gallon can
+DRILL: Hole maker
+GLUE: Adhesive
+CAULK: Gap filler
+TAPE: Duct ___
+KEY: Copied at the counter
+
+# Grocery List
+MILK: Gallon
+EGGS: Dozen
+BREAD: Loaf
+RICE: Bag of grain
+BEANS: Canned legumes
+FLOUR: Baking staple
+SUGAR: Sweetener
+SALT: Seasoning
+OIL: Cooking fat
+JAM: Jar of jelly
+LIST: Shopping ___
+
+# Checkout Line
+CART: Wheeled basket
+BAG: Paper or plastic
+CASH: Payment
+CARD: Swipe it
+CLERK: Cashier
+SCAN: Beep the barcode
+TOTAL: Amount due
+GUM: Impulse buy
+LANE: Express ___
+SALE: Discount
+
+# Pet Store
+FISH: Bowl swimmer
+TANK: Aquarium
+LEASH: Dog lead
+BONE: Chew toy
+CAGE: Bird home
+FOOD: Kibble
+BOWL: Water dish
+TOY: Squeaky ___
+TREAT: Good-boy snack
+PUPPY: Window resident
+KITTY: Cat
+
+# The Vet's Office
+SHOT: Vaccine
+SCALE: Weigh-in
+LEASH: Lead
+CRATE: Carrier
+PAW: Foot
+FUR: Coat
+TAIL: Wagger
+CHECK: Checkup
+PILL: Medicine
+CONE: Recovery collar
+TREAT: Reward
+NURSE: Helper
+
+# The Dentist
+TEETH: Pearly whites
+DRILL: Whirring tool
+FLOSS: String cleaner
+BRACE: Orthodontic wire
+GUMS: Tooth anchors
+MOLAR: Back tooth
+RINSE: Swish and spit
+SMILE: Happy result
+CROWN: Tooth cap
+PASTE: Tooth ___
+
+# Gym Rat
+BENCH: Press seat
+MAT: Floor pad
+REPS: Repetitions
+SETS: Groups of reps
+LIFT: Raise iron
+SQUAT: Leg exercise
+PLANK: Core hold
+TREAD: ___mill
+SWEAT: Workout drops
+TOWEL: Sweat wiper
+LUNGE: Step exercise
+CURL: Bicep move
+
+# Track Meet
+RACE: Contest
+LAP: Once around
+RELAY: Team race
+BATON: Passed stick
+DASH: Short race
+POLE: ___ vault
+SHOT: ___ put
+LANE: Runner's strip
+MILE: Four laps
+JUMP: Long ___
+TRACK: Oval
+
+# Golf Course
+TEE: Ball holder
+PAR: Expected score
+CLUB: Iron or wood
+HOLE: Cup
+GREEN: Putting area
+PUTT: Short stroke
+IRON: Club type
+WOOD: Driver type
+CADDY: Bag carrier
+BOGEY: One over
+EAGLE: Two under
+ROUGH: Tall grass
+FORE: Heads up!
+
+# Tennis Match
+NET: Center divider
+LOVE: Zero score
+ACE: Untouched serve
+SET: Group of games
+LOB: High shot
+COURT: Playing surface
+SERVE: Opening hit
+DEUCE: Tied at forty
+FAULT: Missed serve
+MATCH: Full contest
+BALL: Fuzzy yellow sphere
+
+# Hoops
+DUNK: Slam
+HOOP: Basket
+NET: Swish maker
+RIM: Hoop edge
+COURT: Hardwood
+SHOT: Attempt
+PASS: Assist
+FOUL: Infraction
+GUARD: Point ___
+LAYUP: Easy two
+BALL: Orange sphere
+
+# Kickoff
+GOAL: Score
+FIELD: Gridiron
+PUNT: Fourth-down kick
+SNAP: Hike
+PASS: Throw
+SACK: QB takedown
+END: Tight ___
+RUSH: Run play
+BLITZ: All-out rush
+DOWN: First ___
+YARD: Ten of these for a first
+
+# On Ice
+PUCK: Rubber disk
+STICK: Hockey ___
+GOAL: Score
+RINK: Ice surface
+SKATE: Blade boot
+NET: Cage
+SLAP: ___ shot
+SAVE: Goalie's stop
+CHECK: Body hit
+CREASE: Goalie area
+ICING: Long-pass call
+
+# Swim Meet
+LAP: Pool length
+LANE: Roped strip
+DIVE: Starting plunge
+FLIP: ___ turn
+CAP: Swim ___
+CRAWL: Freestyle
+FLY: Butterfly, briefly
+BACK: ___stroke
+POOL: Water venue
+RELAY: Team race
+WAVE: Ripple
+
+# Ski Lodge
+SLOPE: Run
+LIFT: Chair ride
+POLE: Push stick
+BOOT: Clip-in shoe
+LODGE: Mountain inn
+COCOA: Warm drink
+TRAIL: Marked run
+MOGUL: Snow bump
+FIRE: Lodge hearth
+SKIER: Downhiller
+
+# Video Game Night
+LEVEL: Stage
+BOSS: Final foe
+SCORE: Points
+LIVES: Extra ones
+COIN: Collectible
+PAUSE: Hold it
+PIXEL: Screen dot
+QUEST: Mission
+SAVE: Store progress
+POWER: ___-up
+JUMP: A-button action
+GAME: ___ over
+
+# Card Table
+DEAL: Hand out
+DECK: Fifty-two
+ACE: High card
+TRUMP: Winning suit
+BLUFF: Fake it
+CHIPS: Poker tokens
+POT: Winnings pile
+RAISE: Up the bet
+FOLD: Give up
+BET: Wager
+HAND: Your cards
+SUIT: Clubs, e.g.
+
+# Puzzle Box
+CLUE: Hint
+GRID: Crossword frame
+DOWN: Vertical
+PIECE: Part
+MAZE: Labyrinth
+CODE: Cipher
+KEY: Answer sheet
+SOLVE: Crack it
+HINT: Nudge
+WORD: Answer
+
+# The Art Museum
+FRAME: Picture border
+EASEL: Stand
+OIL: Painting medium
+GUARD: Gallery watcher
+WING: Museum section
+GUIDE: Tour leader
+BUST: Sculpted head
+MURAL: Wall painting
+ART: Gallery stuff
+TOUR: Docent walk
+VASE: Ancient pot
+
+# At the Fair
+RIDE: Ferris wheel, e.g.
+PRIZE: Ring-toss reward
+FUDGE: Booth treat
+CORN: ___ dog
+GAMES: Midway fun
+PIG: Blue-ribbon hog
+QUILT: Judged craft
+BOOTH: Stall
+TENT: Show cover
+PONY: Kiddie ride
+MAZE: Hay ___
+
+# Theme Park
+RIDE: Coaster
+LINE: Long wait
+MAP: Park guide
+LOOP: Coaster circle
+DROP: Big plunge
+CART: Car on rails
+GATE: Entrance
+SNACK: Pretzel
+DIZZY: Spun out
+PARK: Theme ___
+
+# Bowling Night
+PIN: Knocked down
+LANE: Alley
+BALL: Heavy sphere
+SPARE: Two-throw clear
+SCORE: Tally
+FRAME: Turn
+SHOES: Rentals
+SPLIT: Hard leave
+ALLEY: Lane
+TEAM: League group
+ROLL: Throw
+
+# Garage Sale
+SIGN: Hand-drawn notice
+TABLE: Display
+PRICE: Sticker
+TAG: Price ___
+CASH: Payment
+DEAL: Bargain
+JUNK: Old stuff
+LAMP: Old light
+BOOKS: Paperbacks
+BOX: Free ___
+CHAIR: Old seat
+TOYS: Kid stuff
+
+# Moving Day
+BOX: Carton
+TAPE: Sealer
+TRUCK: Rental vehicle
+DOLLY: Hand truck
+LIFT: Heave
+PACK: Fill boxes
+LOAD: Put in the truck
+KEYS: New ones
+RENT: New lease cost
+LEASE: Agreement
+LABEL: Box marker
+NEW: ___ place
+SOFA: Heavy piece

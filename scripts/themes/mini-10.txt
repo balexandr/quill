@@ -1,0 +1,297 @@
+# Things That Get Pumped
+GAS: Fill-up at the station
+TIRE: Flat fixer target
+IRON: Pump ___, lift weights
+FIST: Pumped in victory
+WATER: Well output
+HEART: Blood pump
+AIR: Ball filler
+BRAKE: Pumped on ice
+MUSIC: Pumping beats
+FUEL: Tank filler
+OIL: Derrick output
+
+# Things That Get Charged
+PHONE: Plugged in nightly
+CARD: Swiped plastic
+BULL: Charges at red
+FEE: Service charge
+TAB: Bar bill
+RENT: Monthly bill
+TOLL: Bridge fee
+CAR: Electric ride
+ATOM: Ion, once
+FARE: Bus price
+PRICE: Sticker amount
+
+# Things With a Mouth
+RIVER: Its mouth meets the sea
+CAVE: Dark opening
+JAR: Wide-mouthed container
+BAG: Drawstring sack
+JUG: Pitcher
+SACK: Burlap bag
+VASE: Flower holder
+FROG: Wide-mouthed hopper
+BASS: Largemouth fish
+
+# Things With Brims
+HAT: Fedora, e.g.
+CAP: Baseball topper
+CUP: Filled to the brim
+GLASS: Filled to the brim
+BOWL: Soup holder
+MUG: Coffee holder
+VISOR: Sun shield
+POT: Stew vessel
+TUB: Bath ___
+
+# Things That Hang
+COAT: Hung on a hook
+SLOTH: Hanging mammal
+BAT: Upside-down sleeper
+HOOK: Hanger spot
+VINE: Jungle rope
+MOSS: Spanish ___ on oaks
+JURY: Hung ___
+SWING: Tree seat
+LAMP: Ceiling fixture
+SIGN: Shop marker
+FLAG: Porch banner
+
+# Things on a Map
+ROAD: Highway line
+RIVER: Blue line
+LAKE: Blue blob
+CITY: Dot with a name
+STATE: Outlined region
+SCALE: Miles per inch
+KEY: Symbol legend
+NORTH: Arrow direction
+TOWN: Small dot
+PARK: Green patch
+ISLE: Small island
+COAST: Shoreline
+PEAK: Triangle symbol
+
+# Bridge Over Water
+DAM: Water wall
+DOCK: Boat slip
+PIER: Fishing platform
+BOAT: Floater
+CANOE: Paddler
+FERRY: Crossing boat
+RAFT: Floating platform
+SWIM: Paddle across
+WADE: Walk through water
+LEVEE: Flood barrier
+CANAL: Built waterway
+MOAT: Castle ring
+
+# Opposites Attract
+HOT: Not cold
+COLD: Not hot
+DOWN: Not up
+OPEN: Not shut
+SHUT: Closed
+WET: Not dry
+DRY: Not wet
+BIG: Not small
+SMALL: Not big
+FAST: Not slow
+SLOW: Not fast
+LIGHT: Not dark
+DARK: Not light
+
+# Rhymes With Rain
+TRAIN: Choo-choo
+PLANE: Jet
+BRAIN: Thinker
+CHAIN: Links
+GRAIN: Wheat or oat
+DRAIN: Sink hole
+STAIN: Spill mark
+LANE: Highway strip
+CANE: Walking stick
+MAIN: Chief
+PAIN: Ouch
+VEIN: Blood tube
+CRANE: Long-necked bird
+
+# Rhymes With Bee
+TEA: Brewed drink
+SEA: Ocean
+KEY: Lock opener
+KNEE: Leg joint
+TREE: Oak
+FREE: No charge
+PEA: Pod pellet
+SKI: Slope glider
+TEE: Golf peg
+FLEA: Pet pest
+THREE: Trio
+SPREE: Shopping binge
+AGREE: Concur
+
+# Rhymes With Dog
+LOG: Fire fuel
+FROG: Hopper
+FOG: Mist
+JOG: Run slowly
+HOG: Pig
+BOG: Swamp
+CLOG: Plug up
+BLOG: Online journal
+SMOG: City haze
+COG: Gear tooth
+
+# Rhymes With Fun
+SUN: Daytime star
+BUN: Burger holder
+RUN: Sprint
+NUN: Habit wearer
+TON: Heavy weight
+DONE: Finished
+NONE: Zero
+STUN: Shock
+SPUN: Twirled
+SHUN: Avoid
+ONE: Single
+SON: Boy
+
+# Rhymes With Snow
+BOW: Gift topper
+CROW: Black bird
+GLOW: Soft light
+TOE: Little piggy
+ROW: Oar use
+SEW: Stitch
+DOUGH: Bread start
+DOE: Female deer
+FLOW: Stream
+THROW: Toss
+OBOE: Reed instrument
+ELBOW: Arm joint
+SLOW: Not fast
+
+# Rhymes With Seat
+FEET: Toes' home
+MEAT: Butcher's goods
+WHEAT: Grain
+SHEET: Bed linen
+TREAT: Snack
+SWEET: Sugary
+STREET: Road
+BEET: Red root
+HEAT: Warmth
+CHEAT: Copy answers
+NEAT: Tidy
+SLEET: Icy rain
+
+# Rhymes With Bell
+SHELL: Beach find
+SMELL: Scent
+WELL: Water hole
+SPELL: Witch's chant
+CELL: Jail room
+YELL: Shout
+TELL: Say
+HOTEL: Inn
+DWELL: Reside
+GEL: Hair goo
+MOTEL: Roadside inn
+SWELL: Great
+
+# Rhymes With Star
+CAR: Auto
+JAR: Jam holder
+BAR: Pub
+TAR: Road goo
+FAR: Distant
+SCAR: Old wound
+CIGAR: Smoke
+ARE: We ___
+SPAR: Practice box
+CZAR: Tsar
+
+# Rhymes With Boat
+COAT: Outerwear
+GOAT: Bearded farm animal
+NOTE: Memo
+VOTE: Ballot
+MOAT: Castle ring
+FLOAT: Parade car
+QUOTE: Citation
+WROTE: Penned
+TOTE: Bag
+GLOAT: Brag
+OAT: Grain
+
+# Rhymes With Ring
+KING: Royal
+WING: Bird part
+SWING: Playground seat
+SPRING: Season
+STRING: Twine
+THING: Object
+STING: Bee jab
+SING: Croon
+BRING: Carry
+FLING: Toss
+CLING: Hold tight
+WRING: Twist dry
+
+# Rhymes With Cheese
+BEES: Hive dwellers
+PEAS: Pod veggies
+KEYS: Lock openers
+TREES: Forest
+FLEAS: Pet pests
+SKIS: Slope gear
+KNEES: Leg joints
+TEASE: Kid
+PLEASE: Magic word
+SNEEZE: Achoo
+BREEZE: Light wind
+FREEZE: Turn to ice
+SQUEEZE: Hug
+
+# Rhymes With Toast
+COAST: Shore
+GHOST: Spirit
+HOST: Party giver
+MOST: Largest amount
+POST: Mail
+ROAST: Sunday dinner
+BOAST: Brag
+
+# Things in Space Camp
+SUIT: Space ___
+ORBIT: Path
+MOON: Lunar target
+ROVER: Wheeled explorer
+LUNAR: Moon-related
+CREW: Astronauts
+STARS: Night lights
+COMET: Icy body
+MARS: Red planet
+
+# Words Before "Nut"
+PEA: Ballpark ___nut
+COCO: Tropical ___nut
+DOUGH: Glazed ___nut
+BUTTER: ___nut squash
+CHEST: Roasting ___nut
+PINE: Pesto ___ nut
+HAZEL: ___nut spread
+WING: ___ nut, hand-tightened
+BEER: ___ nuts, bar snack
+
+# Words After "Sand"
+BOX: Sand___ play area
+BAG: Sand___ flood barrier
+BAR: Sand___ offshore
+PAPER: Sand___ for smoothing
+STORM: Sand___ in the desert
+PIPER: Sand___, shore bird
+TRAP: Sand ___, golf bunker

@@ -1,48 +1,35 @@
-# Sprout: Daily Growing Crossword
+# Quill: Daily Mini Crossword
 
-A daily mini-crossword where the grid isn't fully visible upfront. You start with just the seed word and its first crossing partner. Solve a word, and its hidden neighbors sprout into view. A different shape grows every day.
+A daily mini crossword with a twist: two or three answers in every grid share a hidden category. Spot the link and those answers turn gold when you finish. 5x5 Sunday to Friday, a bigger 6x6 on Saturday.
 
-Part of the [NoodleGames](https://noodlegames.co) family alongside **Pathways** and **Knot**.
+Formerly **Sprout** (a crossword that grew as you solved it). The repo is now [balexandr/quill](https://github.com/balexandr/quill). Internal ids (`sprout` localStorage keys, leaderboard id, share-all id) keep the old name so stats and history carry over. Design notes: [GAME_DESIGN.md](GAME_DESIGN.md).
+
+Part of the [NoodleGames](https://noodlegames.co) family.
 
 ---
 
 ## How to play
 
-Click a cell and type your guess. Arrow keys and Tab move between cells; click a crossing cell again to switch between its Across and Down word.
-
-- You only start with the seed word and its first crossing partner. Everything else is hidden.
-- Finish a word and any not-yet-revealed neighbors crossing it sprout into view.
-- No submit button: the puzzle solves itself the instant every sprouted word is filled in correctly.
+- Tap a square and type. The clue for the highlighted word shows above the grid.
+- Tap the same square again to switch between Across and Down. Arrows, Tab and Space work on a keyboard.
+- Typing jumps to the next empty square; a finished word jumps to the next open clue.
+- A correct word locks in. The timer stops the instant every square is right.
 - Resets daily at **midnight ET**.
-
----
 
 ## Sharing
 
-After a solve you can share your time and word count, no spoilers, just a result line. Once you've finished at least one NoodleGame today, a **Share all completed** button appears in the footer, letting you share every game you've solved today in one message.
-
----
+After a solve, share your time, grid size and the day's category, no spoilers. Once you've finished at least one NoodleGame today, a **Share all completed** button appears in the footer.
 
 ## Stack
 
-React + Vite · CSS Modules · localStorage · GitHub Pages
-
----
+React + Vite · CSS Modules · localStorage · GitHub Pages · live at quill.noodlegames.co
 
 ## Puzzles
 
-Puzzles run from **August 3, 2026** onward (180 days, through January 2027), stored in `src/data/puzzles.json` keyed by date. Each entry has a bounding-box size, a seed word id, and a list of placed words (answer, clue, direction, position, length). Crossings are derived at runtime from shared cell coordinates, not stored.
+485 puzzles from **December 3, 2026** (Quill #1) through **March 31, 2028**, in `src/data/puzzles.json` keyed by date.
 
-Difficulty follows the day of the week: easiest on Monday, climbing daily, hardest on Sunday, then resetting:
-
-| Day | Words | Length range |
-|---|---|---|
-| Monday | 6 | 3–6 |
-| Tuesday | 7 | 3–6 |
-| Wednesday | 8 | 3–7 |
-| Thursday | 8 | 4–7 |
-| Friday | 9 | 4–7 |
-| Saturday | 10 | 4–8 |
-| Sunday | 11 | 4–8 |
-
-Puzzles are generated, not hand-written: `scripts/generate-puzzles.mjs` places a seed word, then repeatedly attaches perpendicular crossing words from `scripts/dictionary.json` (a curated pool of ~700 common words with clues) at compatible letters, respecting standard crossword adjacency rules: no black squares, so cells alongside a word (other than its one legitimate crossing) must stay empty to keep the shape legible. Re-run with `npm run generate-puzzles` to extend or regenerate the set.
+- `scripts/fill-words.json`: hand-vetted common words for fill (no abbreviations, names or crosswordese).
+- `scripts/themes/mini-*.txt`, `big-*.txt`: one category per day with 5-14 candidate theme answers and clues. Lint with `node scripts/check-themes.mjs`.
+- `scripts/generate-puzzles.mjs`: picks a block layout, gives 2-3 slots the day's theme answers as options, fills the rest by constraint propagation. Fill words rest 21 days, theme answers 60, categories never repeat. Append-only: `node scripts/generate-puzzles.mjs --to=YYYY-MM-DD`.
+- `scripts/fill-clues.json` + `scripts/apply-clues.mjs`: clues for every fill word.
+- `scripts/validate.mjs`: checks every grid, clue, cooldown and date.

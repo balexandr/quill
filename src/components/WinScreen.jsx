@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { IconClose, IconCheckmark, IconShare, IconTrophy, IconLeafCluster, IconSprout, IconLeaf, IconLeaderboard } from './Icons';
+import { IconClose, IconCheckmark, IconShare, IconTrophy, IconQuill, IconInkDrop, IconGrid, IconLeaderboard } from './Icons';
 import styles from './WinScreen.module.css';
 
 function getTimeToMidnight() {
@@ -22,10 +22,10 @@ function formatTime(s) {
 }
 
 function getRating(seconds) {
-  if (seconds < 90) return { Icon: IconTrophy, label: 'Full Bloom' };
-  if (seconds < 180) return { Icon: IconLeafCluster, label: 'Thriving' };
-  if (seconds < 360) return { Icon: IconSprout, label: 'Sprouted' };
-  return { Icon: IconLeaf, label: 'Grown' };
+  if (seconds < 60) return { Icon: IconTrophy, label: 'Masterpiece' };
+  if (seconds < 150) return { Icon: IconQuill, label: 'Well Penned' };
+  if (seconds < 300) return { Icon: IconInkDrop, label: 'Inked' };
+  return { Icon: IconGrid, label: 'Solved' };
 }
 
 export default function WinScreen({ puzzle, puzzleNumber, elapsedSeconds, generateShareText, stats, winPct, onDismiss, onViewLeaderboard }) {
@@ -46,7 +46,7 @@ export default function WinScreen({ puzzle, puzzleNumber, elapsedSeconds, genera
   const rating = getRating(elapsedSeconds);
   const shareText = generateShareText();
   const wordCount = puzzle.words.length;
-  const longestWord = Math.max(...puzzle.words.map((w) => w.length));
+  const themeWords = puzzle.words.filter((w) => w.theme);
 
   const handleShare = async () => {
     if (navigator.share) {
@@ -74,8 +74,8 @@ export default function WinScreen({ puzzle, puzzleNumber, elapsedSeconds, genera
             <span key={w.id} className={styles.spark} style={{
               left: `${10 + i * (80 / Math.max(wordCount - 1, 1))}%`,
               top: `${Math.random() * 100}%`,
-              background: i % 2 === 0 ? '#22c55e' : '#4ade80',
-              boxShadow: '0 0 4px #22c55e, 0 0 8px #22c55e88',
+              background: i % 2 === 0 ? '#ffcf33' : '#cfe5ff',
+              boxShadow: '0 0 4px #ffcf33, 0 0 8px #ffcf3388',
               animationDelay: `${Math.random() * 2}s`,
               animationDuration: `${1.5 + Math.random() * 2}s`,
             }} />
@@ -84,9 +84,9 @@ export default function WinScreen({ puzzle, puzzleNumber, elapsedSeconds, genera
 
         <div className={styles.resultHeader}>
           <button className={styles.dismissBtn} onClick={onDismiss} aria-label="Close"><IconClose /></button>
-          <span className={styles.ratingEmoji}><rating.Icon /></span>
+          <span className={styles.ratingEmoji}><rating.Icon size={40} /></span>
           <h2 className={styles.title}>{rating.label}!</h2>
-          <p className={styles.subtitle}>Sprout #{puzzleNumber}, fully grown</p>
+          <p className={styles.subtitle}>Quill #{puzzleNumber}, every square filled</p>
         </div>
 
         <div className={styles.metricsRow}>
@@ -101,10 +101,19 @@ export default function WinScreen({ puzzle, puzzleNumber, elapsedSeconds, genera
           </div>
           <div className={styles.metricDivider} />
           <div className={styles.metric}>
-            <span className={styles.metricValue}>{longestWord}</span>
-            <span className={styles.metricLabel}>Longest</span>
+            <span className={styles.metricValue}>{puzzle.size}x{puzzle.size}</span>
+            <span className={styles.metricLabel}>Grid</span>
           </div>
         </div>
+
+        {themeWords.length > 0 && (
+          <div className={styles.themeReveal}>
+            <p className={styles.themeLabel}>{puzzle.category}</p>
+            <div className={styles.themeWords}>
+              {themeWords.map((w) => <span key={w.id} className={styles.themeWord}>{w.answer}</span>)}
+            </div>
+          </div>
+        )}
 
         <div className={styles.statsRow}>
           <div className={styles.statItem}>

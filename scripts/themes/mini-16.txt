@@ -1,0 +1,238 @@
+# Ways to Say Look
+GAZE: Long steady look
+STARE: Rude look
+PEEK: Quick look
+PEER: Squinting look
+GLARE: Angry look
+SCAN: Sweeping look
+EYE: Look over
+SPOT: Catch sight of
+VIEW: Take in
+GLANCE: Quick look
+OGLE: Stare rudely
+WATCH: Keep an eye on
+
+# Ways to Say Run
+DASH: Quick sprint
+JOG: Easy run
+RACE: Speed contest
+TROT: Horse's gait
+HURRY: Rush
+BOLT: Dart off
+FLEE: Run away
+SCOOT: Scurry
+RUSH: Go fast
+ZOOM: Speed off
+SPRINT: All-out run
+LOPE: Long easy stride
+
+# Ways to Say Talk
+CHAT: Casual talk
+GAB: Talk idly
+YAK: Talk on and on
+RANT: Angry talk
+SPEAK: Say words
+STATE: Declare
+ORATE: Talk grandly
+TELL: Relate
+SAY: Voice
+UTTER: Let out
+BABBLE: Ramble
+
+# Ways to Say Nap
+DOZE: Nod off
+REST: Lie down
+NOD: ___ off
+SNOOZE: Light sleep
+SIESTA: Afternoon nap
+CATNAP: Short snooze
+DROWSE: Half-sleep
+SLEEP: Shut-eye
+KIP: British nap
+
+# Ways to Say Smart
+WISE: Sage
+SAGE: Wise
+ACUTE: Keen
+SHARP: Quick-witted
+KEEN: Perceptive
+BRIGHT: Clever
+CLEVER: Quick-witted
+QUICK: Fast learner
+ASTUTE: Shrewd
+SAVVY: Street-smart
+SLICK: Smooth and clever
+
+# Ways to Say Funny
+DROLL: Dryly amusing
+WITTY: Clever
+COMIC: Humorous
+ZANY: Wacky
+GOOFY: Silly
+SILLY: Foolish
+CORNY: Groan-worthy
+WACKY: Off-the-wall
+JOKEY: Playful
+HAMMY: Over the top
+
+# Ways to Say Old
+AGED: Elderly
+STALE: Not fresh
+OLDEN: Long-ago
+ELDER: Senior
+GRAY: Silver-haired
+WORN: Well-used
+DATED: Old-fashioned
+MUSTY: Smelling old
+HOARY: Gray with age
+RETRO: Throwback
+
+# Ways to Say New
+FRESH: Just made
+NOVEL: Original
+MINT: Like-new
+RECENT: Of late
+YOUNG: Youthful
+RAW: Untrained
+MODERN: Up-to-date
+LATEST: Newest
+EARLY: Ahead of time
+GREEN: Inexperienced
+
+# Ways to Say Tired
+WEARY: Worn out
+SLEEPY: Drowsy
+BEAT: Exhausted
+SPENT: Used up
+WORN: Frazzled
+DONE: Finished
+DROOPY: Sagging
+LIMP: Lifeless
+
+# Ways to Say Fast
+RAPID: Speedy
+QUICK: Swift
+SWIFT: Fleet
+FLEET: Swift
+BRISK: Lively
+SPEEDY: Quick
+HASTY: Rushed
+ZIPPY: Peppy
+FAST: Quick
+NIMBLE: Light-footed
+
+# Ways to Say Shout
+YELL: Holler
+HOLLER: Yell
+ROAR: Bellow
+BELLOW: Roar
+CRY: Call out
+HOWL: Wail
+SCREAM: Shriek
+WHOOP: Cheer loudly
+CALL: Summon
+BAWL: Wail
+SHRIEK: Screech
+HOOT: Loud cheer
+
+# Ways to Say Yes
+YEP: Uh-huh
+YUP: Sure thing
+AYE: Sailor's yes
+SURE: Of course
+OKAY: All right
+INDEED: Certainly
+AGREED: It's a deal
+YES: Affirmative
+YEAH: Casual yes
+TRUE: Correct
+AMEN: So be it
+RIGHT: Exactly
+
+# Ways to Say No
+NAH: Casual no
+NOPE: Not a chance
+NAY: Vote against
+NEVER: Not ever
+NIX: Veto
+VETO: Reject
+DENY: Refuse
+REFUSE: Turn down
+
+# Ways to Say Pretty
+CUTE: Adorable
+FAIR: Lovely, old-style
+LOVELY: Beautiful
+COMELY: Attractive
+BONNY: Scottish pretty
+DAINTY: Delicate
+SWEET: Charming
+FINE: Handsome
+CHIC: Stylish
+GLAM: Glamorous
+
+# Ways to Say Mess
+JUMBLE: Hodgepodge
+CHAOS: Disorder
+MUDDLE: Confusion
+LITTER: Trash on the ground
+HASH: Make a ___ of it
+SNARL: Tangle
+TANGLE: Knot
+PIGSTY: Filthy room
+SLOP: Pig food
+GUNK: Goo
+
+# Ways to Say Hit
+BAT: Swing at
+BOP: Light hit
+JAB: Quick punch
+POKE: Prod
+SLAP: Open-hand hit
+SWAT: Hit a fly
+WHACK: Big hit
+SMACK: Slap
+PUNCH: Fist hit
+TAP: Light touch
+BUMP: Nudge
+KNOCK: Rap
+
+# Ways to Say Cry
+SOB: Weep hard
+WEEP: Shed tears
+BAWL: Wail
+WAIL: Loud cry
+WHINE: Complain
+MOAN: Groan
+TEAR: Shed one
+POUT: Sulk
+HOWL: Wail
+MEWL: Whimper
+
+# Ways to Say Eat
+DINE: Have dinner
+FEAST: Eat big
+SNACK: Nibble
+GRAZE: Nibble all day
+CHEW: Chomp
+CHOMP: Bite
+MUNCH: Crunch
+GOBBLE: Wolf down
+WOLF: Eat fast
+NIBBLE: Small bites
+BITE: Nip
+SUP: Have supper
+GULP: Swallow fast
+
+# Ways to Say Quiet
+HUSH: Shh
+STILL: Motionless
+CALM: Peaceful
+MUTE: Silent
+MUM: Tight-lipped
+SOFT: Not loud
+LOW: Hushed
+SILENT: Noiseless
+PEACE: Tranquility
+LULL: Pause
+TACIT: Unspoken

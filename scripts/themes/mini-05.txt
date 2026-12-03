@@ -1,0 +1,523 @@
+# Something Fishy
+COD: Fish-and-chips fish
+BASS: Largemouth ___
+TUNA: Sandwich fish
+CARP: Koi relative
+TROUT: Rainbow ___
+PIKE: Toothy lake fish
+PERCH: Yellow lake fish
+SOLE: Dover ___
+EEL: Slippery swimmer
+SHAD: Herring relative
+SALMON: Upstream swimmer
+SMELT: Small fried fish
+
+# For the Birds
+OWL: Night hooter
+JAY: Blue ___
+WREN: Tiny songbird
+CROW: Black cawer
+ROBIN: Red-breasted bird
+HAWK: Raptor
+DOVE: Peace bird
+EAGLE: Bald ___
+HERON: Wading bird
+STORK: Baby deliverer
+FINCH: Seed eater
+RAVEN: Poe's bird
+SWAN: Graceful glider
+LARK: Morning singer
+CRANE: Tall wader
+
+# Creepy Crawlies
+ANT: Picnic pest
+BEE: Honey maker
+FLY: Swatter target
+GNAT: Tiny flier
+FLEA: Dog pest
+MOTH: Closet flier
+WASP: Stinger
+LOUSE: Head pest
+ROACH: Kitchen scuttler
+BEETLE: Hard-shelled bug
+CICADA: Summer buzzer
+MIDGE: Tiny biting fly
+APHID: Plant sucker
+
+# Under the Sea
+SEAL: Barking swimmer
+WHALE: Biggest mammal
+SQUID: Ink squirter
+CRAB: Pincher
+EEL: Slippery swimmer
+SHARK: Fin in the water
+CORAL: Reef builder
+ORCA: Killer whale
+OTTER: Floats on its back
+CLAM: Shell dweller
+KELP: Seaweed forest
+URCHIN: Spiny sea creature
+
+# Bone Zone
+RIB: Cage bone
+SKULL: Head bone
+FEMUR: Thigh bone
+TIBIA: Shin bone
+ULNA: Forearm bone
+SPINE: Backbone
+PELVIS: Hip bone
+JAW: Chewing bone
+KNEE: Kneecap spot
+HIP: Joint bone
+
+# Under the Hood
+TIRE: Rubber wheel
+HOOD: Engine cover
+TRUNK: Rear storage
+WHEEL: Steering ___
+BRAKE: Stop pedal
+HORN: Honker
+SEAT: Driver's ___
+DOOR: Car entry
+ENGINE: Motor
+GEAR: Shift it
+FENDER: Bumper's neighbor
+MIRROR: Rearview ___
+CLUTCH: Manual pedal
+
+# On Your Bike
+CHAIN: Gear links
+PEDAL: Foot push
+SEAT: Saddle
+BELL: Ring-a-ding
+SPOKE: Wheel rod
+TIRE: Rubber ring
+GEAR: Shifter setting
+BRAKE: Stopper
+FRAME: Bike body
+BASKET: Front carrier
+HELMET: Head protector
+LIGHT: Night lamp
+
+# Home Sweet Home
+DEN: Cozy room
+ATTIC: Top floor storage
+HALL: Corridor
+FOYER: Entryway
+STUDY: Home office
+LOFT: Open upper space
+BATH: Tub room
+PANTRY: Food closet
+CELLAR: Basement
+GARAGE: Car room
+PARLOR: Sitting room
+CLOSET: Coat spot
+PORCH: Front steps area
+
+# Take a Seat
+SOFA: Living room seat
+DESK: Work table
+BED: Sleep spot
+STOOL: Bar seat
+TABLE: Dining surface
+CHAIR: Four-legged seat
+COUCH: Family room seat
+BENCH: Park seat
+CRIB: Baby bed
+COT: Camp bed
+HAMMOCK: Swinging bed
+DRESSER: Drawer chest
+
+# Our Solar System
+MARS: Red planet
+EARTH: Home planet
+VENUS: Hottest planet
+PLUTO: Dwarf planet
+MOON: Earth's satellite
+SUN: Our star
+COMET: Icy visitor
+ORBIT: Planet's path
+SATURN: Ringed planet
+COSMOS: Universe
+
+# High Places
+PEAK: Mountaintop
+RIDGE: Mountain crest line
+SLOPE: Ski run
+CLIFF: Sheer drop
+CREST: Wave top
+BUTTE: Flat-topped hill
+MESA: Tableland
+CRAG: Rocky outcrop
+BLUFF: Steep bank
+HILL: Small mountain
+KNOLL: Grassy mound
+SUMMIT: Top
+
+# Wet Places
+LAKE: Inland water
+POND: Duck's home
+RIVER: Flowing water
+CREEK: Small stream
+BAY: Coastal inlet
+SEA: Salt water
+OCEAN: Vast water
+GULF: Big bay
+STREAM: Babbling brook
+BROOK: Small creek
+LAGOON: Shallow pool
+MARSH: Wetland
+
+# Desert Crossing
+CACTUS: Spiny plant
+CAMEL: Humped ride
+DUNE: Sand hill
+OASIS: Water stop
+SAND: Grainy ground
+MIRAGE: Optical illusion
+LIZARD: Sunbather
+MESA: Flat-topped rock
+HEAT: Scorching temps
+VULTURE: Circling bird
+SNAKE: Rattler
+
+# Polar Express
+SEAL: Ice-floe swimmer
+IGLOO: Snow house
+ICE: Frozen water
+SNOW: Flakes
+FLOE: Floating ice
+BERG: Ice mountain
+ORCA: Arctic whale
+WALRUS: Tusked swimmer
+TUNDRA: Frozen plain
+SLED: Dog-pulled ride
+HUSKY: Sled dog
+FROST: Icy coating
+PARKA: Fur-lined coat
+
+# Into the Jungle
+VINE: Tarzan's rope
+MOSS: Damp green growth
+FROG: Leaper
+SLOTH: Slow hanger
+TOUCAN: Big-billed bird
+PARROT: Talker
+CANOPY: Treetop layer
+MONKEY: Banana eater
+ORCHID: Exotic flower
+RAIN: Daily downpour
+MIST: Humid haze
+PYTHON: Big snake
+
+# Sun Words
+BURN: Sun___, ouch
+RISE: Sun___ at dawn
+SET: Sun___ at dusk
+DIAL: Sun___ that tells time
+ROOF: Sun___ in a car
+BEAM: Sun___ through clouds
+SPOT: Sun___ on the star
+TAN: Sun___ in summer
+BLOCK: Sun___, SPF
+SHINE: Sun___, opposite of rain
+DOWN: Sun___, evening
+DAY: Sun___, end of the weekend
+FLOWER: Sun___, tall bloom
+
+# ___ Ball
+FOOT: Gridiron ___ball
+BASE: Diamond ___ball
+SNOW: Winter ___ball
+MEAT: Spaghetti ___ball
+EYE: ___ball, look at
+HAND: ___ball, court game
+GOLF: Dimpled ___ ball
+DODGE: Gym-class ___ball
+PIN: ___ball machine
+FIRE: ___ball, energetic person
+MOTH: ___ball in the closet
+GUM: ___ball machine
+SOFT: ___ball, underhand game
+BEACH: ___ ball at the shore
+ODD: ___ball, weirdo
+
+# ___ Board
+SKATE: ___board deck
+SURF: ___board on a wave
+CARD: ___board box
+CHALK: ___board in class
+CLIP: ___board holder
+KEY: ___board on a laptop
+DASH: ___board in a car
+BILL: ___board by the road
+BREAD: ___ board for slicing
+CUP: ___board for dishes
+SNOW: ___board on the slope
+DART: ___board at a pub
+DIVING: ___ board at the pool
+SIDE: ___board, buffet
+
+# Sea ___
+SHELL: Sea___ on the beach
+HORSE: Sea___, tiny swimmer
+WEED: Sea___, ocean plant
+FOOD: Sea___ restaurant
+LION: Sea ___, barking mammal
+GULL: Sea___, beach bird
+SIDE: Sea___ town
+SHORE: Sea___, coast
+BED: Sea___, ocean floor
+PORT: Sea___, harbor city
+WALL: Sea___, barrier
+SICK: Sea___, queasy
+SALT: Sea ___, coarse seasoning
+
+# Get a Handle On It
+MUG: Coffee cup
+DOOR: Knob holder
+BROOM: Long-handled sweeper
+PAN: Frying ___
+BAG: Tote
+KNIFE: Blade
+BUCKET: Pail
+RAKE: Leaf gatherer
+JUG: Pitcher
+SKILLET: Cast-iron pan
+SHOVEL: Snow mover
+TEAPOT: Spouted kettle
+DRAWER: Pull-out bin
+
+# Flip Your Lid
+POT: Stovetop vessel
+JAR: Jam holder
+EYE: Has a lid that blinks
+BOX: Cardboard container
+CAN: Soup container
+TRASH: ___ can lid
+PIANO: Grand with a lid
+TOILET: Seat and lid
+KETTLE: Tea boiler
+CHEST: Hope ___
+COOLER: Ice chest
+
+# Catch Me If You Can
+COLD: Catch one in winter
+BUS: Catch it at the stop
+BALL: Catch it in a mitt
+FISH: Catch it with a rod
+BREATH: Catch your ___
+WAVE: Catch one on a board
+FLY: Pop ___
+TRAIN: Catch the 8:15
+FIRE: Catch ___, ignite
+DRIFT: Catch my ___?
+FLU: Seasonal bug
+EYE: Catch someone's ___
+BREAK: Catch a ___, get lucky
+
+# Cast Away
+SPELL: Cast by a witch
+VOTE: Cast at the polls
+NET: Cast by a fisherman
+LINE: Cast by an angler
+SHADOW: Cast by the sun
+ACTOR: Cast member
+DIE: The ___ is cast
+IRON: Cast-___ skillet
+DOUBT: Cast ___ on
+GLANCE: Cast a quick look
+STONE: Cast the first ___
+PLASTER: Arm cast material
+
+# Things You Hold
+BREATH: Hold it underwater
+HANDS: Hold them on a walk
+GRUDGE: Hold one against someone
+FORT: Hold down the ___
+LINE: Hold the ___, please
+BABY: Hold the newborn
+TONGUE: Hold your ___
+HORSES: Hold your ___
+CARDS: Hold 'em in poker
+CALL: Put on hold
+DOOR: Hold it for someone
+CUP: Hold it by the handle
+WATER: Hold ___, be valid
+
+# Shoot!
+PHOTO: Snap a picture
+FILM: Shoot a movie
+HOOPS: Shoot some ___
+POOL: Shoot ___, billiards
+DICE: Shoot craps
+ARROW: Shoot it from a bow
+MOON: Shoot for the ___
+STAR: Shooting ___
+BREEZE: Shoot the ___
+SCENE: Movie shoot unit
+RAPIDS: Shoot the ___ in a raft
+GUN: Squirt ___
+
+# Spring-Loaded
+MATTRESS: Bed with coils
+CLOCK: Wind-up ___
+TRAP: Mouse ___
+POGO: ___ stick
+WATCH: Wind-up wrist item
+PEN: Clicky writer
+TOY: Jack-in-the-box
+STAPLER: Paper fastener
+BED: Box spring spot
+
+# Page Turners
+BOOK: Novel
+DIARY: Private journal
+MENU: Restaurant list
+ATLAS: Map book
+COMIC: Funny book
+NOVEL: Long story
+ALBUM: Photo book
+MANUAL: How-to guide
+NOTEPAD: Jotting pad
+BIBLE: Scripture
+GUIDE: Travel ___
+
+# Seedy Characters
+APPLE: Core holder
+MELON: Watermelon
+KIWI: Fuzzy fruit
+GRAPE: Vine fruit
+LEMON: Seedy citrus
+PEPPER: Bell ___
+TOMATO: Salad fruit
+SQUASH: Pumpkin, e.g.
+BAGEL: Everything ___
+RYE: Seeded bread
+SESAME: Bun seed
+POPPY: Muffin seed
+
+# Tiny Things
+ATOM: Smallest bit
+MITE: Tiny critter
+SPECK: Dot of dust
+CRUMB: Cookie bit
+DOT: Period
+GNAT: Tiny fly
+SEED: Tiny plant start
+PEA: Princess's problem
+ANT: Little worker
+FLEA: Pet hopper
+GRAIN: Sand bit
+IOTA: Smidge
+DROP: Tiny bit of liquid
+
+# Super-Size It
+WHALE: Ocean giant
+OCEAN: Vast water
+GIANT: Beanstalk dweller
+TITAN: Colossus
+PLANET: Jupiter, e.g.
+JUMBO: Extra-large
+MEGA: Huge prefix
+HUGE: Enormous
+VAST: Immense
+EPIC: Grand in scale
+MOOSE: Big antlered beast
+BULK: Mass
+
+# Happy Feet
+TAP: Shoe dance
+TOE: Ballet ___
+ARCH: Foot curve
+HEEL: Back of the foot
+SOLE: Bottom of the foot
+SOCK: Foot warmer
+STEP: Footfall
+KICK: Punt
+SHOE: Footwear
+CORN: Foot callus
+ANKLE: Foot joint
+STOMP: Heavy step
+
+# Hair Salon
+COMB: Teeth for hair
+BRUSH: Detangler
+CURL: Ringlet
+BOB: Short cut
+BANGS: Forehead fringe
+DYE: Color treatment
+GEL: Styling goo
+PERM: Curly treatment
+BRAID: Woven plait
+BUN: Top knot
+TRIM: Light cut
+WAVE: Beachy style
+SHEARS: Big scissors
+
+# At the Doctor
+SCALE: Weigh-in device
+GOWN: Paper outfit
+CHART: Patient record
+NURSE: Caregiver
+SHOT: Vaccine
+PULSE: Heart rate
+TEMP: Fever check, briefly
+PILL: Tablet
+COUGH: Say ah or ___
+CAST: Broken-arm wrap
+
+# Feeling Blue
+SAD: Down
+GLUM: Gloomy
+MOPEY: Sulky
+LOW: In a funk
+DOWN: Bummed
+TEARY: Watery-eyed
+SULKY: Pouty
+DREARY: Dismal
+WEEPY: About to cry
+SORRY: Regretful
+SOMBER: Grave
+
+# Over the Moon
+HAPPY: Pleased
+GLAD: Pleased
+ELATED: Thrilled
+JOLLY: Merry
+MERRY: Cheerful
+CHIPPER: Cheery
+JOYFUL: Full of joy
+SUNNY: Cheerful
+UPBEAT: Positive
+GIDDY: Light-headed with joy
+PERKY: Peppy
+BUBBLY: Effervescent
+
+# Seeing Red
+MAD: Angry
+IRATE: Furious
+CROSS: Annoyed
+LIVID: Seething
+HOT: Steamed
+SORE: Peeved
+UPSET: Bothered
+FUMING: Steaming
+TESTY: Irritable
+RILED: Stirred up
+GRUMPY: Cranky
+SNAPPY: Curt
+
+# Light as a Feather
+FLUFF: Pillow stuffing
+DOWN: Pillow feathers
+AIR: Breath
+FOAM: Bubbly froth
+CLOUD: Sky puff
+BUBBLE: Soap orb
+KITE: Wind rider
+PAPER: Thin sheet
+DANDELION: Puffball
+STRAW: Hay stalk
+SILK: Smooth fabric
+FEATHER: Bird plume

@@ -1,0 +1,114 @@
+# Hidden Bee
+BEEF: Steak meat
+BEER: Pub pint
+BEET: Red root
+BEEP: Horn sound
+BEECH: Smooth-bark tree
+BEEFY: Brawny
+BEETLE: Hard-shelled bug
+BEEN: Has ___ there
+
+# Hidden Ewe
+JEWEL: Gem
+SEWER: Underground drain
+FEWER: Less in number
+NEWER: More recent
+SKEWER: Kebab stick
+VIEWER: Watcher
+BREWER: Beer maker
+EWES: Mother sheep
+
+# Hidden Hen
+THEN: After that
+WHEN: At what time
+HENCE: Therefore
+HENS: Egg layers
+HENNA: Reddish dye
+CHENILLE: Fuzzy fabric
+PHENOM: Rising star
+WHENCE: From where
+
+# Hidden Bat
+BATH: Tub soak
+BATCH: Cookie tray's worth
+BATON: Relay stick
+BATS: Cave fliers
+BATHE: Wash up
+COMBAT: Battle
+ACROBAT: Tumbler
+DEBATE: Argue formally
+BATTER: Pancake mix
+BATTLE: Fight
+
+# Hidden Ox
+BOX: Carton
+FOX: Sly animal
+OXEN: Plow team
+POX: Chicken ___
+TOXIC: Poisonous
+OXIDE: Rust, e.g.
+BOXER: Ring fighter
+OXYGEN: Air component
+PROXY: Stand-in
+LOX: Bagel salmon
+
+# Hidden Tea
+STEAM: Hot vapor
+TEAM: Squad
+TEACH: Instruct
+STEAK: Grilled cut
+TEAR: Rip
+TEASE: Kid
+STEAL: Swipe
+TEAL: Blue-green
+STEADY: Even
+TEAPOT: Spouted kettle
+
+# Hidden Pie
+PIECE: Slice
+PIER: Dock
+PIES: Bakery items
+PIETY: Devotion
+SPIEL: Sales pitch
+
+# Hidden Bun
+BUNK: Stacked bed
+BUNCH: Bouquet
+BUNT: Soft hit
+BUNNY: Hopper
+BUNDLE: Pack
+BUNS: Burger holders
+BUNION: Foot bump
+
+# Hidden Ham
+SHAM: Fake
+HAMS: Hogs the spotlight
+HAMMER: Nail driver
+SHAME: Disgrace
+CHAMP: Winner
+WHAM: Pow!
+HAMLET: Village
+GRAHAM: ___ cracker
+CHAMBER: Room
+
+# Hidden Lip
+LIPS: Kissers
+SLIP: Trip up
+FLIP: Turn over
+CLIP: Paper holder
+BLIP: Radar dot
+TULIP: Spring bloom
+ECLIPSE: Shadowed sun
+CLIPS: Hair holders
+FLIPS: Turns
+SLIPS: Trips
+
+# Hidden Hip
+SHIP: Boat
+CHIP: Potato slice
+WHIP: Crack it
+HIPS: Sway them
+SHIPS: Fleet
+CHIPS: Bagged snack
+WHIPS: Beats cream
+HIPPO: River horse

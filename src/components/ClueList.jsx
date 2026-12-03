@@ -1,8 +1,7 @@
-import { useEffect, useRef } from 'react';
 import { IconCheckmark } from './Icons';
 import styles from './ClueList.module.css';
 
-function ClueGroup({ title, words, activeWordId, solvedIds, onSelect }) {
+function ClueGroup({ title, words, activeWordId, crossWordId, solvedIds, onSelect, won }) {
   if (words.length === 0) return null;
   return (
     <div className={styles.group}>
@@ -16,7 +15,10 @@ function ClueGroup({ title, words, activeWordId, solvedIds, onSelect }) {
               key={w.id}
               word={w}
               isActive={isActive}
+              isCross={w.id === crossWordId}
               isSolved={isSolved}
+              isTheme={won && !!w.theme}
+              isStar={!won && !!w.theme}
               onSelect={onSelect}
             />
           );
@@ -26,41 +28,46 @@ function ClueGroup({ title, words, activeWordId, solvedIds, onSelect }) {
   );
 }
 
-function ClueItem({ word, isActive, isSolved, onSelect }) {
-  const ref = useRef(null);
-  useEffect(() => {
-    if (isActive) ref.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-  }, [isActive]);
+function ClueItem({ word, isActive, isCross, isSolved, isTheme, isStar, onSelect }) {
 
   const classes = [styles.item];
   if (isActive) classes.push(styles.active);
+  if (isCross) classes.push(styles.cross);
   if (isSolved) classes.push(styles.solved);
+  if (isTheme) classes.push(styles.theme);
 
   return (
     <li>
       <button
-        ref={ref}
         type="button"
         className={classes.join(' ')}
         onClick={() => onSelect(word.id)}
       >
-        <span className={styles.itemLength}>{word.length}</span>
-        <span className={styles.itemClue}>{word.clue}</span>
-        {isSolved && <span className={styles.itemCheck}><IconCheckmark size={13} /></span>}
+        <span className={styles.itemLength}>{word.number}</span>
+        <span className={styles.itemClue}>
+          {isStar && <span className={styles.star} aria-label="theme answer">★ </span>}
+          {word.clue || <em>clue not written yet</em>}
+        </span>
+        {isTheme && <span className={styles.itemTheme}>{word.answer}</span>}
+        {isSolved && !isTheme && <span className={styles.itemCheck}><IconCheckmark size={13} /></span>}
       </button>
     </li>
   );
 }
 
-export default function ClueList({ puzzle, visibleIds, solvedIds, activeWordId, onSelectWord }) {
-  const visibleWords = puzzle.words.filter((w) => visibleIds.has(w.id));
-  const across = visibleWords.filter((w) => w.direction === 'across').sort((a, b) => a.row - b.row || a.col - b.col);
-  const down = visibleWords.filter((w) => w.direction === 'down').sort((a, b) => a.row - b.row || a.col - b.col);
+export default function ClueList({ puzzle, solvedIds, activeWordId, activeCell, onSelectWord, won }) {
+  const active = puzzle.words.find((w) => w.id === activeWordId);
+  const cross = active && activeCell && puzzle.words.find((w) => w.direction !== active.direction &&
+    (w.direction === 'across' ? w.row === activeCell.r && activeCell.c >= w.col && activeCell.c < w.col + w.length
+      : w.col === activeCell.c && activeCell.r >= w.row && activeCell.r < w.row + w.length));
+  const crossWordId = won ? null : cross?.id;
+  const across = puzzle.words.filter((w) => w.direction === 'across').sort((a, b) => a.number - b.number);
+  const down = puzzle.words.filter((w) => w.direction === 'down').sort((a, b) => a.number - b.number);
 
   return (
     <div className={styles.container}>
-      <ClueGroup title="Across" words={across} activeWordId={activeWordId} solvedIds={solvedIds} onSelect={onSelectWord} />
-      <ClueGroup title="Down" words={down} activeWordId={activeWordId} solvedIds={solvedIds} onSelect={onSelectWord} />
+      <ClueGroup title="Across" words={across} activeWordId={won ? null : activeWordId} crossWordId={crossWordId} solvedIds={solvedIds} onSelect={onSelectWord} won={won} />
+      <ClueGroup title="Down" words={down} activeWordId={won ? null : activeWordId} crossWordId={crossWordId} solvedIds={solvedIds} onSelect={onSelectWord} won={won} />
     </div>
   );
 }

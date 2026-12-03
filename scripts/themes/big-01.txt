@@ -1,0 +1,178 @@
+# Kitchen Drawer
+WHISK: Egg beater
+LADLE: Soup server
+TONGS: Grill grabbers
+GRATER: Cheese shredder
+PEELER: Potato skinner
+KNIFE: Bread slicer
+SPOON: Soup scooper
+FORK: Pronged utensil
+TIMER: Egg-boiling countdown
+SIEVE: Flour sifter
+OPENER: Can ___
+SKEWER: Kebab stick
+MASHER: Potato tool
+FUNNEL: Narrow-necked pourer
+
+# Look Up Tonight
+MOON: It waxes and wanes
+STAR: Twinkler
+COMET: Halley's visitor
+PLANET: Mars or Venus
+ORBIT: Path around the sun
+NEBULA: Star nursery cloud
+GALAXY: Milky Way, e.g.
+METEOR: Shooting star
+SATURN: Ringed planet
+VENUS: Evening star planet
+COSMOS: The universe
+QUASAR: Bright distant object
+LUNAR: Of the moon
+
+# Things That Come in Pairs
+SOCKS: Drawer duo
+SHOES: Laced-up duo
+DICE: Craps cubes
+TWINS: Same-day siblings
+EARS: Hearing pair
+GLOVES: Winter hand pair
+SKIS: Slope boards
+OARS: Rowboat pair
+LUNGS: Breathing pair
+PANTS: Pair of legs, oddly
+TONGS: Grill pair
+KIDNEY: Organ in a pair
+SCALES: Balance pans
+
+# Board Game Night
+DICE: Rolled cubes
+PAWN: Chess foot soldier
+ROOK: Chess castle
+TOKEN: Player's piece
+BOARD: Game surface
+TILES: Scrabble pieces
+CHESS: Game of kings
+SPINNER: Arrow that picks your move
+CHECK: Threat to the king
+RULES: Box insert
+BISHOP: Diagonal mover
+KNIGHT: L-shaped mover
+DRAW: Stalemate result
+
+# A Day at the Beach
+SAND: Castle material
+WAVE: Surfer's ride
+SHELL: Beachcomber's find
+TOWEL: Spread on the sand
+SUN: Tanner's source
+OCEAN: Atlantic or Pacific
+SURF: Ride the waves
+TIDE: High or low water
+PAIL: Sand bucket
+KITE: Windy-day flier
+DUNE: Sand hill
+GULL: Fry-stealing bird
+CRAB: Sideways scuttler
+UMBRELLA: Shade maker
+
+# Things With Strings
+GUITAR: Six-stringed instrument
+VIOLIN: Fiddle
+PUPPET: Marionette
+KITE: Flown on a line
+HARP: Angel's instrument
+CELLO: Big bowed instrument
+BANJO: Bluegrass picker
+BOW: Archer's weapon
+RACKET: Tennis gear
+BEANS: String ___
+TEABAG: Steeped pouch
+APRON: Tied-on kitchen wear
+
+# Camping Trip
+TENT: Nylon shelter
+LANTERN: Night light
+CANOE: Paddled boat
+TRAIL: Hiking path
+CAMPER: RV dweller
+LOG: Fire fuel
+ASHES: Fire remains
+COOLER: Ice chest
+PADDLE: Canoe oar
+COMPASS: Wayfinder
+BEAR: Reason to hang food
+EMBER: Glowing coal
+
+# At the Orchestra
+CELLO: Big string instrument
+VIOLA: Larger violin
+OBOE: Double-reed woodwind
+FLUTE: Silver woodwind
+TUBA: Big brass
+HARP: Plucked instrument
+BATON: Conductor's stick
+DRUM: Kettle ___
+BRASS: Horn section
+SCORE: Sheet music
+TEMPO: Speed of a piece
+CHORD: Notes played together
+STRING: Section with violins
+BASSOON: Low woodwind
+
+# Things in a First Aid Kit
+GAUZE: Wound wrap
+TAPE: Medical ___
+SPLINT: Bone brace
+SALVE: Soothing ointment
+IODINE: Brown antiseptic
+COTTON: ___ balls
+PILLS: Tablets
+LOTION: Calamine ___
+SLING: Arm support
+BANDAGE: Wound cover
+GLOVES: Latex pair
+
+# Garden Party
+ROSE: Thorny bloom
+TULIP: Dutch bloom
+HOSE: Water sprayer
+SPADE: Digger
+SEED: Garden starter
+SOIL: Dirt
+WEED: Unwanted plant
+RAKE: Leaf gatherer
+BLOOM: Flower opening
+DAISY: She loves me, she loves me not flower
+ORCHID: Exotic flower
+VIOLET: Purple bloom
+TROWEL: Hand digger
+PETAL: Flower part
+
+# Weather Report
+RAIN: Shower
+SNOW: Flakes
+SLEET: Icy rain
+HAIL: Ice pellets
+FOG: Misty blanket
+STORM: Thunder event
+WIND: Breeze
+CLOUD: Puffy sky thing
+SUNNY: Clear-sky forecast
+FROST: Morning ice
+BREEZE: Gentle wind
+DRIZZLE: Light rain
+THAW: Spring melt
+
+# Things in a Castle
+MOAT: Watery ring
+TOWER: Tall turret
+KING: Throne sitter
+QUEEN: Royal consort
+KNIGHT: Armored defender
+THRONE: Royal seat
+DUNGEON: Prison below
+GATE: Drawbridge entry
+CROWN: Royal headpiece
+TURRET: Small tower
+ARMOR: Knight's suit
+BANNER: Hanging flag

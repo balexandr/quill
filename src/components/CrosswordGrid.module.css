@@ -1,0 +1,94 @@
+/* Ink on paper: cream cells, ink-black blocks, indigo cursor. */
+/* Board left, clues right; stacks on phones. */
+.play {
+  display: grid;
+  grid-template-columns: 100%;
+  grid-template-areas: "board" "kb" "clues";
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.board { grid-area: board; }
+.aside { grid-area: clues; min-width: 0; }
+.kb { grid-area: kb; }
+.kb > * { margin-top: 0; }
+
+@media (min-width: 640px) {
+  .play {
+    grid-template-columns: calc(var(--n) * 62px) 1fr;
+    grid-template-areas: "board clues" "kb kb";
+    column-gap: 24px;
+  }
+}
+
+/* Classic crossword: thin rules between squares, heavy outer frame,
+   solid black blocks, square corners. */
+.board {
+  container-type: inline-size;
+  flex-shrink: 0;
+  display: grid;
+  grid-template-columns: repeat(var(--n), 1fr);
+  gap: 1px;
+  width: 100%;
+  max-width: calc(var(--n) * 62px);
+  background: #000;
+  border: 3px solid #000;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+.block {
+  aspect-ratio: 1 / 1;
+  background: #000;
+}
+
+.cell {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  color: #000;
+  border: 0;
+  border-radius: 0;
+  font-family: var(--font);
+  transition: background 0.12s;
+  padding: 0;
+}
+
+.num {
+  position: absolute;
+  top: 2px;
+  left: 3px;
+  font-size: calc(100cqw / var(--n) * 0.24);
+  font-weight: 500;
+  line-height: 1;
+  color: #000;
+}
+
+.letter {
+  font-weight: 500;
+  font-size: calc(100cqw / var(--n) * 0.58);
+  text-transform: uppercase;
+  line-height: 1;
+  margin-top: 12%;
+}
+
+.inWord { background: var(--paper-highlight); }
+
+.active { background: var(--cursor); }
+
+.solved .letter { color: var(--accent-deep); }
+
+/* After a solve, the theme answers turn gold: the reveal. */
+.theme {
+  background: var(--gilt);
+  animation: gild 0.6s ease both;
+}
+.theme .letter { color: var(--ink); }
+
+@keyframes gild {
+  0%   { background: #fff; }
+  60%  { background: color-mix(in srgb, var(--gilt) 70%, #fff); }
+  100% { background: var(--gilt); }
+}

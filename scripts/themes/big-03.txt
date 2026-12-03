@@ -1,0 +1,269 @@
+# Things With Wheels
+CAR: Sedan
+BIKE: Pedal pusher
+CART: Grocery ___
+WAGON: Little red ___
+TRAIN: Rail rider
+SKATE: Roller ___
+TRUCK: Big rig
+BUS: School ___
+CHAIR: Wheel___
+DOLLY: Hand truck
+LUGGAGE: Rolling bags
+TRIKE: Three-wheeler
+CLOCK: Gears inside
+CHEESE: Big round ___
+
+# Things With Lines
+PAPER: Notebook page
+ROAD: Painted lanes
+PALM: Hand reader's study
+ACTOR: Memorizer
+POEM: Verse
+STORE: Checkout queue
+FACE: Wrinkled one
+CODE: Programmer's work
+SCRIPT: Play text
+SONG: Lyrics
+TENNIS: ___ court markings
+MAP: Route marker
+
+# Things That Need Water
+PLANT: Fern
+FISH: Bowl swimmer
+GARDEN: Veggie patch
+LAWN: Grass
+SPONGE: Soaker
+DOG: Bowl drinker
+CAMEL: Hump storer
+TEA: Steeped drink
+POOL: Summer swim
+KETTLE: Boiler
+CANOE: Paddled boat
+RICE: Boiled grain
+DUCK: Pond paddler
+FLOWER: Bloom
+
+# Things That Are Sweet
+SUGAR: Sweetener
+HONEY: Bee product
+CANDY: Treats
+CAKE: Dessert
+PIE: Baked dessert
+TOOTH: Sweet ___
+TALK: Sweet ___, flatter
+DREAMS: Sweet ___, goodnight
+PEA: Sweet ___, flower
+CORN: Sweet ___ on the cob
+SPOT: Sweet ___
+TEA: Sweet ___, Southern drink
+HEART: Sweet___
+
+# Things in a Lunchbox
+APPLE: Fruit
+CHIPS: Crunchy bag
+JUICE: Drink box
+COOKIE: Treat
+NAPKIN: Wiper
+GRAPES: Bunch
+CARROT: Stick snack
+CHEESE: String ___
+YOGURT: Cup snack
+NOTE: Love from mom
+PICKLE: Dill spear
+FORK: Plastic utensil
+BANANA: Peelable fruit
+
+# Feathered Friends
+ROBIN: Spring bird
+EAGLE: National bird
+PARROT: Talker
+PIGEON: City bird
+TOUCAN: Big beak
+OWL: Night bird
+FINCH: Seed eater
+HERON: Wader
+CANARY: Yellow singer
+FALCON: Fast diver
+GOOSE: Honker
+CRANE: Tall wader
+MAGPIE: Shiny-thing thief
+
+# Big Game
+LION: Pride leader
+TIGER: Striped cat
+BEAR: Grizzly
+WOLF: Pack hunter
+ZEBRA: Striped grazer
+HIPPO: River beast
+RHINO: Horned beast
+CAMEL: Desert ride
+MOOSE: Antlered giant
+BISON: Plains grazer
+WALRUS: Tusked swimmer
+JAGUAR: Spotted cat
+COUGAR: Mountain cat
+
+# Holiday Lights
+LIGHTS: Strung bulbs
+TREE: Decorated pine
+STAR: Treetop
+BULB: Glowing glass
+CANDLE: Window light
+WREATH: Door ring
+TINSEL: Shiny strands
+ANGEL: Treetop figure
+SPARKLE: Twinkle
+GLOW: Soft shine
+SNOW: White stuff
+BOW: Ribbon tie
+
+# Music Class
+NOTE: Musical symbol
+REST: Silent beat
+CLEF: Staff symbol
+SCALE: Do-re-mi
+TEMPO: Speed
+CHORD: Harmony
+BEAT: Pulse
+MELODY: Tune
+SHARP: Raised note
+FLAT: Lowered note
+STAFF: Five lines
+RHYTHM: Groove
+BAND: Ensemble
+CHOIR: Singers
+
+# Science Fair
+MODEL: Volcano, e.g.
+POSTER: Trifold board
+DATA: Results
+GRAPH: Chart
+RIBBON: Prize
+TEST: Experiment
+JUDGE: Scorer
+MAGNET: Attractor
+PLANT: Growth project
+THEORY: Idea
+LENS: Glass
+RESULT: Finding
+METHOD: Procedure
+
+# The Body
+HEART: Pumper
+LUNG: Breather
+BRAIN: Thinker
+LIVER: Filter organ
+SKIN: Outer layer
+BONE: Skeleton part
+MUSCLE: Flexer
+NERVE: Signal carrier
+SPINE: Backbone
+VEIN: Blood vessel
+KIDNEY: Bean-shaped organ
+ELBOW: Arm joint
+ANKLE: Leg joint
+
+# Weekend Chores
+DISHES: Sink pile
+DUST: Wipe shelves
+MOP: Floor wash
+RAKE: Leaf job
+MOW: Lawn job
+SWEEP: Broom job
+TRASH: Take it out
+IRON: Press shirts
+SHOP: Grocery run
+WASH: Car job
+WEED: Garden job
+POLISH: Shine silver
+TIDY: Straighten up
+
+# Knock Knock
+DOOR: Knocked thing
+KNOB: Turned handle
+BELL: Ring it
+MAT: Welcome ___
+LOCK: Bolt
+KEY: Opener
+PEEP: ___hole
+HINGE: Swinger
+PORCH: Front step area
+JOKE: Knock-knock type
+GUEST: Visitor
+WHO: ___'s there?
+HELLO: Greeting
+HANDLE: Pull
+
+# Garden Pests
+SLUG: Slimy leaf eater
+SNAIL: Shelled eater
+APHID: Sap sucker
+MOLE: Lawn tunneler
+DEER: Hosta muncher
+RABBIT: Lettuce thief
+BEETLE: Leaf chewer
+WEEDS: Unwanted plants
+GOPHER: Burrower
+MITE: Tiny pest
+CROW: Corn thief
+GRUB: Lawn larva
+WORM: Tomato ___
+MOTH: Larva source
+
+# Arts and Crafts
+GLUE: Stick it
+PAINT: Color
+YARN: Knit stuff
+BEAD: Strung bit
+CLAY: Mold it
+FELT: Fabric
+STAMP: Ink pad partner
+SEQUIN: Shiny bit
+RIBBON: Bow material
+BRUSH: Painter
+PAPER: Origami material
+
+# On the Menu
+SOUP: Starter
+SALAD: Greens
+STEAK: Grilled
+PASTA: Noodles
+FISH: Catch of the day
+BURGER: Patty
+WINGS: Spicy app
+RIBS: Racked
+PIE: Dessert
+TACO: Folded
+CURRY: Spicy stew
+ENTREE: Main
+SIDES: Extras
+
+# Night Owls
+OWL: Hooter
+BAT: Cave flier
+MOTH: Light seeker
+STAR: Twinkler
+MOON: Night light
+DREAM: Sleep vision
+SNORE: Sleeper sound
+LAMP: Desk light
+DINER: All-night eatery
+NIGHT: Darkness
+ALARM: Wake-up
+
+# Dress Code
+SUIT: Business wear
+TIE: Neckwear
+GOWN: Formal dress
+TUX: Black tie
+JEANS: Casual pants
+SHORTS: Summer pants
+BLAZER: Sport coat
+SKIRT: Hemline garment
+BOOTS: Footwear
+HEELS: Pumps
+SCARF: Neck wrap
+VEST: Sleeveless top
+POLO: Collared shirt
+BELT: Waist strap

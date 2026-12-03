@@ -1,0 +1,417 @@
+# Taco Tuesday
+SHELL: Crunchy holder
+SALSA: Tomato topping
+BEEF: Ground filling
+BEANS: Refried side
+LIME: Squeeze of citrus
+CHIPS: Tortilla ___
+QUESO: Melty dip
+GUAC: Avocado dip, for short
+ONION: Diced topping
+RICE: Spanish side
+CHILI: Hot pepper
+FISH: Baja-style filling
+
+# Sushi Bar
+RICE: Vinegared base
+TUNA: Red fish
+EEL: Unagi
+ROLL: California ___
+NORI: Seaweed wrap
+CRAB: Kani
+SOY: Dipping sauce
+SAKE: Rice wine
+SQUID: Ika
+
+# Diner Menu
+EGGS: Over easy
+TOAST: Rye or wheat
+HASH: Browns
+BACON: Crispy strips
+MELT: Patty ___
+SHAKE: Malted drink
+PIE: Slice of apple
+FRIES: Burger side
+SLAW: Cabbage side
+STOOL: Counter seat
+BOOTH: Corner seat
+
+# Food Truck Fare
+TACO: Folded tortilla
+WRAP: Rolled sandwich
+GYRO: Greek pita
+CREPE: Folded pancake
+DOG: Hot ___
+BOWL: Rice ___
+FRIES: Paper-cone side
+KEBAB: Meat on a stick
+NACHO: Chip snack
+BAO: Steamed bun
+
+# Snack Attack
+CHIPS: Crunchy bag
+NUTS: Trail mix bits
+APPLE: Healthy crunch
+CANDY: Sugar rush
+JERKY: Dried meat
+SALSA: Chip dip
+DIP: Chip partner
+FRUIT: Healthy option
+BAR: Granola ___
+
+# Soup's On
+BROTH: Clear base
+STEW: Hearty pot
+CHILI: Bean bowl
+GUMBO: Okra soup
+MISO: Japanese soup
+PHO: Vietnamese noodle soup
+LADLE: Server
+BOWL: Holder
+ONION: French ___ soup
+PEA: Split ___ soup
+
+# Salad Days
+KALE: Hearty green
+ONION: Red rings
+OLIVE: Greek topper
+FETA: Crumbled cheese
+BEET: Roasted root
+EGG: Cobb topping
+PEAR: Fruity slice
+NUTS: Crunchy topping
+CORN: Kernel topping
+TUNA: Nicoise fish
+OIL: Dressing base
+
+# Sweet Tooth
+CANDY: Treats
+FUDGE: Rich square
+TAFFY: Chewy candy
+GUM: Chewed sweet
+MINT: Breath treat
+CAKE: Party dessert
+TART: Fruit pastry
+JELLY: Bean candy
+SUGAR: Sweetener
+HONEY: Bee sweet
+SYRUP: Maple pour
+PIE: Slice of dessert
+DONUT: Glazed ring
+
+# Grill Master
+STEAK: Thick cut
+RIBS: Racked meat
+BRAT: Sausage
+CORN: Cob
+COALS: Glowing fuel
+TONGS: Flipper grabbers
+APRON: Chef's cover
+SMOKE: Flavor cloud
+SAUCE: Barbecue ___
+CHAR: Grill marks
+KEBAB: Skewered meat
+PATTY: Burger disk
+
+# Farmers' Market
+CORN: Sweet ears
+HONEY: Local jar
+EGGS: Fresh dozen
+KALE: Bunch of greens
+BEETS: Red roots
+PLUMS: Stone fruits
+PEARS: Bosc bin
+JAM: Homemade jar
+HERBS: Basil bunches
+BREAD: Loaves
+STALL: Vendor booth
+APPLE: Orchard crop
+
+# Bakery Case
+PIE: Lattice-topped
+CAKE: Layered
+TART: Small pie
+SCONE: Tea pastry
+ROLL: Cinnamon ___
+BUN: Sticky ___
+DONUT: Fried ring
+BAGEL: Boiled ring
+LOAF: Bread unit
+CREPE: Thin pancake
+
+# Tea Time
+CUP: Teacup
+POT: Teapot
+SCONE: Biscuit pairing
+LEMON: Slice for tea
+HONEY: Sweetener
+MILK: British add-in
+CHAI: Spiced tea
+GREEN: Leafy variety
+MINT: Herbal variety
+STEEP: Let it brew
+SUGAR: Lumps
+BAG: Tea ___
+
+# Brunch Plans
+EGGS: Benedict base
+TOAST: Avocado ___
+CREPE: Thin pancake
+BACON: Crispy side
+HASH: Potato mix
+LOX: Bagel salmon
+BAGEL: Schmear holder
+JUICE: OJ
+FRUIT: Bowl of berries
+SYRUP: Maple topping
+
+# Lemonade Stand
+LEMON: Sour citrus
+SUGAR: Sweetener
+ICE: Cube
+SIGN: Hand-painted price
+CUP: Paper container
+STAND: Table setup
+CENT: Penny
+SALE: Purchase
+TABLE: Display
+STRAW: Sipper
+JUICE: Squeezed liquid
+SHADE: Umbrella cover
+
+# At the Zoo
+LION: Big cat
+TIGER: Striped cat
+BEAR: Grizzly
+SEAL: Barking swimmer
+ZEBRA: Striped horse
+CAMEL: Humped beast
+HIPPO: River horse
+LLAMA: Woolly spitter
+PANDA: Bamboo eater
+OTTER: Playful swimmer
+RHINO: Horned beast
+CAGE: Enclosure
+
+# Down Under
+KOALA: Eucalyptus eater
+EMU: Big flightless bird
+DINGO: Wild dog
+ROO: Hopper, informally
+JOEY: Pouch baby
+CROC: Big reptile
+REEF: Coral formation
+SURF: Beach waves
+MATE: Pal
+
+# Out West
+RANCH: Cattle farm
+HORSE: Steed
+SPURS: Boot jinglers
+MESA: Flat-top hill
+POSSE: Sheriff's band
+RODEO: Bronco show
+STEER: Longhorn
+LASSO: Rope loop
+BADGE: Lawman's star
+
+# Under the Bed
+DUST: Bunnies
+SHOES: Kicked-off pair
+SOCKS: Lost pair
+BOX: Storage carton
+TOYS: Kid's clutter
+BOOK: Dropped reading
+CAT: Hiding pet
+CRUMB: Snack bit
+BAG: Duffel
+
+# Lost and Found
+KEYS: Always missing
+SOCK: Dryer casualty
+GLOVE: Single one
+PHONE: Couch cushion find
+HAT: Left on the bus
+COAT: Left at school
+RING: Dropped down the drain
+SCARF: Left on a hook
+BADGE: ID card
+LUNCH: Box at school
+
+# Pocket Change
+PENNY: One cent
+DIME: Ten cents
+COIN: Change bit
+CENT: Penny
+BUCK: Dollar
+BILL: Paper money
+CASH: Money
+LINT: Pocket fluff
+KEY: Pocket jangler
+TOKEN: Arcade coin
+GUM: Wrapped stick
+
+# Taking a Test
+QUIZ: Short test
+EXAM: Big test
+GRADE: Score
+ESSAY: Written part
+TRUE: T in T/F
+FALSE: F in T/F
+PASS: Succeed
+FAIL: Flunk
+SCORE: Points
+CRAM: Study late
+TIMER: Clock
+
+# Report Card
+GRADE: Letter mark
+PASS: Made it
+HONOR: ___ roll
+MATH: Number subject
+ART: Drawing class
+GYM: PE
+MUSIC: Band class
+SCORE: Number
+MARKS: Grades
+TERM: Semester
+SPELL: Spelling bee verb
+READ: Reading verb
+
+# School Bus
+SEAT: Bench row
+STOP: Pickup point
+ROUTE: Daily path
+SIGN: Swing-out stop ___
+LIGHT: Flashing red
+BELL: School ___
+KIDS: Riders
+AISLE: Walkway
+BACK: Cool row
+HORN: Honk
+
+# Field Day
+RACE: Sprint
+SACK: ___ race
+TUG: ___-of-war
+RELAY: Baton race
+SPOON: Egg-and-___ race
+CONE: Course marker
+DASH: Short race
+HOOP: Hula ___
+TEAM: Side
+CHEER: Rooting
+WATER: Balloon toss filler
+
+# Summer Camp Craft
+BEAD: Strung bit
+GLUE: Stick it
+YARN: Weaving string
+PAINT: Color
+CLAY: Molding stuff
+STICK: Popsicle ___
+FELT: Fabric sheet
+TWINE: String
+SHELL: Beach find
+LOOM: Weaving frame
+KNOT: Friendship bracelet tie
+
+# Movie Night In
+COUCH: Seat
+SNACK: Munchies
+FLICK: Movie
+STREAM: Watch online
+PAUSE: Bathroom break button
+SODA: Drink
+PIZZA: Delivery dinner
+
+# Rainy Day
+BOOTS: Galoshes
+COAT: Rain ___
+CLOUD: Gray sky
+STORM: Thunder event
+SPLASH: Puddle jump
+GRAY: Sky color
+DRIP: Leaky drop
+DAMP: Moist
+WET: Soaked
+FLOOD: Overflow
+MUD: Wet dirt
+
+# Snow Day
+SLED: Hill ride
+SNOW: White stuff
+CAP: Knit hat
+COCOA: Hot drink
+MITT: Mitten
+FORT: Snowball shelter
+PLOW: Road clearer
+FLAKE: Single bit
+DRIFT: Wind-blown pile
+ANGEL: Snow ___
+SKATE: Pond glider
+SCARF: Snowman accessory
+
+# Spring Has Sprung
+BUD: New growth
+BLOOM: Flower opening
+RAIN: April showers
+TULIP: Dutch bloom
+ROBIN: Red-breasted bird
+NEST: Twig home
+LAMB: Baby sheep
+CHICK: Fluffy hatchling
+SEED: Planted bit
+GREEN: Fresh color
+DAISY: White bloom
+
+# Summer Lovin'
+SUN: Beach star
+POOL: Swim spot
+BEACH: Sandy shore
+TAN: Sun bronze
+CAMP: Kids' getaway
+HEAT: Wave of it
+FAN: Cooler
+SHADE: Tree cover
+FLOAT: Pool raft
+GRILL: Cookout gear
+LAKE: Swimming hole
+
+# Fall Is Here
+LEAF: Turning one
+RAKE: Leaf gatherer
+PIE: Pumpkin dessert
+CIDER: Apple drink
+CORN: Maze crop
+HAY: Ride on a wagon
+GOURD: Decor squash
+ACORN: Oak nut
+APPLE: Picked fruit
+CHILL: Crisp air
+AMBER: Leaf color
+
+# Winter Wonderland
+SNOW: Flakes
+ICE: Frozen water
+SLED: Hill ride
+SKATE: Rink blade
+SKI: Slope board
+FROST: Window etching
+COCOA: Hot drink
+SCARF: Neck warmer
+IGLOO: Snow house
+CHILL: Cold
+DRIFT: Snow pile
+
+# New Year's Eve
+PARTY: Celebration
+BALL: Times Square drop
+TOAST: Raised glasses
+KISS: Midnight peck
+HATS: Party toppers
+CLOCK: Countdown face
+HORN: Noisemaker
+CHEER: Celebrate
+DANCE: Celebrate
+GOAL: Resolution

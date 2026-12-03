@@ -1,0 +1,313 @@
+# Words After "Night"
+MARE: Night___, bad dream
+GOWN: Night___, sleepwear
+CAP: Night___, bedtime drink
+CLUB: Night___ for dancing
+FALL: Night___, dusk
+LIFE: Night___ in the city
+OWL: Night ___, late riser
+SHIFT: Night ___ at work
+STAND: Night___ by the bed
+TIME: Night___, after dark
+LIGHT: Night___ in the hall
+SKY: Night ___, starry view
+
+# Words After "Day"
+DREAM: Day___, zone out
+LIGHT: Day___, sunshine
+TIME: Day___ TV
+BREAK: Day___, dawn
+CARE: Day ___ for toddlers
+BED: Day___, lounge sofa
+JOB: Day ___, regular work
+OFF: Day ___, free time
+TRIP: Day ___, quick getaway
+BOOK: Day ___, ledger
+SHIFT: Day ___ at the plant
+SPA: Day ___, pampering
+
+# Words After "Out"
+SIDE: Out___, not indoors
+DOOR: Out___ dining
+LAW: Out___ on a poster
+FIT: Out___, clothing combo
+LET: Out___, wall socket
+CAST: Out___, misfit
+RAGE: Out___, fury
+POST: Out___, frontier station
+LOOK: Out___, forecast
+LINE: Out___, essay plan
+FIELD: Out___, baseball area
+BURST: Out___, sudden yell
+
+# Words After "Over"
+COAT: Over___, topcoat
+ALL: Over___, worker's suit
+TIME: Over___, extra period
+BOARD: Over___, man ___!
+LAP: Over___, partial cover
+PASS: Over___, road bridge
+SEAS: Over___, abroad
+HAUL: Over___, renovate
+LOOK: Over___, miss
+DUE: Over___, late
+TURN: Over___, reverse
+DRAFT: Over___, bank trouble
+
+# Words After "Up"
+TOWN: Up___, north end
+BEAT: Up___, cheerful
+DATE: Up___, revision
+HILL: Up___ battle
+LIFT: Up___, boost
+ROAR: Up___, commotion
+SET: Up___, surprise win
+SIDE: Up___, silver lining
+SHOT: Up___, result
+KEEP: Up___, maintenance
+ROOT: Up___, pull out
+STAGE: Up___, steal the scene
+
+# Words After "Down"
+TOWN: Down___, city center
+POUR: Down___, heavy rain
+HILL: Down___, easier slope
+LOAD: Down___, get a file
+FALL: Down___, ruin
+SIZE: Down___, shrink
+BEAT: Down___, glum
+RIGHT: Down___, absolutely
+TIME: Down___, rest period
+WIND: Down___, leeward
+CAST: Down___, sad
+PLAY: Down___, minimize
+
+# Words After "Life"
+BOAT: Life___ on a ship
+GUARD: Life___ at the pool
+LINE: Life___, rescue rope
+TIME: Life___, whole span
+STYLE: Life___, way of living
+SPAN: Life___, years lived
+LIKE: Life___, realistic
+SAVER: Life___, candy or hero
+JACKET: Life ___ on a boat
+LONG: Life___, lasting
+SIZE: Life-___ statue
+LESS: Life___, dull
+
+# Words After "Home"
+WORK: Home___ from school
+MADE: Home___, from scratch
+RUN: Home ___, four-bagger
+SICK: Home___, missing family
+TOWN: Home___, where you grew up
+LAND: Home___, motherland
+BASE: Home ___, plate
+BODY: Home___, stay-at-home type
+PAGE: Home ___ of a site
+STEAD: Home___, frontier claim
+COMING: Home___ dance
+ROOM: Home___, class period
+
+# Words After "Green"
+HOUSE: Green___ for plants
+BACK: Green___, dollar
+BEAN: Green ___, veggie
+ROOM: Green ___, backstage lounge
+LIGHT: Green ___, go-ahead
+HORN: Green___, newbie
+THUMB: Green ___, garden skill
+SALAD: Green ___, lettuce bowl
+TEA: Green ___, matcha's cousin
+
+# Words After "Black"
+BOARD: Black___ in class
+SMITH: Black___ at the forge
+BIRD: Black___, songbird
+BERRY: Black___ jam
+MAIL: Black___, extortion
+OUT: Black___, power loss
+JACK: Black___, card game
+TOP: Black___, asphalt
+LIST: Black___, banned names
+HOLE: Black ___ in space
+BELT: Black ___ in karate
+TIE: Black ___ affair
+
+# Words After "Honey"
+COMB: Honey___, waxy cells
+MOON: Honey___ after the wedding
+BEE: Honey ___, buzzing worker
+DEW: Honey___ melon
+SUCKLE: Honey___, sweet vine
+POT: Honey ___, Pooh's jar
+BUN: Honey ___, sticky pastry
+DIPPER: Honey ___, wooden stick
+BADGER: Honey ___, fearless animal
+CAKE: Honey ___, sweet loaf
+MUSTARD: Honey ___ dip
+LOCUST: Honey ___ tree
+
+# Words After "Cheese"
+CAKE: Cheese___, rich dessert
+BURGER: Cheese___ at a drive-in
+CLOTH: Cheese___, gauzy fabric
+BOARD: Cheese ___ for a party
+STEAK: Cheese___, Philly sandwich
+DIP: Cheese ___ for chips
+BALL: Cheese ___ with nuts
+PUFF: Cheese ___, orange snack
+GRATER: Cheese ___ with holes
+KNIFE: Cheese ___ with a forked tip
+SAUCE: Cheese ___ on nachos
+PLATE: Cheese ___, appetizer
+
+# Royal Court
+KING: Monarch
+QUEEN: His consort
+PRINCE: Heir
+DUKE: Top noble
+EARL: Count's equal
+BARON: Lowest lord
+THRONE: Royal seat
+CROWN: Headpiece
+JESTER: Court fool
+KNIGHT: Sir somebody
+SQUIRE: Knight's helper
+PALACE: Royal home
+NOBLE: Aristocrat
+
+# Mythical Creatures
+DRAGON: Fire breather
+TROLL: Bridge dweller
+OGRE: Swamp brute
+ELF: Pointy-eared helper
+GNOME: Garden figure
+FAIRY: Tiny sprite
+PIXIE: Mischievous sprite
+SIREN: Sailor's lure
+GIANT: Beanstalk dweller
+YETI: Abominable snowman
+GOBLIN: Small trickster
+SPRITE: Water fairy
+KRAKEN: Sea monster
+
+# Superhero Stuff
+CAPE: Flowing cloak
+MASK: Secret identity cover
+HERO: Saver of the day
+POWER: Super ability
+LAIR: Evil hideout
+LASER: Eye beam
+SHIELD: Defender
+COMIC: Book with panels
+BOOTS: Flying footwear
+FLIGHT: Soaring ability
+SIGNAL: Sky beacon
+RESCUE: Save
+EMBLEM: Chest logo
+
+# Bathroom Break
+TUB: Soaker
+SINK: Basin
+MIRROR: Reflector
+TOWEL: Dryer
+SOAP: Bar
+SHOWER: Spray
+RUG: Bath mat
+FAUCET: Tap
+DRAIN: Plug hole
+SCALE: Weigher
+BRUSH: Tooth ___
+TILE: Wall square
+LOTION: Moisturizer
+COMB: Hair tool
+
+# Kitchen Appliances
+OVEN: Roaster
+STOVE: Burner holder
+MIXER: Stand ___
+FRIDGE: Cold box
+KETTLE: Whistler
+GRILL: Griddle
+FRYER: Air ___
+RANGE: Stove
+TIMER: Countdown
+GRATER: Shredder
+SCALE: Weigher
+
+# Ancient Egypt
+MUMMY: Wrapped body
+TOMB: Burial room
+SPHINX: Riddle beast
+CAMEL: Desert ride
+SAND: Desert floor
+SCARAB: Sacred beetle
+DESERT: Dry land
+OASIS: Water spot
+KING: Pharaoh
+QUEEN: Ruler
+SCROLL: Papyrus roll
+GOLD: Mask metal
+CROWN: Royal topper
+TEMPLE: Worship site
+
+# Tailor Shop
+NEEDLE: Sewer
+THREAD: Spool stuff
+PIN: Holder
+HEM: Bottom edge
+SEAM: Stitched line
+TAPE: Measuring ___
+CHALK: Marker
+BUTTON: Fastener
+ZIPPER: Fly closer
+CLOTH: Fabric
+STITCH: Loop of thread
+DUMMY: Mannequin
+PATCH: Fixer
+
+# Kids' Menu
+NUGGET: Chicken bite
+FRIES: Potato sticks
+PIZZA: Slice
+TACO: Folded shell
+JUICE: Box drink
+MILK: White drink
+APPLE: Fruit cup
+CRAYON: Table art
+TOY: Free prize
+PASTA: Buttered noodles
+BURGER: Patty
+SHAKE: Milk drink
+CORN: Cob
+
+# Fancy Words for Big
+HUGE: Enormous
+VAST: Immense
+GIANT: Colossal
+JUMBO: Extra-large
+LARGE: Big size
+GRAND: Impressive
+MEGA: Super
+TITAN: Colossus
+AMPLE: Plenty
+BULKY: Hefty
+HEFTY: Heavy
+MIGHTY: Powerful
+
+# Fancy Words for Small
+TINY: Teeny
+WEE: Little
+MINI: Small size
+PETITE: Small
+PUNY: Weak and small
+SLIGHT: Slender
+DINKY: Small, informally
+TEENY: Itty-bitty
+MICRO: Very small
+SHORT: Not tall
+LITTLE: Small
+SMALL: Little
+DWARF: Undersized

@@ -1,0 +1,511 @@
+# Things With Keys
+PIANO: Instrument with 88 of them
+MAP: Its key explains the symbols
+LOCK: You turn a key in it
+CODE: Cipher, or what a key cracks
+DESK: Old roll-top may lock with one
+DOOR: Front ___ key
+SAFE: Bank box you'd want the key to
+CHEST: Treasure holder with a padlock
+ORGAN: Church instrument with several keyboards
+CAR: Ignition key spot
+FLUTE: Woodwind with lots of metal keys
+
+# Things That Run Without Legs
+NOSE: Runs when you have a cold
+RIVER: Runs to the sea
+CLOCK: Runs fast or slow
+TAP: Faucet left running
+PAINT: Runs when it's too wet
+MOVIE: Runs about two hours
+ENGINE: Runs on gas
+SHOW: Long-___ Broadway hit
+SAP: Runs when maple trees are tapped
+TIGHTS: Hosiery that might run
+BLOOD: Runs in the family
+
+# Things With Teeth
+COMB: Hair tool with teeth
+SAW: Carpenter's toothy blade
+GEAR: Toothed wheel in a clock
+ZIPPER: Fly with teeth
+SHARK: Ocean predator with rows of teeth
+RAKE: Leaf gatherer with tines
+COMBS: Hair tools with teeth
+LION: Big cat with fangs
+BEAVER: Dam builder with orange teeth
+FORK: Pronged utensil
+SNAKE: Biter with fangs
+
+# Things With Shells
+EGG: Breakfast item you crack
+TACO: Crunchy Mexican shell
+NUT: Squirrel snack with a shell
+CLAM: Chowder mollusk
+SNAIL: Slow mover with a spiral home
+CRAB: Sideways scuttler
+PEA: Pod dweller
+OYSTER: Pearl maker
+TURTLE: Reptile that carries its house
+PECAN: Pie nut
+SHRIMP: Peeled before cocktail time
+
+# Words Before "Cake"
+CUP: ___cake (frosted single serving)
+PAN: ___cake (flapjack)
+CHEESE: ___cake (New York style dessert)
+SPONGE: Light, airy ___ cake
+CARROT: ___ cake with cream cheese frosting
+FRUIT: Holiday ___cake
+FISH: Seafood patty ___cake
+LAYER: ___ cake with tiers
+POUND: Dense ___ cake
+CRAB: Maryland ___ cake
+CUPS: ___cakes for a bake sale
+SHEET: Flat ___ cake for a crowd
+
+# It Has a Bark
+DOG: Barker at the mailman
+TREE: Oak or elm
+SEAL: Barking sea mammal
+FOX: Its bark is a yelp
+OAK: Tree with acorns
+BIRCH: White-barked tree
+CEDAR: Fragrant chest wood
+COUGH: Barking one is a bad sign
+PUPPY: Young barker
+MAPLE: Syrup tree
+ELM: Shade tree on Main Street
+
+# Words After "Snow"
+BALL: Snow___ fight
+MAN: Snow___ with a carrot nose
+FLAKE: Snow___, no two alike
+STORM: Snow___ that cancels school
+BOARD: Snow___ on the half-pipe
+SHOE: Snow___ for deep drifts
+PLOW: Snow___ clearing the road
+DAY: Snow ___, no school
+ANGEL: Snow ___ made lying down
+CONE: Snow ___ with syrup
+GLOBE: Snow ___ you shake
+
+# Things in a Toolbox
+HAMMER: Nail driver
+SAW: Wood cutter
+DRILL: Hole maker
+NAIL: Hammer's target
+SCREW: Turned-in fastener
+LEVEL: Bubble tool
+TAPE: Measuring ___
+WRENCH: Bolt turner
+PLIERS: Gripping tool
+FILE: Tool to smooth edges
+CLAMP: Holds pieces while glue dries
+BOLT: Nut's partner
+
+# Shades of Red
+RUBY: Gemstone red
+ROSE: Flower red
+BRICK: Building-block red
+WINE: Merlot red
+CHERRY: Fruit-pie red
+CORAL: Reef pinkish red
+BLOOD: ___ red, deepest of all
+FIRE: ___ engine red
+RUST: Old-iron red
+BEET: Root-vegetable red
+BERRY: Jam red
+
+# Things That Pop
+CORN: Movie snack before it pops
+CORK: Champagne topper
+BALLOON: Party favor that pops
+GUM: Bubble ___
+TOAST: Pops up for breakfast
+QUIZ: Pop ___, surprise test
+EARS: Pop on a plane
+SODA: Pop by another name
+MUSIC: Pop ___ on the radio
+BUBBLE: Soap sphere
+TOP: Pop the ___ on a bottle
+WEASEL: Goes "pop" in a nursery rhyme
+
+# Things With Wings
+BIRD: Robin or wren
+PLANE: Jet with wings
+BAT: Flying mammal
+ANGEL: Halo wearer
+BEE: Honey maker
+MOTH: Night flier drawn to light
+WASP: Stinger with wings
+FLY: Buzzing pest
+EAGLE: National bird of the U.S.
+HOUSE: West ___ of a mansion
+DRAGON: Fire-breathing flier
+STAGE: Actors wait in its ___s
+
+# Things That Ring
+BELL: Church tower ringer
+PHONE: Rings for a call
+EARS: Ring after a loud concert
+ALARM: Rings at dawn
+BOXER: Fighter in a ring
+TREE: Has growth rings
+SATURN: Ringed planet
+CIRCUS: Three-___ show
+DOOR: ___bell
+ONION: Fried in rings
+BRIDE: Wears a ring at the altar
+DONUT: Ring-shaped pastry
+
+# Words Before "Fish"
+GOLD: ___fish in a bowl
+CAT: Whiskered ___fish
+SWORD: ___fish with a long bill
+STAR: Sea creature with five arms
+JELLY: Stinging ___fish
+SHELL: ___fish allergy
+CRAY: ___fish, mudbug
+BLOW: Puffer, aka ___fish
+MONK: Ugly but tasty ___fish
+FLAT: Flounder, e.g.
+LION: Venomous striped ___fish
+ANGEL: Aquarium ___fish
+
+# Things You Can Crack
+EGG: Crack it for an omelet
+JOKE: Crack one at a party
+CODE: Crack it to read a secret
+SAFE: Thief cracks it
+SMILE: Crack one when happy
+NUT: Crack with a nutcracker
+WHIP: Crack it at a rodeo
+CASE: Detective cracks it
+KNUCKLES: Crack them nervously
+DAWN: Crack of ___
+WINDOW: Crack it open for air
+BOOK: Crack it to study
+
+# Things That Have Eyes
+NEEDLE: Thread goes through its eye
+POTATO: Spud with eyes
+STORM: Hurricane's calm center
+TWINS: Two pairs of eyes alike
+HOOK: Fishing tackle with an eye
+EAGLE: Sharp-sighted bird
+OWL: Nocturnal watcher
+SPY: Private ___
+TIGER: Eye of the ___
+DICE: Snake eyes, in craps
+BULL: Target center, ___'s-eye
+PEACOCK: Its tail has eyes
+
+# Fill the Breakfast Table
+EGGS: Sunny-side up pair
+TOAST: Buttered bread
+BACON: Sizzling strips
+JUICE: Orange glassful
+WAFFLE: Grid-patterned treat
+BAGEL: Ring with cream cheese
+OATS: Steel-cut grain
+HASH: Corned beef ___
+CREPE: Thin French pancake
+MUFFIN: Blueberry ___
+GRITS: Southern corn porridge
+SYRUP: Maple topping
+
+# Words After "Fire"
+WORK: Fire___ on the Fourth of July
+PLACE: Fire___ with a mantel
+FLY: Fire___ that glows
+MAN: Fire___ on a ladder truck
+ARM: Firearm
+PIT: Fire ___ for s'mores
+TRUCK: Fire ___ with sirens
+DRILL: Fire ___ at school
+WOOD: Fire___ for the stove
+ANT: Fire ___ that stings
+SIDE: Fire___ chat
+PROOF: Fire___ safe
+
+# Things in a Deck
+ACE: Highest card, often
+KING: Card with a crown
+QUEEN: Card royal lady
+JACK: Card knave
+JOKER: Wild card
+HEART: Red suit
+SPADE: Black suit
+CLUB: Black clover suit
+CHAIR: Deck ___ by the pool
+SAILOR: Swabs the deck
+DIAMOND: Red suit
+
+# Things With a Crust
+PIE: Apple dessert
+PIZZA: Thin or deep-dish pie
+BREAD: Loaf with a heel
+EARTH: Planet with a crust
+SNOW: Icy crust in winter
+QUICHE: Eggy tart
+TART: Fruit pastry
+TOAST: Browned slice
+BAGUETTE: French loaf
+CRAB: Crusty crustacean
+BRIE: Rind-covered cheese
+
+# Got Milk?
+COW: Dairy farm animal
+GOAT: Milk source for chèvre
+OATS: Plant milk grain
+SOY: Bean milk
+ALMOND: Nut milk
+CEREAL: Bowl partner for milk
+COOKIE: Dunked in milk
+LATTE: Espresso with steamed milk
+SHAKE: Thick milk drink
+BABY: Bottle drinker
+CALF: Young milk drinker
+CREAM: Milk's richest part
+
+# Things That Have Stripes
+ZEBRA: Black-and-white grazer
+TIGER: Big striped cat
+FLAG: Stars and Stripes
+SKUNK: Smelly striped critter
+BEE: Striped buzzer
+CANDY: ___ cane
+SHIRT: Rugby ___
+BADGER: Striped burrower
+REFEREE: Striped official
+BARBER: ___ pole
+CORN: Candy ___
+TABBY: Striped cat
+
+# Things That Bounce
+BALL: Dribbled in a gym
+CHECK: Bounces when funds are short
+BABY: Bounced on a knee
+LIGHT: Bounces off a mirror
+ECHO: Sound that bounces back
+IDEA: Bounce an ___ off someone
+TIGGER: Bounciest tiger
+SPRING: Coil with bounce
+KANGAROO: Hopping marsupial
+RUBBER: Bouncy material
+TRAMPOLINE: Backyard bouncer
+BUNNY: Hopping pet
+
+# Spa Day
+MASK: Facial treatment
+ROBE: Fluffy wrap
+SAUNA: Hot wooden room
+STEAM: ___ room
+NAILS: Manicure targets
+RELAX: Spa goal
+TOWEL: Wrapped around wet hair
+OIL: Massage slip
+MUD: Bath that's dirty on purpose
+SOAK: Long bath
+LOTION: Skin softener
+FACIAL: Pore treatment
+
+# Things That Fly Without Wings
+KITE: Flown on a string
+TIME: Flies when you're having fun
+ARROW: Shot from a bow
+SPARKS: Fly from a fire
+RUMOR: Spreads fast
+FLAG: Flies on a pole
+BALLOON: Hot-air rider
+DART: Flies to the board
+DISC: Frisbee
+ROCKET: Flies to space
+DRONE: Remote flier
+ASHES: Fly from a chimney
+
+# Things You Can Draw
+BATH: Draw one to soak
+SWORD: Draw it to duel
+CARD: Draw one from the deck
+BREATH: Draw a deep one
+CROWD: Draw one to a show
+BLANK: Draw one when you forget
+LINE: Draw one in the sand
+STRAWS: Draw them to decide
+WATER: Draw it from a well
+CURTAINS: Draw them at night
+TIE: Game ending in a draw
+CONCLUSION: Jump to one
+
+# Things With a Trunk
+TREE: Has a trunk and branches
+CAR: Stores luggage in back
+ELEPHANT: Has a long one
+CHEST: Storage ___
+TORSO: Body's trunk
+SWIMMER: Wears trunks
+ATTIC: Old trunks live here
+OAK: Mighty ___
+PALM: Tropical tree
+
+# Things That Stick
+GLUE: White school adhesive
+TAPE: Roll of sticky stuff
+GUM: Sticks under desks
+HONEY: Sticky bee product
+SYRUP: Sticky pancake topping
+JAM: Sticky toast spread
+MUD: Sticks to boots
+NOTE: Sticky ___
+LABEL: Sticker
+VELCRO: Hook-and-loop fastener
+TAR: Sticky road goo
+MAGNET: Sticks to the fridge
+
+# Things That Shed
+SNAKE: Sheds its skin
+DOG: Sheds on the couch
+CAT: Leaves fur everywhere
+TREE: Sheds leaves in fall
+DEER: Sheds antlers
+LIGHT: Shed some ___ on it
+TEARS: Shed them at weddings
+CRAB: Molts its shell
+GARDEN: Tool ___
+LLAMA: Woolly shedder
+HORSE: Sheds a winter coat
+
+# Things With Pits
+PEACH: Fuzzy stone fruit
+OLIVE: Martini fruit
+CHERRY: Sundae topper
+PLUM: Prune before drying
+AVOCADO: Guac base
+DATE: Sweet desert fruit
+MANGO: Tropical stone fruit
+ARMPIT: Deodorant target
+MINE: Quarry pit
+STOMACH: Pit of the ___
+APRICOT: Small orange stone fruit
+
+# Things With Scales
+FISH: Swimmer with fins
+SNAKE: Slithering reptile
+PIANO: Practice its scales
+MAP: Has a mileage scale
+DRAGON: Mythical scaly beast
+LIZARD: Sunning reptile
+BATHROOM: Where you weigh in
+JUSTICE: Blind lady holds scales
+DELI: Weighs your sliced ham
+CHEF: Weighs flour
+SALMON: Pink scaly fish
+SINGER: Warms up with scales
+
+# Things That Grow on Trees
+APPLE: Teacher's gift
+LEAF: Turns color in fall
+MONEY: Doesn't grow on trees
+NUT: Acorn, e.g.
+PEAR: Bosc or Bartlett
+LEMON: Sour citrus
+CONE: Pine ___
+MOSS: Grows on the north side
+BUD: Spring sprout
+FIG: Fruit in a Newton
+OLIVE: Oil fruit
+BARK: Tree skin
+
+# Words Before "Box"
+LUNCH: School meal carrier
+MAIL: Curbside letter holder
+TOOL: Hammer holder
+SHOE: Sneaker packaging
+JUICE: Kid's drink pouch
+SAND: Playground box
+SOAP: Speech platform box
+BOOM: Portable stereo
+GEAR: Car's transmission
+CHATTER: ___box, talker
+ICE: Old fridge
+MUSIC: Wind-up tune player
+JUKE: Diner music box
+
+# Things in a Pencil Case
+PEN: Ink writer
+ERASER: Mistake fixer
+RULER: Straight-line maker
+CRAYON: Waxy color stick
+MARKER: Felt-tip writer
+GLUE: Stick for crafts
+CHALK: Blackboard stick
+SHARPENER: Point maker
+CLIP: Paper holder
+LEAD: Pencil core
+PASTEL: Soft art crayon
+
+# Things That Squeak
+MOUSE: Cheese lover
+SHOE: Squeaky sneaker
+DOOR: Needs oil when it squeaks
+HINGE: Door joint that squeaks
+TOY: Dog's chew ___
+WHEEL: Squeaky one gets the grease
+CHALK: Squeaks on the board
+FLOOR: Creaky boards
+BED: Old springs
+SWING: Playground squeaker
+BRAKE: Squeaks before a stop
+
+# They Get Tickled
+FEET: Ticklish soles
+RIBS: Tickle spot
+FUNNY: Tickle your ___ bone
+PINK: Tickled ___
+BELLY: Giggly tummy
+ELMO: Tickle Me ___
+KNEES: Ticklish joint
+FANCY: Tickles one's ___
+NOSE: Feather tickles it
+TOES: Little piggies
+
+# Things Kept in a Wallet
+CASH: Paper money
+CARD: Credit or debit
+PHOTO: Snapshot of the family
+STAMP: Postal sticker
+TICKET: Show pass
+COUPON: Discount slip
+BILL: Dollar
+RECEIPT: Proof of purchase
+LICENSE: Driver's ID
+CHANGE: Coins, maybe
+KEY: Spare hotel card
+
+# Things That Tick
+CLOCK: Wall timepiece
+WATCH: Wrist timepiece
+BOMB: Ticking timer in movies
+TIMER: Oven tick-tocker
+METER: Taxi ___
+HEART: Ticker
+BOXES: Tick them on a form
+CROC: Captain Hook's ticking foe
+PARASITE: A tick is one
+METRONOME: Musician's ticker
+
+# Knotty Things
+ROPE: Tied in a knot
+TIE: Windsor ___
+SHOE: Laced one
+SAILOR: Ties nautical knots
+PRETZEL: Twisted snack
+BOW: Gift-wrap knot
+WOOD: Knotty pine
+SCARF: Knotted at the neck
+HAIR: Tangled ___
+NOOSE: Hangman's knot
+STOMACH: Butterflies tie it up
+LASSO: Cowboy's loop

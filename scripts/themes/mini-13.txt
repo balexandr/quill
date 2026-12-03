@@ -1,0 +1,381 @@
+# Things With Pockets
+JEANS: Denim pants
+APRON: Kitchen cover
+COAT: Outerwear
+PITA: Bread pocket
+POOL: Table with six
+SHIRT: Chest pocket spot
+VEST: Sleeveless top
+PANTS: Trousers
+PURSE: Handbag
+AIR: Turbulence ___ pocket
+CARGO: ___ pants
+
+# Things With Zippers
+COAT: Winter jacket
+BAG: Duffel
+TENT: Camping shelter
+BOOT: Knee-high footwear
+FLY: Pants front
+PURSE: Clutch
+DRESS: Back-zip garment
+CASE: Pencil ___
+POUCH: Small bag
+PANTS: Trousers
+
+# Things With Lenses
+EYE: Has a natural one
+GLASS: Magnifying ___
+SCOPE: Rifle sight
+SPECS: Eyeglasses
+LOUPE: Jeweler's magnifier
+PHONE: Selfie taker
+SLIDE: Microscope plate
+
+# Things With Antennas
+ANT: Picnic insect
+BUG: Feeler owner
+MOTH: Feathery feelers
+RADIO: Old-time receiver
+ALIEN: Martian
+SNAIL: Eye-stalked slider
+ROBOT: Sci-fi machine
+TOWER: Broadcast mast
+ROACH: Kitchen pest
+CAR: Old one had a whip antenna
+
+# Things With Horns
+BULL: Ring charger
+GOAT: Bearded climber
+RHINO: Armored beast
+RAM: Curly-horned sheep
+CAR: Honker
+TRUCK: Big rig
+SHIP: Fog-signal blower
+ELK: Antlered beast
+DEVIL: Red costume
+BAND: Brass section
+STEER: Longhorn
+YAK: Himalayan ox
+
+# Things With Shells, Not Seafood
+TACO: Crunchy fold
+EGG: Breakfast item
+NUT: Squirrel prize
+PEA: Pod pellet
+SNAIL: Spiral slider
+SEED: Sunflower snack
+PASTA: Shell shape
+PIE: Crust holder
+
+# Things That Are Hollow
+PIPE: Plumbing tube
+REED: Marsh plant
+DRUM: Beaten instrument
+LOG: Fallen trunk
+BONE: Bird skeleton bit
+TUBE: Toothpaste container
+STRAW: Sipper
+FLUTE: Wind instrument
+BELL: Ringing dome
+GOURD: Dried squash
+EGG: Easter shell
+STEM: Dandelion part
+
+# Things That Are Fuzzy
+PEACH: Velvety fruit
+KIWI: Brown fuzzy fruit
+CHICK: Baby bird
+SOCK: Fluffy footwear
+BEAR: Teddy
+MOSS: Soft growth
+FELT: Craft fabric
+MATH: Fuzzy ___
+DICE: Car mirror pair
+LINT: Dryer catch
+BUNNY: Soft hopper
+
+# Things That Are Crunchy
+CHIP: Potato snack
+TACO: Hard shell
+NUT: Almond
+APPLE: Crisp fruit
+TOAST: Browned bread
+ICE: Chewed cubes
+LEAF: Dry fall find
+SNOW: Packed footing
+
+# Things That Are Salty
+CHIPS: Bagged snack
+FRIES: Burger side
+SEA: Ocean water
+TEARS: Crying drops
+BACON: Crispy strips
+OLIVE: Briny fruit
+HAM: Cured meat
+SOY: ___ sauce
+NUTS: Bar snack
+JERKY: Dried meat
+FETA: Briny cheese
+
+# Things That Are Sour
+LEMON: Tart citrus
+LIME: Green citrus
+GRAPE: Unripe one
+MILK: Gone-bad drink
+CANDY: Warhead type
+CREAM: Sour ___ on tacos
+APPLE: Green one
+KRAUT: Fermented cabbage
+MOOD: Grumpy state
+NOTE: Off key
+
+# Things That Are Bitter
+COCOA: Raw chocolate
+KALE: Leafy green
+TEA: Oversteeped drink
+PITH: Citrus layer
+RIVAL: Enemy
+COLD: Bitter weather
+END: To the bitter ___
+LOSER: Sore sport
+WIND: Biting gust
+PILL: Hard to swallow
+HOPS: Beer bitterness
+
+# Things That Get Ironed
+SHIRT: Wrinkled top
+PANTS: Creased trousers
+DRESS: Party outfit
+SHEET: Bed linen
+SKIRT: Pleated garment
+TIE: Neckwear
+SEAM: Pressed edge
+PATCH: Iron-on badge
+
+# Things That Get Signed
+CHECK: Bank slip
+LEASE: Rental deal
+CAST: Friends write on it
+CARD: Birthday greeting
+FORM: Paperwork
+BALL: Autographed souvenir
+DEED: Home papers
+WILL: Estate paper
+PACT: Agreement
+NOTE: Permission slip
+BILL: Becomes law
+
+# Things That Get Filled
+TANK: Gas ___
+CUP: Coffee holder
+TOOTH: Cavity spot
+ORDER: Shipped request
+POOL: Summer swim
+GLASS: Water holder
+BLANK: Fill in the ___
+JAR: Cookie holder
+SHOES: Big ones to fill
+VOID: Empty space
+PIE: Crust holder
+GAP: Space
+
+# Things That Get Fixed
+LEAK: Drip
+FLAT: Tire problem
+BUG: Code error
+HOLE: Patch job
+TEETH: Braces target
+CAR: Mechanic job
+RACE: Rigged contest
+GAME: Rigged match
+ROOF: Leaky top
+HAIR: Messy look
+SINK: Clogged basin
+DENT: Car ding
+
+# Things That Get Tied
+SHOE: Laced footwear
+KNOT: Sailor's specialty
+GAME: Even score
+BOW: Gift ribbon
+ROPE: Line
+SCORE: Even result
+TONGUE: Speechless
+BOAT: Docked craft
+HAIR: Ponytail
+SASH: Robe belt
+APRON: Kitchen cover
+VOTE: Even split
+
+# Things That Get Flipped
+COIN: Heads or tails
+PAGE: Turned leaf
+CARD: Face-up reveal
+TABLE: Angry turnover
+HAIR: Toss it
+LID: Pop the top
+HOUSE: Renovate and sell
+OUT: Flip ___, freak
+
+# Things That Get Rung
+BELL: Church tower ringer
+PHONE: Rings for a call
+DOOR: ___bell
+NECK: Wring it
+CHIME: Wind ___
+ALARM: Fire ___
+GONG: Big disc
+CLOCK: Alarm ___
+TOWEL: Wrung out
+
+# Things That Get Folded In
+EGGS: Whites for a souffle
+BATTER: Mixed gently
+CHIPS: Cookie mix-ins
+NUTS: Brownie mix-ins
+CREAM: Whipped add-in
+BERRY: Muffin add-in
+FLOUR: Dry ingredient
+ARMS: Crossed limbs
+
+# Things That Get Cut
+HAIR: Barber's work
+CAKE: Party slice
+LAWN: Mowed grass
+DEAL: Cut a ___
+CLASS: Skip school
+COSTS: Budget trims
+TIES: Sever them
+SCENE: Edited out
+DECK: Cards split
+LINE: Butt in
+
+# Things That Get Rolled Out
+DOUGH: Pizza base
+CARPET: Red ___
+MAT: Yoga ___
+LAWN: Sod
+MAP: Spread out
+BAR: Barrel
+PLAN: New program
+TAPE: Measure
+TOWEL: Beach spread
+FILM: Movie stock
+SUSHI: Maki
+
+# Things That Get Wound
+WATCH: Old wrist timepiece
+CLOCK: Grandfather ___
+YARN: Ball of wool
+TOY: Wind-up ___
+KITE: String spool
+REEL: Fishing spool
+ROPE: Coiled line
+TAPE: Cassette ___
+HOSE: Garden ___ on a reel
+CABLE: Spooled wire
+
+# Things That Get Stacked
+DECK: Cards
+BLOCK: Toy cube
+PLATE: Dish
+BOOKS: Library pile
+CHIPS: Poker pile
+COINS: Change towers
+CUPS: Paper ___
+WOOD: Firewood
+TRAY: Cafeteria ___
+HAY: Bales
+TIRE: Shop pile
+
+# Things That Get Lit
+FUSE: Bomb wick
+MATCH: Struck stick
+TORCH: Olympic flame
+LAMP: Bedside light
+FIRE: Campfire
+STAGE: Spotlit area
+GRILL: Charcoal cooker
+STOVE: Gas burner
+TREE: Holiday spruce
+WICK: Candle string
+PIPE: Briar
+OVEN: Old gas range
+
+# Things That Get Thrown
+BALL: Pitch
+DART: Board toss
+PARTY: Throw one
+FIT: Tantrum
+DICE: Roll
+PUNCH: Swing
+RICE: Wedding toss
+SHADE: Throw ___, insult
+VOICE: Ventriloquist's trick
+CURVE: Tricky pitch
+TOWEL: Throw in the ___
+
+# Things That Get Served
+BALL: Tennis opener
+MEAL: Dinner
+TEA: Afternoon pot
+CAKE: Party dessert
+TIME: Prison sentence
+WRIT: Legal paper
+SOUP: First course
+ACE: Unreturnable serve
+DRINK: Bar order
+ROUND: Of drinks
+COLD: Revenge, served ___
+
+# Things That Get Spilled
+MILK: Don't cry over it
+BEANS: Spill the ___
+TEA: Spill the ___, gossip
+INK: Pen leak
+JUICE: Sticky mess
+SODA: Fizzy mess
+PAINT: Drop cloth's job
+WINE: Red stain
+SALT: Toss over a shoulder
+GUTS: Spill your ___
+OIL: Tanker accident
+
+# Things That Get Taken
+NAP: Snooze
+PHOTO: Snapshot
+BREAK: Rest
+TURN: Your go
+TEST: Exam
+BOW: Curtain call
+STAND: Make a point
+STEP: Move
+NOTE: Write it down
+SIDE: Choose one
+SEAT: Sit down
+HINT: Get it
+
+# Things That Get Kept
+SCORE: Tally
+TIME: Beat
+CHANGE: Keep the ___
+COOL: Stay calm
+WORD: Promise
+PACE: Speed
+QUIET: Hush
+DIARY: Journal
+FAITH: Belief
+EYE: Watchful look
+CALM: Composure
+
+# Things That Get Crossed
+LINE: Don't cross it
+ROAD: Chicken's path
+ARMS: Folded limbs
+LEGS: Seated pose
+MIND: Cross one's ___
+PATHS: Encounter
+HEART: Cross my ___
+TEES: Dot the I's, cross the ___
+RIVER: Ferry route

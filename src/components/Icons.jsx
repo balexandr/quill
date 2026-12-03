@@ -1,7 +1,7 @@
-// Small line-art icon set replacing emoji in Sprout's UI. Matches the
+// Small line-art icon set replacing emoji in Quill's UI. Matches the
 // 24x24 viewBox / stroke / currentColor style the rest of the suite
 // uses. Share text is NOT touched by this: generateShareText() in
-// useGameState.js builds the actual shared result string (🌱 header),
+// useGameState.js builds the actual shared result string (✒️ header),
 // plain text sent via SMS/clipboard, a custom icon can't survive that
 // trip, so it stays real Unicode there.
 function base(props) {
@@ -15,16 +15,6 @@ export function IconTap({ size = 20, ...props }) {
       <path d="M11 12v6a3 3 0 0 0 3 3h2a3 3 0 0 0 3-3v-4.5c0-1-.8-1.8-1.8-1.8-.5 0-1 .2-1.3.6" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
       <path d="M11 12l-1.3-1.3a1.6 1.6 0 0 0-2.4 2.1L11 18" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
       <path d="M6.5 3.5l1 1.3M15.5 3.5l-1 1.3M4 7.5l1.5.6M18 7.5l-1.5.6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-    </svg>
-  );
-}
-
-export function IconSprout({ size = 20, ...props }) {
-  return (
-    <svg width={size} height={size} {...base(props)}>
-      <path d="M12 21V11" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
-      <path d="M12 12c0-4 -3-6-7-6 0 4 3 6 7 6Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
-      <path d="M12 10c0-3.5 2.5-5.5 6-5.5 0 3.5-2.5 5.5-6 5.5Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
     </svg>
   );
 }
@@ -95,22 +85,34 @@ export function IconLeaderboard({ size = 20, ...props }) {
 }
 
 // Fuller plant: two leaf clusters, for the "Thriving" tier.
-export function IconLeafCluster({ size = 40, ...props }) {
+// Single leaf, for the "Grown" tier.
+export function IconQuill({ size = 20, ...props }) {
   return (
     <svg width={size} height={size} {...base(props)}>
-      <path d="M12 21V9" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
-      <path d="M12 11c0-4.5-3-7-8-7 0 4.5 3 7 8 7Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
-      <path d="M12 9c0-4 3-6.5 8-6.5 0 4-3 6.5-8 6.5Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
+      <path d="M20 3c-6 1-11 5-13 11l-1.5 4.5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+      <path d="M20 3c0 6-4 11-10 13" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+      <path d="M11 11l-3 1M14 8l-3 .5" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
+      <path d="M4 21l1.5-2.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
     </svg>
   );
 }
 
-// Single leaf, for the "Grown" tier.
-export function IconLeaf({ size = 40, ...props }) {
+export function IconInkDrop({ size = 20, ...props }) {
   return (
     <svg width={size} height={size} {...base(props)}>
-      <path d="M6 18C3 11 7 4 18 4c1 9-5 15-12 14Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
-      <path d="M7 17C10 12 13 9 17 6" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+      <path d="M12 3c3 4 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 3-7 6-11Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
+      <path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+export function IconGrid({ size = 20, ...props }) {
+  return (
+    <svg width={size} height={size} {...base(props)}>
+      <rect x="3.5" y="3.5" width="17" height="17" rx="2" stroke="currentColor" strokeWidth="1.7" />
+      <path d="M9.2 3.5v17M14.8 3.5v17M3.5 9.2h17M3.5 14.8h17" stroke="currentColor" strokeWidth="1.3" />
+      <rect x="3.5" y="3.5" width="5.7" height="5.7" fill="currentColor" />
+      <rect x="14.8" y="14.8" width="5.7" height="5.7" fill="currentColor" />
     </svg>
   );
 }

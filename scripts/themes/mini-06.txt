@@ -1,0 +1,463 @@
+# Things That Get Cracked Open
+BOOK: Studied cover to cover
+SODA: Fizzy can
+WINDOW: Let some air in
+DOOR: Open a sliver
+CASE: Solved by a detective
+SAFE: Vault for valuables
+SMILE: Grin
+CLAM: Shellfish
+NUT: Walnut
+LOBSTER: Butter-dipped shellfish
+GEODE: Rock with crystals inside
+
+# It Takes Two
+TANGO: Dance that takes two
+SEESAW: Needs a partner
+DUET: Two-person song
+CHESS: Two-player game
+CATCH: Game of throw and grab
+DUEL: Pistols at dawn
+DATE: Night out for two
+SWAP: Trade
+TUG: Rope-pulling contest
+DEBATE: Point, counterpoint
+TENNIS: Singles match game
+
+# Things With Buttons
+SHIRT: Oxford ___
+COAT: Pea ___
+REMOTE: Channel changer
+PHONE: Old dial-free device
+MOUSE: Clicker
+ELEVATOR: Floor chooser
+CAMERA: Shutter clicker
+COUCH: Tufted sofa
+BELLY: ___ button
+JEANS: Fly closure
+NOSE: Cute as a button feature
+RADIO: Preset holder
+
+# Things That Wave
+FLAG: Flutters on a pole
+HAND: Says hello
+OCEAN: Surfer's spot
+HAIR: Beachy style
+CROWD: Stadium motion
+WHEAT: Field ripple
+BANNER: Parade sign
+HANKY: Goodbye cloth
+FANS: Doing the stadium wave
+RADIO: ___ waves
+HEAT: Summer wave
+
+# Things in a Drawer
+SOCKS: Folded pairs
+SPOON: Silverware
+FORK: Tined utensil
+PEN: Writer
+TAPE: Roll of sticky
+KEYS: Spare set
+BATTERY: Spare power
+STAMP: Postage
+CLIP: Paper holder
+TWINE: String
+CANDLE: Emergency light
+MENU: Takeout list
+
+# Things in a Nest
+EGG: Robin's blue treasure
+CHICK: Hatchling
+TWIG: Building stick
+BIRD: Builder
+STRAW: Bedding
+MOSS: Soft lining
+DOWN: Feather fluff
+MUD: Swallow's glue
+HORNET: Papery nest builder
+WASP: Stinger
+FLEDGE: Leave the nest
+
+# Words After "Back"
+PACK: Back___ for school
+YARD: Back___ barbecue spot
+FIRE: Back___, go wrong
+BONE: Back___, spine
+LOG: Back___ of work
+STAGE: Back___ pass
+FLIP: Back___, gymnastics move
+DROP: Back___, scenery
+TRACK: Back___, retreat
+SPIN: Back___ in tennis
+HAND: Back___ stroke
+LASH: Back___, strong reaction
+
+# Words Before "Room"
+BATH: ___room with a tub
+BED: ___room with a pillow
+MUSH: ___room on a pizza
+BALL: ___room for dancing
+CLASS: ___room with desks
+SHOW: ___room with cars
+HEAD: ___room, clearance
+LEG: ___room on a plane
+STORE: ___room, supply closet
+LIVING: ___ room with a couch
+WAITING: ___ room at the doctor
+DARK: ___room, photo lab
+ELBOW: ___ room, space
+
+# Words Before "Line"
+DEAD: ___line, due date
+HEAD: ___line in the paper
+SKY: City's ___line
+FINISH: ___ line in a race
+PUNCH: ___line of a joke
+HAIR: ___line, receding?
+SHORE: ___line, coast
+PIPE: ___line for oil
+LIFE: ___line, rescue rope
+CLOTHES: ___line for drying
+NECK: ___line on a dress
+HOT: ___line, urgent number
+BEE: Make a ___line
+
+# Words After "Rain"
+BOW: Rain___ after a storm
+COAT: Rain___ for a drizzle
+DROP: Rain___, single splash
+FALL: Rain___ total
+STORM: Rain___, downpour
+CHECK: Rain ___, IOU
+FOREST: Rain ___, tropical woods
+DANCE: Rain ___ ritual
+BOOTS: Rain ___ for puddles
+GAUGE: Rain ___ measures it
+
+# Words After "Book"
+MARK: Book___, page saver
+WORM: Book___, avid reader
+SHELF: Book___, wall rack
+CASE: Book___, cabinet
+END: Book___, shelf support
+CLUB: Book ___ meeting
+STORE: Book___, shop
+FAIR: Book ___ at school
+KEEPER: Book___, accountant
+LET: Book___, pamphlet
+
+# Words Before "Man"
+SNOW: Carrot-nosed winter figure
+MAIL: Letter carrier
+FIRE: Ladder climber
+POLICE: Officer
+GENTLE: Polite fellow
+SALES: Pitchman
+CAVE: Prehistoric human
+SUPER: Caped hero
+BOOGIE: Monster under the bed
+MIDDLE: Go-between
+HANDY: Fix-it guy
+DOOR: Hotel greeter
+
+# Words After "Head"
+BAND: Head___, sweat catcher
+LINE: Head___, news title
+ACHE: Head___, throbbing pain
+LIGHT: Head___ on a car
+PHONE: Head___, earpiece
+STONE: Head___, grave marker
+START: Head ___, early lead
+WIND: Head___, opposing breeze
+QUARTER: Head___, HQ
+ROOM: Head___, clearance
+STAND: Head___, yoga flip
+
+# Words After "Foot"
+BALL: Foot___, gridiron game
+STEP: Foot___, sound of walking
+PRINT: Foot___ in the sand
+NOTE: Foot___, page bottom
+PATH: Foot___ through woods
+HOLD: Foot___, climbing grip
+LOOSE: Foot___, carefree
+STOOL: Foot___, ottoman
+WORK: Foot___ in boxing
+HILL: Foot___, small rise
+LIGHT: Foot___, stage edge
+
+# Words After "Moon"
+LIGHT: Moon___ glow
+BEAM: Moon___, silvery ray
+WALK: Moon___, dance move
+SHOT: Moon___, ambitious goal
+STONE: Moon___, gem
+SHINE: Moon___, illegal liquor
+RISE: Moon___, evening event
+PIE: Moon ___, marshmallow snack
+CAKE: Moon___, Chinese festival treat
+
+# Words After "Star"
+FISH: Star___, five-armed creature
+LIGHT: Star___, night glow
+DUST: Star___, cosmic glitter
+GAZE: Star___, look up
+SHIP: Star___ of sci-fi
+DOM: Star___, fame
+BOARD: Star___, right side of a ship
+FRUIT: Star ___, carambola
+
+# Words Before "Cream"
+ICE: Frozen treat
+SOUR: Taco topper
+SUN: SPF lotion
+WHIP: Pie topper
+SHAVING: Razor lather
+HAND: Lotion
+EYE: ___ cream for dark circles
+COLD: Old-school face ___
+NIGHT: Bedtime ___
+BUTTER: ___cream frosting
+
+# Words Before "Pie"
+APPLE: All-American dessert
+PEACH: Georgia dessert
+CHERRY: Red-filled dessert
+PECAN: Southern nut dessert
+KEY: Lime pie type
+POT: Chicken dinner pie
+CUTIE: Sweetie
+MUD: Mississippi ___ pie
+MOON: Marshmallow sandwich
+HUMBLE: Eat ___ pie
+PUMPKIN: Fall dessert
+MEAT: Savory ___ pie
+
+# Words Before "Bell"
+DOOR: Ding-dong at the entry
+JINGLE: ___ bells
+BLUE: Woodland flower
+DUMB: Gym weight
+BAR: Gym weight
+COW: Pasture clanger
+SLEIGH: Winter ___ bells
+DINNER: Mealtime ringer
+CHURCH: Steeple ringer
+
+# Things in a Toy Box
+BALL: Bouncer
+DOLL: Playtime friend
+BLOCK: Stacker
+KITE: Breezy flier
+TRAIN: Choo-choo
+TOP: Spinner
+ROBOT: Wind-up machine
+PUZZLE: Jigsaw
+TEDDY: Bear toy
+DRUM: Noisy toy
+CAR: Matchbox ___
+JACKS: Bounce-and-grab game
+
+# Playground
+SWING: Back-and-forth seat
+SLIDE: Down you go
+SAND: Box filler
+TAG: You're it!
+BARS: Monkey ___
+SEESAW: Up-and-down plank
+RECESS: School break
+HOPSCOTCH: Chalk game
+LADDER: Climbing rungs
+BENCH: Parent's perch
+TUNNEL: Crawl-through tube
+
+# Car Trip
+MAP: Folded guide
+GAS: Fill-up
+TOLL: Highway fee
+EXIT: Off-ramp
+MOTEL: Roadside stay
+SNACK: Chips for the ride
+RADIO: Tunes
+ROUTE: Path
+LANE: Highway strip
+DETOUR: Roundabout path
+DINER: Roadside eatery
+TRUNK: Luggage spot
+
+# Airport Lingo
+GATE: Boarding spot
+CART: Luggage ___
+PILOT: Cockpit flier
+TICKET: Boarding pass
+DELAY: Not on time
+ARRIVE: Land
+DEPART: Take off
+AISLE: Seat by the walkway
+TRAY: Seatback table
+PASS: Boarding ___
+CLAIM: Baggage ___
+RUNWAY: Takeoff strip
+
+# Hotel Stay
+LOBBY: Entry hall
+KEY: Room card
+SUITE: Fancy room
+MAID: Housekeeper
+TOWEL: Bath linen
+POOL: Swim spot
+BED: Queen or king
+DESK: Front ___
+VALET: Car parker
+ROBE: Fluffy wrap
+SHEET: Bed linen
+MINT: Pillow treat
+
+# At the Movies
+SCREEN: Big display
+SEAT: Theater chair
+TICKET: Admission
+POPCORN: Buttery snack
+SODA: Fizzy drink
+TRAILER: Preview
+ACTOR: Star
+PLOT: Storyline
+SCENE: Movie bit
+AISLE: Seat row path
+REEL: Film spool
+USHER: Flashlight guide
+
+# On Stage
+ACTOR: Performer
+SCRIPT: Lines on paper
+CUE: Your turn signal
+SET: Painted backdrop
+PROP: Handheld item
+WINGS: Offstage sides
+DRAMA: Play type
+SCENE: Part of an act
+CAST: Ensemble
+ENCORE: One more!
+BOW: Curtain call move
+STAGE: Platform
+
+# Camp Counselor
+CANOE: Lake boat
+CABIN: Bunk house
+LAKE: Swim spot
+TENT: Overnight shelter
+BUNK: Stacked bed
+CRAFT: Arts and ___
+HIKE: Trail walk
+SONG: Campfire tune
+FLAG: Morning raising
+ARCHERY: Bow practice
+TORCH: Flashlight
+LANYARD: Woven craft
+
+# Ocean Waves
+SURF: Ride the waves
+TIDE: Pull of the moon
+FOAM: Sea froth
+SWELL: Rising wave
+CREST: Wave top
+CURL: Barrel of a wave
+SPRAY: Salty mist
+BREAKER: Crashing wave
+RIPPLE: Small wave
+SURGE: Storm swell
+TSUNAMI: Giant wave
+
+# Things That Get Sharpened
+PENCIL: School writer
+KNIFE: Chef's blade
+SKILLS: Abilities
+AXE: Logger's tool
+SAW: Carpenter's tool
+SWORD: Knight's blade
+RAZOR: Shaver
+MIND: Keep it sharp
+WIT: Clever humor
+BLADE: Edge
+CLAW: Cat scratcher target
+SKATE: Ice ___ blade
+
+# Things With a Lot of Steps
+STAIR: Flight part
+DANCE: Choreographed routine
+RECIPE: Cooking instructions
+LADDER: Rung climber
+TEMPLE: Pyramid stairs
+HIKE: Trail walk
+PLAN: Multi-step strategy
+WALTZ: Three-step dance
+RECOVERY: Twelve-___ program
+
+# Cheese Board
+BRIE: Soft French cheese
+FETA: Greek cheese
+SWISS: Holey cheese
+GOUDA: Dutch cheese
+EDAM: Red-waxed cheese
+COLBY: Mild American cheese
+CHEDDAR: Orange cheese
+CRACKER: Cheese base
+GRAPE: Board fruit
+OLIVE: Briny bite
+FIG: Jam fruit
+HONEY: Sweet drizzle
+
+# Bread Basket
+RYE: Seeded bread
+ROLL: Dinner bread
+BUN: Burger holder
+LOAF: Whole bread
+PITA: Pocket bread
+BAGEL: Boiled ring
+NAAN: Indian flatbread
+TOAST: Browned slice
+CRUST: Heel of the loaf
+SCONE: Tea biscuit
+WHEAT: Whole ___
+BRIOCHE: Buttery bread
+
+# Morning Routine
+ALARM: Wake-up buzzer
+SNOOZE: Five more minutes
+SHOWER: Morning rinse
+COFFEE: Morning cup
+TOAST: Breakfast slice
+BRUSH: Teeth cleaner
+YAWN: Sleepy stretch
+STRETCH: Morning reach
+DRESS: Get ready
+SHAVE: Razor time
+COMMUTE: Trip to work
+
+# Bedtime Story
+PILLOW: Head rest
+BLANKET: Cover
+SHEET: Bed linen
+DREAM: Sleep vision
+SNORE: Sleeper's noise
+YAWN: Tired sign
+LULLABY: Sleepy song
+TEDDY: Cuddly bear
+NAP: Short sleep
+QUILT: Patchwork cover
+LAMP: Bedside light
+SLEEP: Rest
+
+# Dinner Is Served
+SOUP: First course
+SALAD: Green starter
+ENTREE: Main course
+ROAST: Sunday dinner
+STEAK: Grilled cut
+PLATE: Dish
+FORK: Utensil
+NAPKIN: Lap cloth
+GRAVY: Brown sauce
+DESSERT: Last course
+TOAST: Raised glass
+GRACE: Before-meal words

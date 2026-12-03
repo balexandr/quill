@@ -1,0 +1,458 @@
+# All Anagrams of STONE
+STONE: Pebble's big brother
+NOTES: Things jotted in class
+TONES: Ringer sounds
+ONSET: Beginning
+
+# All Anagrams of STEAL
+STEAL: Swipe
+SLATE: Gray roofing rock
+STALE: Like old bread
+TALES: Fairy stories
+LEAST: Smallest amount
+TEALS: Blue-green ducks
+
+# All Anagrams of HEART
+HEART: Valentine shape
+EARTH: Third rock from the sun
+HATER: Constant critic
+
+# All Anagrams of ALERT
+ALERT: Wide awake
+ALTER: Hem or take in
+LATER: See you ___
+
+# All Anagrams of TEAM
+TEAM: Squad
+MEAT: Butcher's goods
+MATE: Chess ending, for short
+TAME: Not wild
+META: Self-referential
+
+# All Anagrams of STAR
+STAR: Twinkler
+RATS: Darn it!
+ARTS: Crafts partner
+TSAR: Russian ruler of old
+TARS: Old sailors
+
+# All Anagrams of LIVE
+LIVE: Not recorded
+EVIL: Wicked
+VILE: Disgusting
+VEIL: Bride's face cover
+
+# All Anagrams of RACE
+RACE: Sprint
+CARE: Concern
+ACRE: Land measure
+
+# All Anagrams of TIDE
+TIDE: Moon-pulled water
+DIET: Eating plan
+EDIT: Revise
+TIED: Even, score-wise
+
+# All Anagrams of ANGLE
+ANGLE: Corner measure
+ANGEL: Halo wearer
+GLEAN: Gather bit by bit
+
+# All Anagrams of STOP
+STOP: Red sign word
+POTS: Pans' partners
+TOPS: Lids
+SPOT: Dalmatian mark
+POST: Mail
+OPTS: Chooses
+
+# All Anagrams of SNAP
+SNAP: Finger click
+PANS: Skillets
+NAPS: Siestas
+SPAN: Bridge length
+
+# All Anagrams of DEAR
+DEAR: Letter opener
+READ: Peruse
+DARE: Truth or ___
+
+# All Anagrams of PEAR
+PEAR: Bartlett fruit
+REAP: Harvest
+PARE: Peel
+
+# Palindromes
+MOM: Mother
+DAD: Father
+NOON: Midday
+LEVEL: Even
+KAYAK: Paddled boat
+RADAR: Speed trap tool
+CIVIC: Of a city
+MADAM: Ma'am
+REFER: Send along
+TENET: Core belief
+SOLOS: Unaccompanied pieces
+STATS: Box score figures
+EYE: Peeper
+PUP: Young dog
+WOW: Amazing!
+GAG: Joke
+PEEP: Chick's sound
+TOOT: Horn sound
+
+# Rhymes With Cake
+BAKE: Make bread
+LAKE: Big pond
+RAKE: Leaf tool
+SNAKE: Slitherer
+BRAKE: Stop pedal
+FLAKE: Snow piece
+SHAKE: Milk drink
+STAKE: Tent peg
+WAKE: Get up
+FAKE: Phony
+AWAKE: Not asleep
+QUAKE: Tremor
+
+# Rhymes With Light
+KITE: Windy-day flier
+BITE: Chomp
+WHITE: Snow color
+NIGHT: Dark time
+FIGHT: Brawl
+RIGHT: Correct
+KNIGHT: Armored rider
+SITE: Location
+MITE: Tiny bug
+SPITE: Malice
+TIGHT: Snug
+BRIGHT: Shiny
+
+# Rhymes With Moon
+SPOON: Soup tool
+NOON: Midday
+TUNE: Melody
+JUNE: Wedding month
+DUNE: Sand hill
+LOON: Diving bird
+BOON: Blessing
+SOON: Shortly
+PRUNE: Dried plum
+SWOON: Faint
+
+# Rhymes With Bear
+CHAIR: Seat
+PEAR: Fruit
+HAIR: Locks
+STAIR: Step
+FAIR: Just
+SHARE: Split
+SCARE: Spook
+FLARE: Signal light
+SPARE: Extra
+AIR: Breath
+WARE: Pottery
+STARE: Gaze
+
+# Rhymes With Cat
+HAT: Cap
+BAT: Cave flier
+MAT: Welcome ___
+RAT: Rodent
+FLAT: Level
+SPLAT: Messy sound
+CHAT: Talk
+BRAT: Spoiled kid
+GNAT: Tiny fly
+VAT: Big tub
+PAT: Gentle tap
+SPAT: Little quarrel
+
+# Animal Groups
+PRIDE: Group of lions
+POD: Group of whales
+FLOCK: Group of sheep
+HERD: Group of cattle
+PACK: Group of wolves
+SWARM: Group of bees
+SCHOOL: Group of fish
+COLONY: Group of ants
+TROOP: Group of monkeys
+GAGGLE: Geese group
+MURDER: Group of crows
+LITTER: Group of puppies
+
+# Baby Animals
+KID: Baby goat
+CUB: Baby bear
+FOAL: Baby horse
+CALF: Baby cow
+LAMB: Baby sheep
+KIT: Baby fox
+PUP: Baby seal
+JOEY: Baby kangaroo
+CHICK: Baby chicken
+FAWN: Baby deer
+OWLET: Baby owl
+KITTEN: Baby cat
+PIGLET: Baby pig
+
+# Silent Letters Inside
+KNIFE: Silent K cutter
+KNEE: Leg joint
+WRIST: Watch spot
+LAMB: Baby sheep
+THUMB: Hitchhiker's digit
+GNOME: Garden statue
+HOUR: Sixty minutes
+ISLE: Small island
+CALM: Peaceful
+KNOT: Tied loop
+WRAP: Burrito cousin
+COMB: Hair tool
+WRECK: Shipwreck
+
+# Add an S Up Front
+LIP: Becomes "slip"
+NOW: Becomes "snow"
+TAR: Becomes "star"
+PIN: Becomes "spin"
+CAR: Becomes "scar"
+HOP: Becomes "shop"
+WING: Becomes "swing"
+MILE: Becomes "smile"
+TOOL: Becomes "stool"
+LICE: Becomes "slice"
+PEAR: Becomes "spear"
+TRAP: Becomes "strap"
+
+# Dog Commands
+SIT: Bottom down
+STAY: Don't move
+HEEL: Walk beside me
+DOWN: Lie flat
+COME: Here, boy
+FETCH: Bring the ball
+SPEAK: Bark!
+ROLL: ___ over
+BEG: Paws up
+DROP: Let it go
+SHAKE: Give paw
+WAIT: Hold on
+
+# Strike a Yoga Pose
+TREE: One-legged balance pose
+COBRA: Snake pose
+CHAIR: Seated-in-air pose
+CAMEL: Backbend pose
+CROW: Arm-balance pose
+PLANK: Push-up hold
+CHILD: Resting pose
+LOTUS: Cross-legged pose
+EAGLE: Wrapped-limbs pose
+BRIDGE: Hips-up pose
+PIGEON: Hip-opener pose
+CAT: Arched-back pose
+
+# Units of Measure
+INCH: Twelfth of a foot
+FOOT: Twelve inches
+YARD: Three feet
+MILE: Marathon segment
+ACRE: Farm-size unit
+OUNCE: Sixteenth of a pound
+POUND: Sixteen ounces
+TON: Two thousand pounds
+LITER: Soda bottle size
+GRAM: Metric weight
+METER: Metric length
+WATT: Bulb power unit
+VOLT: Electric unit
+
+# Pasta Night
+PENNE: Tube pasta
+ORZO: Rice-shaped pasta
+ZITI: Baked tube pasta
+GNOCCHI: Potato dumplings
+SAUCE: Marinara, e.g.
+BASIL: Pesto herb
+LASAGNA: Layered pasta
+RAVIOLI: Stuffed squares
+PESTO: Green sauce
+SHELLS: Conchiglie
+NOODLE: Long pasta
+MACARONI: Elbow pasta
+
+# Coffee Shop Order
+LATTE: Steamed-milk espresso
+MOCHA: Chocolate coffee
+DECAF: No-buzz brew
+FOAM: Milky topping
+SHOT: Espresso unit
+CREAM: Lightener
+SUGAR: Sweetener
+ICED: On the rocks
+BREW: Coffee
+BEAN: Roasted seed
+MUG: Ceramic cup
+SCONE: Pastry pairing
+
+# Baseball Talk
+BASE: Bag on the diamond
+BAT: Slugger's stick
+OUT: Strike three result
+HIT: Single, double, or triple
+RUN: Point at home
+BUNT: Soft tap
+MITT: Catcher's glove
+INNING: Nine of these
+PITCH: Fastball, e.g.
+HOMER: Four-bagger
+FOUL: Ball out of play
+STEAL: Swipe a base
+
+# Baking Day
+FLOUR: Dough base
+SUGAR: Sweetener
+YEAST: Riser
+OVEN: Hot box
+BATTER: Pourable dough
+WHISK: Beat
+KNEAD: Work the dough
+DOUGH: Bread starter
+ICING: Cake coat
+CRUMB: Cake bit
+TIMER: Ding maker
+SIFT: Strain flour
+
+# Wedding Day
+VOWS: I-dos
+RING: Band of gold
+KISS: Seal it with one
+BRIDE: Gown wearer
+GROOM: Tux wearer
+CAKE: Tiered dessert
+VEIL: Face cover
+TOAST: Raised glasses
+ALTAR: Where vows happen
+DANCE: First ___
+AISLE: Walked down
+GOWN: White dress
+
+# Story Elements
+MORAL: Lesson at the end of a fable
+END: Final page
+PLOT: Storyline
+HERO: Main good guy
+TWIST: Surprise turn
+TONE: Mood
+THEME: Big idea
+VILLAIN: Bad guy
+CLIMAX: Peak moment
+SETTING: Where it happens
+PROLOGUE: Intro
+
+# Things That Are Buttered
+TOAST: Breakfast slice
+CORN: Cob on the grill
+BREAD: Basket item
+ROLL: Dinner bun
+BAGEL: Ring of dough
+POPCORN: Movie snack
+PEAS: Little green side
+BISCUIT: Southern side
+MUFFIN: English ___
+PAN: Greased before baking
+
+# Hats Off
+BERET: French cap
+FEDORA: Gangster hat
+TOP: ___ hat for a magician
+BOWLER: Derby
+CAP: Baseball topper
+CROWN: Royal topper
+HELMET: Bike protector
+STRAW: Summer hat material
+BEANIE: Knit cap
+TIARA: Pageant topper
+VISOR: Brim without top
+HOOD: Sweatshirt cover
+
+# In the Jewelry Box
+RING: Finger band
+PEARL: Oyster gem
+CHAIN: Necklace link
+LOCKET: Photo pendant
+BROOCH: Pinned jewelry
+BEAD: Strung bit
+GEM: Precious stone
+CHARM: Bracelet dangle
+STUD: Earring post
+CUFF: Bangle style
+OPAL: October stone
+RUBY: July stone
+JADE: Green stone
+
+# Things in a Gym Bag
+SOCKS: Footwear
+TOWEL: Sweat wiper
+SHORTS: Workout pants
+WATER: Hydration
+SHOES: Sneakers
+LOCK: Locker secure
+BAND: Hair tie
+GLOVES: Lifting pair
+SOAP: Shower bar
+MAT: Yoga ___
+BAR: Protein ___
+
+# Words Before "Fly"
+FIRE: Glowing bug
+BUTTER: Flutterer
+DRAGON: Darting pond bug
+HORSE: Stinging fly
+HOUSE: Common fly
+FRUIT: Banana pest
+SAND: Beach biter
+GAD: ___fly, restless roamer
+BAR: ___ fly in baseball
+
+# Two of a Kind
+TWINS: Same birthday siblings
+PAIR: Two of a kind
+DUO: Musical pair
+COUPLE: Two
+BRACE: Pair of game birds
+DUET: Song for two
+PEAS: Two ___ in a pod
+TANDEM: Bike for two
+DOUBLE: Twice as much
+TWAIN: Two, old style
+YOKE: Oxen pair
+
+# Things That Get Tossed
+SALAD: Mixed greens
+COIN: Heads or tails
+PIZZA: Dough spun in the air
+BALL: Thrown
+HAT: Toss it in the ring
+BOUQUET: Bride throws it
+DICE: Rolled cubes
+TRASH: Garbage
+PANCAKE: Flipped breakfast
+
+# Pirate Ship
+DECK: Swabbed floor
+MAST: Sail pole
+SAIL: Wind catcher
+PLANK: Walk it
+FLAG: Jolly Roger
+MAP: X marks the spot
+GOLD: Doubloons
+PARROT: Shoulder bird
+HOOK: Hand replacement
+CHEST: Treasure box
+CANNON: Ship gun
+ANCHOR: Heavy stopper

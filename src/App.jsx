@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { useGameState } from './hooks/useGameState';
 import { useStats } from './hooks/useStats';
-import SproutGrid from './components/SproutGrid';
+import CrosswordGrid from './components/CrosswordGrid';
 import ClueList from './components/ClueList';
 import WinScreen from './components/WinScreen';
 import HowToPlay from './components/HowToPlay';
@@ -13,9 +13,10 @@ import { NoodleLogoIcon } from './components/NoodleLogo';
 import { recordTodayShare, getCompletedTodayCount, shareAllCompleted, TOTAL_GAMES } from './utils/shareAll';
 import { toLeaderboardScore } from './utils/leaderboardScore';
 import { fetchTodayBoard, findMyRow, wouldQualify } from './utils/leaderboard';
-import { IconCheckmark, IconShare, IconSprout, IconLeaderboard } from './components/Icons';
+import { IconCheckmark, IconShare, IconQuill, IconLeaderboard } from './components/Icons';
 
-const HOW_TO_PLAY_KEY = 'sprout-how-to-play-seen';
+// v2: the rules changed with the Quill relaunch, so everyone sees them once more.
+const HOW_TO_PLAY_KEY = 'quill-how-to-play-seen';
 
 export default function App() {
   const {
@@ -26,8 +27,7 @@ export default function App() {
     entries,
     setCellLetter,
     solvedIds,
-    visibleIds,
-    justRevealed,
+    solvedCellKeys,
     gameStatus,
     elapsedSeconds,
     timerRunning,
@@ -94,14 +94,16 @@ export default function App() {
     setTimeout(() => setShareAllCopied(false), 2500);
   };
 
-  // Default the active word to the seed the first time a puzzle loads.
+  // Start on 1-Across.
   useEffect(() => {
     if (puzzle && !activeWordId) {
-      const seed = puzzle.words.find((w) => w.id === puzzle.seedWordId);
-      if (seed) { setActiveWordId(seed.id); setActiveCell({ r: seed.row, c: seed.col }); }
+      const first = puzzle.words.find((w) => w.direction === 'across') || puzzle.words[0];
+      setActiveWordId(first.id);
+      setActiveCell({ r: first.row, c: first.col });
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [puzzle]);
+
 
   const handleSetActive = (wordId, cell) => {
     setActiveWordId(wordId);
@@ -138,7 +140,7 @@ export default function App() {
   const Logo = () => (
     <h1 className={styles.logo}>
       <GameLogo />
-      <span className={styles.logoText}>Sprout</span>
+      <span className={styles.logoText}>Quill</span>
     </h1>
   );
 
@@ -151,7 +153,7 @@ export default function App() {
           <div className={styles.headerLeft}><Logo /></div>
         </header>
         <div className={styles.noPuzzle}>
-          <span className={styles.noPuzzleEmoji}><IconSprout size={44} /></span>
+          <span className={styles.noPuzzleEmoji}><IconQuill size={44} /></span>
           <p>No puzzle for today yet.</p>
           <p className={styles.muted}>Check back tomorrow!</p>
         </div>
@@ -159,9 +161,6 @@ export default function App() {
       </div>
     );
   }
-
-  const totalWords = puzzle.words.length;
-  const wordsSolved = solvedIds.size;
 
   return (
     <div className={styles.container}>
@@ -189,8 +188,9 @@ export default function App() {
       <main className={styles.main}>
         {puzzle.category && (
           <div className={styles.categoryBadge}>
-            <span className={styles.categoryLabel}>Today's category</span>
+            <span className={styles.categoryLabel}>Today's theme</span>
             <span className={styles.categoryName}>{puzzle.category}</span>
+            <span className={styles.categoryHint}><span className={styles.categoryStar}>★</span> clues fit the theme</span>
           </div>
         )}
 
@@ -201,35 +201,32 @@ export default function App() {
               {formatTime(elapsedSeconds)}
             </span>
           </div>
-          <div className={styles.wordsBlock}>
-            <span className={styles.wordsLabel}>Words</span>
-            <span className={styles.wordsValue}>{wordsSolved}/{totalWords}</span>
-          </div>
         </div>
 
-        <ClueList
-          puzzle={puzzle}
-          visibleIds={visibleIds}
-          solvedIds={solvedIds}
-          activeWordId={activeWordId}
-          onSelectWord={handleSelectClue}
-        />
-
-        <SproutGrid
+        <CrosswordGrid
           puzzle={puzzle}
           entries={entries}
-          visibleIds={visibleIds}
-          justRevealed={justRevealed}
           solvedIds={solvedIds}
+          solvedCellKeys={solvedCellKeys}
           activeWordId={activeWordId}
           activeCell={activeCell}
           onSetActive={handleSetActive}
           gameStatus={gameStatus}
           onTypeLetter={(r, c, letter) => setCellLetter(r, c, letter)}
           onClearCell={(r, c) => setCellLetter(r, c, null)}
-          interactionDisabled={showHowToPlay || showStats}
-          showHint={gameStatus === 'playing'}
+          interactionDisabled={showHowToPlay || showStats || showLeaderboard}
+          aside={
+            <ClueList
+              puzzle={puzzle}
+              solvedIds={solvedIds}
+              activeWordId={activeWordId}
+              activeCell={activeCell}
+              onSelectWord={handleSelectClue}
+              won={gameStatus === 'won'}
+            />
+          }
         />
+
       </main>
 
       {gameStatus === 'won' && !winDismissed && (

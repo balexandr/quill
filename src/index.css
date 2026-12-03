@@ -7,25 +7,35 @@
 }
 
 :root {
-  --bg: #0e1712;
-  --bg-surface: #131f19;
-  --surface: #1a2b22;
-  --surface-hover: #21362b;
-  --surface-elevated: #274233;
-  --text: #eaf5ee;
-  --text-secondary: #a3c4b1;
-  --text-dim: #5a7c68;
-  --accent: #22c55e;
-  --accent-hover: #4ade80;
-  --accent-subtle: rgba(34, 197, 94, 0.16);
-  --accent-glow: rgba(34, 197, 94, 0.32);
-  --soil: #7c5a3a;
-  --correct: #4ade80;
-  --correct-subtle: rgba(74, 222, 128, 0.12);
+  /* Newsprint and pencil: charcoal page, white squares, black blocks,
+     pencil-yellow cursor, pale blue for the word you're on. */
+  --bg: #121212;
+  --bg-surface: #181818;
+  --surface: #1f1f1f;
+  --surface-hover: #2a2a2a;
+  --surface-elevated: #303030;
+  --text: #f4f2ec;
+  --text-secondary: #bdb9ae;
+  --text-dim: #7a776f;
+  --accent: #ffcf33;
+  --accent-hover: #ffdb66;
+  --accent-deep: #1f4fbf;
+  --accent-subtle: rgba(255, 207, 51, 0.13);
+  --accent-glow: rgba(255, 207, 51, 0.3);
+  --on-accent: #111111;
+  --correct: #ffcf33;
+  --correct-subtle: rgba(255, 207, 51, 0.12);
   --wrong: #fb7185;
   --wrong-subtle: rgba(251, 113, 133, 0.1);
-  --border: rgba(163, 196, 177, 0.1);
-  --border-hover: rgba(163, 196, 177, 0.2);
+  --border: rgba(244, 242, 236, 0.1);
+  --border-hover: rgba(244, 242, 236, 0.22);
+  /* the puzzle itself */
+  --ink: #111111;
+  --paper: #ffffff;
+  --paper-highlight: #cfe5ff;
+  --paper-ink-dim: #555555;
+  --cursor: #ffcf33;
+  --gilt: #ffcf33;
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
   --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
   --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.6);
@@ -46,20 +56,14 @@ html, body {
   overflow-x: hidden;
 }
 
-/* Night garden: dark soil base, a soft green glow rising from below like
-   growth light, irregular soft blotches scattered like sunlight falling
-   through a leaf canopy, not a mechanical grid. */
+/* Charcoal newsprint with a faint crossword grid behind everything. */
 body {
-  background-color: #0a120d;
+  background-color: #121212;
   background-image:
-    radial-gradient(ellipse at 50% 110%, rgba(34, 197, 94, 0.14) 0%, transparent 55%),
-    radial-gradient(ellipse at 15% 0%, rgba(74, 222, 128, 0.06) 0%, transparent 45%),
-    radial-gradient(circle at 12% 22%, rgba(163, 196, 177, 0.07) 0%, transparent 9%),
-    radial-gradient(circle at 78% 14%, rgba(163, 196, 177, 0.06) 0%, transparent 7%),
-    radial-gradient(circle at 60% 68%, rgba(74, 222, 128, 0.05) 0%, transparent 10%),
-    radial-gradient(circle at 30% 85%, rgba(163, 196, 177, 0.05) 0%, transparent 8%),
-    radial-gradient(circle at 92% 55%, rgba(74, 222, 128, 0.04) 0%, transparent 8%),
-    linear-gradient(180deg, #0c1712 0%, #070d0a 100%);
+    radial-gradient(ellipse at 50% -10%, rgba(255, 207, 51, 0.07) 0%, transparent 55%),
+    linear-gradient(rgba(244, 242, 236, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(244, 242, 236, 0.03) 1px, transparent 1px);
+  background-size: auto, 40px 40px, 40px 40px;
   background-attachment: fixed;
 }
 
@@ -68,47 +72,6 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-}
-
-/* Pollen motes, fixed in place, just twinkling in brightness. Two
-   rounds of scrolling/rising motion here (drifting upward, then a
-   rising glow) both ended up either invisible or distracting once the
-   puzzle grid covers most of the viewport. No directional movement
-   left, just a gentle flicker. */
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  background-image:
-    radial-gradient(circle, rgba(163, 196, 177, 0.55) 1.3px, transparent 1.7px),
-    radial-gradient(circle, rgba(74, 222, 128, 0.5) 1px, transparent 1.4px),
-    radial-gradient(circle, rgba(163, 196, 177, 0.4) 0.9px, transparent 1.3px);
-  background-size: 220px 260px, 170px 220px, 150px 300px;
-  background-position: 20px 260px, 120px 200px, 60px 300px;
-  animation: pollenTwinkle 4s ease-in-out infinite;
-  z-index: 0;
-}
-
-@keyframes pollenTwinkle {
-  0%, 100% { opacity: 0.5; }
-  50%       { opacity: 1; }
-}
-
-/* Ambient pulse, like sunlight breathing through leaves. */
-body::after {
-  content: '';
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  background: radial-gradient(ellipse at 50% 100%, rgba(34, 197, 94, 0.08) 0%, transparent 50%);
-  animation: gardenPulse 5s ease-in-out infinite;
-  z-index: 0;
-}
-
-@keyframes gardenPulse {
-  0%, 100% { opacity: 1; }
-  50%       { opacity: 0.6; }
 }
 
 button {
@@ -136,13 +99,6 @@ button {
 @keyframes pulse {
   0%, 100% { opacity: 1; }
   50%       { opacity: 0.5; }
-}
-
-/* One-shot reveal animation for a cell sprouting into view */
-@keyframes sproutIn {
-  0%   { opacity: 0; transform: scale(0.4); }
-  60%  { opacity: 1; transform: scale(1.08); }
-  100% { opacity: 1; transform: scale(1); }
 }
 
 @keyframes cellPop {

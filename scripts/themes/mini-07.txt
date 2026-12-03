@@ -1,0 +1,446 @@
+# Things That Are Blue
+SKY: Clear-day ceiling
+OCEAN: Deep water
+JEANS: Denim pants
+JAY: Blue ___, noisy bird
+WHALE: Blue ___, largest animal
+BERRY: Blue___ muffin filling
+MOOD: Blue ___, glum
+CHEESE: Blue ___ dressing
+RIBBON: First-prize award
+MONDAY: Case of the blues
+GRASS: Kentucky ___
+
+# Things That Are Green
+GRASS: Lawn cover
+LIME: Tart citrus
+FROG: Pond hopper
+MINT: Fresh herb
+KALE: Leafy green
+PEA: Pod pellet
+ENVY: Green with ___
+JADE: Green gem
+MOSS: Damp growth
+OLIVE: Martini garnish
+LEAF: Spring tree part
+CASH: Greenbacks
+
+# Things That Are Yellow
+SUN: Daytime star
+LEMON: Sour fruit
+BANANA: Monkey's snack
+YOLK: Egg center
+CORN: Cob kernels
+TAXI: City cab
+CANARY: Singing bird
+DAISY: Petal center color
+BUTTER: Stick spread
+MUSTARD: Hot dog topper
+CHEESE: Cheddar slice
+BUS: School ___
+
+# Things That Are White
+SNOW: Winter blanket
+MILK: Dairy drink
+SALT: Shaker crystal
+SUGAR: Sweet crystals
+CLOUD: Puffy sky thing
+SWAN: Graceful bird
+PEARL: Oyster gem
+CHALK: Board writer
+TEETH: Smile parts
+GHOST: Sheet wearer
+DOVE: Peace bird
+RICE: Steamed grain
+LILY: Easter flower
+
+# Things That Are Black
+COAL: Stocking stuffer for the naughty
+CROW: Cawing bird
+INK: Pen fluid
+TAR: Road goo
+NIGHT: Dark time
+RAVEN: Poe bird
+ONYX: Dark gem
+SOOT: Chimney dust
+TUX: Formal suit
+PANTHER: Dark cat
+OLIVE: Pizza ring topping
+LICORICE: Twisty candy
+
+# Things That Are Orange
+CARROT: Bunny snack
+TIGER: Striped cat
+PUMPKIN: Jack-o'-lantern
+CONE: Traffic marker
+FLAME: Fire color
+MANGO: Tropical fruit
+PEACH: Fuzzy fruit
+FOX: Bushy-tailed critter
+YAM: Sweet tuber
+RUST: Corroded metal
+CLAY: Terra cotta
+EMBER: Glowing coal
+
+# Things That Are Pink
+FLAMINGO: One-legged bird
+PIG: Oinker
+GUM: Bubble ___
+ROSE: Valentine flower
+SHRIMP: Cooked crustacean
+SALMON: Fish fillet
+BLUSH: Cheek makeup
+HAM: Holiday roast
+TONGUE: Mouth muscle
+TUTU: Ballerina skirt
+CORAL: Reef color
+PEONY: Fluffy bloom
+
+# Things That Are Purple
+GRAPE: Jelly fruit
+PLUM: Prune fruit
+LILAC: Spring shrub
+VIOLET: Woodland flower
+EGGPLANT: Aubergine
+IRIS: Bearded flower
+AMETHYST: February gem
+BRUISE: Bump mark
+LAVENDER: Fragrant herb
+ONION: Red one, really
+
+# Things That Are Gold
+MEDAL: First-place prize
+RING: Wedding band
+COIN: Doubloon
+STAR: Gold ___ on a test
+FISH: Gold___ in a bowl
+LEAF: Gold ___ gilding
+CROWN: Royal headpiece
+TOOTH: Gold ___, pirate grin
+RUSH: Gold ___ of 1849
+MINE: Gold ___, jackpot
+DUST: Gold ___, fine flakes
+HEART: ___ of gold
+
+# Things That Are Silver
+SPOON: Born with one in your mouth
+SCREEN: Silver ___, movies
+LINING: Silver ___, bright side
+MEDAL: Second-place prize
+COIN: Old dollar
+FOIL: Kitchen wrap
+BELLS: Silver ___, holiday song
+WARE: Silver___, utensils
+FOX: Silver ___, distinguished older guy
+TONGUE: Silver ___, smooth talker
+DOLLAR: Old coin
+
+# Cold Feet
+ICE: Frozen water
+SNOW: Winter flakes
+FROST: Window crystals
+CHILL: Shiver cause
+SLEET: Icy rain
+POLAR: Arctic
+FREEZE: Turn to ice
+WINTER: Cold season
+ARCTIC: Very cold
+FRIGID: Bitter cold
+ICICLE: Hanging spike
+HAIL: Icy pellets
+
+# Turn Up the Heat
+OVEN: Baker's box
+FIRE: Campfire
+STOVE: Burner holder
+SUN: Daytime heat
+CHILI: Spicy pepper
+SAUNA: Hot room
+FEVER: Running a ___
+LAVA: Molten rock
+TOAST: Browned bread
+EMBER: Glowing coal
+FLAME: Candle tip
+STEAM: Hot vapor
+DESERT: Hot, dry place
+
+# Things That Are Sharp
+KNIFE: Kitchen blade
+TACK: Board pin
+PIN: Needle cousin
+SAW: Toothy blade
+THORN: Rose stab
+CLAW: Cat nail
+FANG: Snake tooth
+RAZOR: Shaving blade
+SPIKE: Pointed bit
+DART: Board thrower
+TOOTH: Shark's weapon
+WIT: Clever humor
+EDGE: Blade side
+
+# Things That Are Soft
+PILLOW: Head rest
+KITTEN: Furry baby
+CLOUD: Fluffy puff
+FUR: Mink coat
+DOWN: Duck fluff
+SILK: Smooth fabric
+SPONGE: Squishy cleaner
+COTTON: ___ candy
+PEACH: Fuzzy fruit
+BUNNY: Hopper
+DOUGH: Kneaded mass
+MOSS: Forest carpet
+SOFA: Plush seat
+
+# Things That Are Sticky
+GLUE: Adhesive
+TAPE: Roll of adhesive
+GUM: Chewed thing
+HONEY: Bee syrup
+SAP: Tree goo
+TAR: Road goo
+JAM: Fruit spread
+TAFFY: Pulled candy
+SYRUP: Pancake pour
+WEB: Spider trap
+FLYPAPER: Bug catcher
+PASTE: Craft goo
+
+# Things That Are Round
+BALL: Bouncy sphere
+COIN: Quarter
+WHEEL: Car circle
+PLATE: Dinner dish
+DONUT: Ring pastry
+ORANGE: Citrus sphere
+GLOBE: World model
+PIZZA: Circle pie
+MOON: Full ___
+CLOCK: Wall face
+BAGEL: Chewy ring
+HOOP: Basketball ring
+PEA: Tiny sphere
+
+# Things That Are Square
+BOX: Cube container
+TILE: Floor square
+CHECK: Checkerboard unit
+CRACKER: Saltine
+STAMP: Postage
+NAPKIN: Folded square
+WAFFLE: Grid food
+DICE: Cubes
+QUILT: Patchwork
+BLOCK: Toy cube
+PLAZA: Town square
+MEAL: Square ___, full dinner
+
+# Things That Are Striped
+ZEBRA: Grassland grazer
+BEE: Fuzzy buzzer
+CANDY: ___ cane
+FLAG: Old Glory
+SKUNK: Stinker
+BADGER: Burrower
+TIGER: Big cat
+SOCK: Argyle footwear
+POLE: Barber's ___
+SHIRT: Ref's top
+AWNING: Shop canopy
+
+# Things That Are Spotted
+DOG: Dalmatian
+LEOPARD: Spotted cat
+DICE: Dotted cubes
+FAWN: Baby deer
+COW: Holstein
+LADYBUG: Red beetle
+DOMINO: Dotted tile
+GIRAFFE: Patched giant
+CHEETAH: Speedy cat
+DEER: Young one has spots
+TROUT: Speckled fish
+HYENA: Spotted laugher
+
+# Things That Twinkle
+STAR: Night sky light
+EYE: Twinkle in one's ___
+LIGHTS: Holiday strings
+TOES: Twinkle-___, dancer
+GLITTER: Craft sparkle
+DIAMOND: Sparkly gem
+SNOW: Sparkly ground
+TINSEL: Tree trim
+SEQUIN: Dress sparkle
+GLOW: Soft light
+SPARK: Flash
+
+# Things That Buzz
+BEE: Honey maker
+FLY: Kitchen pest
+ALARM: Morning buzzer
+PHONE: Silent ___
+RAZOR: Electric shaver
+NEON: Sign gas
+WASP: Stinger
+HIVE: Bee home
+GNAT: Tiny fly
+DOOR: ___bell, buzzer
+SAW: Chainsaw
+HORNET: Big stinger
+
+# Things That Whistle
+KETTLE: Tea boiler
+TRAIN: Choo-choo
+REF: Game official
+WIND: Breeze
+COACH: Gym teacher
+BIRD: Songster
+DOG: Called by a silent whistle
+SIREN: Emergency wail
+LIPS: Puckered pair
+FLUTE: Pipe
+POLICE: Traffic ___
+
+# Things That Have Bubbles
+SODA: Fizzy drink
+SOAP: Suds maker
+BATH: Bubble ___
+GUM: Bubble ___
+TEA: Bubble ___, boba
+WRAP: Bubble ___, packing
+FOAM: Froth
+BEER: Head maker
+CHAMPAGNE: Bubbly
+LAVA: ___ lamp
+FISH: Bubble blower
+
+# Things That Slide
+SLED: Snow ride
+DOOR: Patio entry
+DRAWER: Pull-out bin
+SLIDE: Playground chute
+SKATE: Ice glider
+PUCK: Hockey disk
+TROMBONE: Brass with a slide
+SNAIL: Slimy glider
+CURLING: Stones on ice sport
+MUD: Mudslide stuff
+TRAY: Cafeteria ___
+
+# Things That Spin
+TOP: Toy spinner
+WHEEL: Car circle
+EARTH: Planet that rotates
+DRYER: Laundry machine
+FAN: Ceiling cooler
+DIAL: Rotary phone part
+YARN: Spun wool
+TALE: Spin a ___
+WEB: Spider spins it
+GLOBE: Classroom sphere
+BALLET: Pirouette dance
+
+# Things That Get Wrapped
+GIFT: Birthday present
+MUMMY: Egyptian relic
+BURRITO: Tortilla roll
+ANKLE: Sprain spot
+SUSHI: Nori roll
+SCARF: Neck wrap
+FILM: It's a ___
+TOWEL: After-shower wrap
+BANDAGE: Wound wrap
+CANDY: Twisty-ended treat
+PACKAGE: Shipment
+
+# Things That Get Stuffed
+TURKEY: Holiday bird
+PEPPER: Bell ___
+PILLOW: Fluffed cushion
+TEDDY: Plush bear
+SHELLS: Pasta to fill
+SOCKS: Stocking stuffers
+OLIVE: Pimento holder
+MUSHROOM: Cap to fill
+FACE: Stuff your ___
+CRUST: Stuffed pizza part
+DUMPLING: Filled pocket
+
+# Things That Get Planted
+SEED: Garden start
+TREE: Arbor Day project
+BULB: Tulip starter
+FLAG: Explorer's claim
+IDEA: Plant an ___
+KISS: Plant one on someone
+FEET: Plant your ___
+CLUE: Detective's find
+BUSH: Shrub
+CORN: Field crop
+ROSE: Garden bloom
+
+# Things That Get Broken In
+SHOES: New ___ need breaking in
+GLOVE: Baseball mitt
+BOOTS: Cowboy ___
+JEANS: Stiff denim
+HORSE: Bronco
+SADDLE: Leather seat
+CAR: New ride
+
+# Things That Get Shined
+SHOES: Polished footwear
+SILVER: Polished cutlery
+APPLE: Polished for the teacher
+LIGHT: Flashlight beam
+STAR: Rising one
+FLOOR: Waxed surface
+BRASS: Polished doorknob
+BOOTS: Military footwear
+CAR: Waxed ride
+TROPHY: Mantel award
+
+# Things That Get Raised
+FLAG: Hoisted at dawn
+HAND: Raise it in class
+BAR: Raise the ___
+KIDS: Raise a family
+FUNDS: Money for charity
+GLASS: Toast gesture
+EYEBROW: Skeptic's reaction
+VOICE: Shout
+RENT: Landlord's increase
+ROOF: Raise the ___
+STAKES: Up the ante
+BREAD: Rises with yeast
+
+# Things That Get Dropped
+BALL: Fumble
+HINT: Subtle clue
+JAW: Shock reaction
+NAME: ___-drop, brag
+LINE: Drop a ___, write
+BEAT: DJ move
+MIC: ___ drop, triumphant exit
+CLASS: Drop a ___ in college
+ANCHOR: Ship stopper
+PIN: Could hear one drop
+CHARGES: Prosecutor's move
+TEAR: Shed a ___
+
+# Things That Get Picked
+LOCK: Burglar's challenge
+TEAM: Choose sides
+NOSE: Rude habit
+FLOWER: Bouquet start
+FIGHT: Pick a ___
+APPLE: Orchard task
+GUITAR: Strummed or plucked
+BONE: Pick a ___ with someone
+BRAIN: Pick someone's ___
+SIDE: Choose one
+SCAB: Don't pick it
+WINNER: Pick the ___

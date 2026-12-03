@@ -131,7 +131,7 @@
   width: 100%;
   padding: 13px;
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   font-size: 0.92rem;
   font-weight: 700;
   border-radius: var(--radius-md);

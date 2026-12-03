@@ -1,0 +1,430 @@
+# Tools of the Chef
+WHISK: Egg beater
+LADLE: Soup scoop
+TONGS: Grabbers
+KNIFE: Chopper
+PAN: Skillet
+POT: Stockpot
+APRON: Kitchen cover
+TIMER: Ding!
+GRILL: Barbecue
+WOK: Stir-fry pan
+SPOON: Stirrer
+OVEN: Roaster
+
+# Tools of the Painter
+BRUSH: Bristled tool
+EASEL: Canvas stand
+ROLLER: Wall painter
+SMOCK: Paint shirt
+TARP: Drop cloth
+PALETTE: Color mixer
+CANVAS: Painted cloth
+TAPE: Edge masker
+OILS: Rich paints
+STROKE: Brush move
+PRIMER: First coat
+
+# Tools of the Gardener
+HOE: Weed chopper
+RAKE: Leaf puller
+SPADE: Digger
+HOSE: Water line
+SHEARS: Hedge clippers
+TROWEL: Hand digger
+GLOVES: Thorn guards
+SEED: Planted bit
+SOIL: Dirt
+PAIL: Watering bucket
+MULCH: Bed cover
+SPRINKLER: Lawn waterer
+
+# Tools of the Detective
+CLUE: Hint
+LENS: Magnifying glass part
+NOTES: Case jottings
+BADGE: Shield
+SUSPECT: Person of interest
+ALIBI: Where were you?
+MOTIVE: Reason for a crime
+PRINT: Fingerprint
+TRAIL: Path to follow
+HUNCH: Gut feeling
+CASE: Mystery to solve
+TRENCH: ___coat
+
+# Tools of the Teacher
+CHALK: Board writer
+DESK: Front-of-room table
+BELL: Class ender
+QUIZ: Pop test
+GRADE: Report-card mark
+RULER: Measurer
+GLOBE: World ball
+APPLE: Gift from a student
+LESSON: Daily plan
+RED: Pen color for marking
+ESSAY: Written assignment
+ROSTER: Class list
+
+# Tools of the Musician
+DRUM: Beat maker
+HORN: Brass instrument
+PICK: Guitar plectrum
+REED: Clarinet part
+BOW: Violin stick
+AMP: Speaker booster
+CAPO: Fret clamp
+KEYS: Piano part
+STAND: Sheet holder
+CHORD: Notes together
+SCALE: Practice run
+TUNER: Pitch checker
+
+# Tools of the Barber
+COMB: Teeth for hair
+RAZOR: Shaver
+CLIPPERS: Buzzers
+SHEARS: Cutters
+CHAIR: Swivel seat
+CAPE: Neck cover
+TOWEL: Hot wrap
+MIRROR: Look at the back
+POLE: Striped sign
+TONIC: Hair ___
+LATHER: Shaving foam
+BRUSH: Neck duster
+
+# Tools of the Knight
+SWORD: Blade
+LANCE: Jousting pole
+SHIELD: Defender
+ARMOR: Metal suit
+HELM: Helmet
+STEED: Horse
+MACE: Spiked club
+CREST: Family emblem
+SPURS: Heel pricks
+VISOR: Face guard
+QUEST: Mission
+DRAGON: Foe
+
+# Tools of the Pirate
+SWORD: Cutlass
+HOOK: Hand replacement
+PATCH: Eye cover
+PARROT: Shoulder pal
+MAP: Treasure guide
+PLANK: Walk it
+FLAG: Jolly Roger
+RUM: Grog base
+CHEST: Loot box
+GOLD: Doubloons
+CANNON: Ship gun
+SPYGLASS: Telescope
+
+# Tools of the Wizard
+WAND: Magic stick
+STAFF: Tall stick
+ROBE: Long garment
+HAT: Pointy topper
+SPELL: Incantation
+POTION: Brewed liquid
+SCROLL: Rolled parchment
+CRYSTAL: Seeing ball
+OWL: Wise pet
+BEARD: Long white growth
+CHARM: Small spell
+TOME: Spell book
+
+# Tools of the Cowboy
+HAT: Ten-gallon topper
+BOOTS: Spurred footwear
+ROPE: Lasso
+SADDLE: Horse seat
+SPURS: Jinglers
+HORSE: Ride
+RANCH: Home base
+CHAPS: Leg covers
+BANDANA: Neck scarf
+LASSO: Loop rope
+CATTLE: Herd
+RODEO: Show
+
+# Spaced Out
+ROCKET: Launch vehicle
+ORBIT: Path around
+ALIEN: Little green visitor
+COMET: Icy traveler
+STAR: Sun, e.g.
+MOON: Lunar rock
+COSMOS: Universe
+PROBE: Unmanned craft
+SATELLITE: Orbiter
+LASER: Sci-fi beam
+SPACE: Final frontier
+
+# Body Language
+WINK: One-eye blink
+NOD: Yes gesture
+SHRUG: I don't know
+WAVE: Hello gesture
+POINT: Finger aim
+FROWN: Unhappy face
+SMILE: Happy face
+SMIRK: Smug grin
+GLARE: Dirty look
+POUT: Sulky lips
+GRIN: Big smile
+HUG: Embrace
+SALUTE: Military greeting
+
+# Ways to Say Hi
+HELLO: Standard greeting
+HEY: Casual greeting
+HOWDY: Cowboy greeting
+ALOHA: Hawaiian greeting
+CIAO: Italian greeting
+HOLA: Spanish greeting
+HIYA: Chirpy greeting
+GREET: Say hi
+WAVE: Hand hello
+
+# Ways to Say Bye
+ADIOS: Spanish farewell
+CIAO: Italian farewell
+LATER: See you ___
+BYE: So long
+CHEERS: British goodbye
+ADIEU: French farewell
+ALOHA: Hawaiian farewell
+FAREWELL: Parting word
+PEACE: ___ out
+SAYONARA: Japanese farewell
+
+# Words Said by Babies
+MAMA: First word, often
+DADA: First word, often
+BABA: Bottle word
+GOO: Gurgle
+BYE: Wave word
+BALL: Toy word
+DOGGY: Pet word
+MORE: Hungry demand
+NANA: Grandma
+
+# Say Cheese
+FETA: Crumbly
+BRIE: Creamy
+GOUDA: Waxy
+SWISS: Holey
+EDAM: Red-coated
+CURD: Squeaky bit
+COLBY: Mild
+QUESO: Dip
+RICOTTA: Lasagna cheese
+MOZZARELLA: Pizza cheese
+PARMESAN: Grated topper
+CHEDDAR: Sharp
+
+# Kitchen Verbs
+BAKE: Use the oven
+BOIL: Bubble water
+FRY: Use oil
+STIR: Mix around
+CHOP: Cut up
+DICE: Cube
+MINCE: Chop fine
+SEAR: Brown fast
+BROIL: Top heat
+WHIP: Beat to peaks
+ROAST: Oven-cook
+POACH: Cook in simmering water
+GRILL: Barbecue
+
+# Verbs of Motion
+RUN: Sprint
+HOP: Bunny move
+SKIP: Playground step
+JOG: Easy run
+DASH: Quick run
+LEAP: Big jump
+CRAWL: Baby move
+SWIM: Pool move
+DIVE: Plunge
+SLIDE: Glide
+ROLL: Tumble
+TROT: Horse gait
+STROLL: Leisurely walk
+
+# Ways to Walk
+STRUT: Proud walk
+PACE: Nervous walk
+TREK: Long hike
+HIKE: Trail walk
+AMBLE: Easy walk
+MARCH: Soldier's walk
+LIMP: Hurt walk
+WADE: Water walk
+TIPTOE: Quiet walk
+STOMP: Angry walk
+WANDER: Aimless walk
+STRIDE: Long step
+
+# Hello, Operator
+DIAL: Rotary part
+RING: Call sound
+CALL: Phone it in
+TEXT: Typed message
+HOLD: Please wait
+LINE: Phone ___
+CORD: Old phone tether
+VOICE: Mail recording
+BOOTH: Phone ___
+MUTE: Silence button
+REDIAL: Try again
+
+# Getting Around Town
+BUS: City transit
+CAB: Hailed ride
+TRAIN: Rail ride
+BIKE: Pedal ride
+TRAM: Streetcar
+FERRY: Boat ride
+SUBWAY: Underground train
+SCOOTER: Two-wheel kick ride
+CAR: Auto
+WALK: On foot
+TAXI: Yellow cab
+
+# Things on a Farm Stand
+CORN: Sweet ears
+EGGS: Fresh dozen
+HONEY: Jar of gold
+PIE: Homemade dessert
+JAM: Jar of preserves
+BERRY: Pint of fruit
+MELON: Cantaloupe
+SQUASH: Gourd
+PEACH: Summer fruit
+CIDER: Fall jug
+GOURD: Decor squash
+APPLE: Orchard fruit
+
+# Hidden Air
+CHAIR: Seat with four legs
+STAIR: One step in a flight
+FAIRY: Tooth collector
+HAIR: Locks
+PAIR: Twosome
+FAIR: County ___
+DAIRY: Milk farm
+LAIR: Villain's den
+REPAIR: Fix
+FLAIR: Style
+
+# Things That Are Grand
+PIANO: Concert instrument
+CANYON: Arizona's big ditch
+SLAM: Bases-loaded homer
+PRIZE: Top award
+FINALE: Big ending
+TOUR: Old European trip
+STAND: Main bleachers
+OPENING: Gala debut
+CHILD: Grand___
+
+# Kinds of Dogs
+PUG: Smoosh-faced breed
+LAB: Popular retriever
+POODLE: Curly breed
+BEAGLE: Snoopy's breed
+BOXER: Muscular breed
+CORGI: Royal breed
+HUSKY: Sled breed
+COLLIE: Lassie's breed
+MUTT: Mixed breed
+HOUND: Tracker
+TERRIER: Feisty breed
+SETTER: Bird dog
+
+# Kinds of Cats
+TABBY: Striped cat
+CALICO: Patched cat
+SIAMESE: Blue-eyed breed
+PERSIAN: Fluffy breed
+MANX: Tailless breed
+TOM: Male cat
+KITTEN: Baby cat
+STRAY: Homeless cat
+ALLEY: ___ cat
+LION: Big cat
+TIGER: Striped big cat
+
+# Kinds of Boats
+CANOE: Paddled boat
+KAYAK: Sit-in paddler
+RAFT: River floater
+YACHT: Rich person's boat
+FERRY: Car carrier
+BARGE: Flat cargo boat
+SLOOP: One-mast sailboat
+SCOW: Flat-bottomed boat
+DINGHY: Small rowboat
+TUG: Harbor pusher
+SUB: Underwater boat
+ARK: Noah's boat
+LINER: Ocean ___
+
+# Kinds of Shoes
+BOOT: Rain ___
+PUMP: Heel
+CLOG: Wooden shoe
+MULE: Backless slipper
+FLAT: Ballet ___
+SANDAL: Strappy shoe
+LOAFER: Slip-on
+SNEAKER: Gym shoe
+CLEAT: Spiked shoe
+SLIPPER: House shoe
+WEDGE: Platform heel
+SPIKE: Track shoe
+
+# Kinds of Hats
+BERET: Artist's cap
+FEZ: Tasseled hat
+TAM: Scottish cap
+CAP: Baseball topper
+HELMET: Hard hat
+TURBAN: Wrapped headwear
+DERBY: Bowler
+BONNET: Easter hat
+STETSON: Cowboy hat
+SOMBRERO: Wide-brim hat
+CLOCHE: Bell-shaped hat
+BEANIE: Knit cap
+
+# Kinds of Bread
+RYE: Deli bread
+PITA: Pocket bread
+NAAN: Tandoor bread
+SODA: Irish ___ bread
+CORN: Southern ___bread
+BAGEL: Ring bread
+ROLL: Dinner bread
+TOAST: Browned bread
+WHEAT: Whole ___
+BRIOCHE: Rich bread
+FRENCH: Baguette, e.g.
+SOURDOUGH: Tangy bread
+
+# Kinds of Pasta Sauce
+PESTO: Basil sauce
+VODKA: ___ sauce, pink
+ALFREDO: Creamy sauce
+MARINARA: Red sauce
+CLAM: White ___ sauce
+BUTTER: Simple sauce
+OIL: Olive ___ and garlic
+CREAM: Rich base
+TOMATO: Red base

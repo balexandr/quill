@@ -1,0 +1,219 @@
+# Words After "Pop"
+CORN: Pop___ at the movies
+STAR: Pop ___ on the charts
+QUIZ: Pop ___, surprise test
+GUN: Pop___ that shoots corks
+MUSIC: Pop ___ on the radio
+CAN: Soda ___
+ART: Pop ___ of Warhol
+SONG: Pop ___, catchy hit
+
+# Words Before "Market"
+STOCK: Wall Street ___
+FLEA: Bargain bazaar
+SUPER: Grocery store
+FISH: Seafood stall
+BLACK: Illegal trade
+MEAT: Butcher's row
+FLOWER: Bloom stall
+NIGHT: Evening bazaar
+BEAR: Falling ___
+BULL: Rising ___
+JOB: Hiring scene
+MASS: ___ market appeal
+OPEN: ___-air market
+
+# Words After "Bed"
+ROOM: Bed___, sleeping space
+TIME: Bed___ story
+SPREAD: Bed___, cover
+ROCK: Bed___, foundation
+BUG: Bed ___, biter
+SIDE: Bed___ table
+POST: Bed___, frame corner
+PAN: Bed___, hospital item
+HEAD: Bed___, board at the top
+SORE: Bed___, patient's woe
+FRAME: Bed ___, base
+LINEN: Bed ___, sheets
+
+# Words After "Butter"
+FLY: Butter___, pretty insect
+CUP: Butter___, yellow flower
+MILK: Butter___ pancakes
+NUT: Butter___ squash
+SCOTCH: Butter___ candy
+BEAN: Butter ___, lima
+KNIFE: Butter ___, dull blade
+CREAM: Butter___ frosting
+DISH: Butter ___ on the table
+CHURN: Butter ___, old tool
+
+# Words Before "Cup"
+TEA: Saucer partner
+EGG: Breakfast holder
+BUTTER: Yellow flower
+WORLD: Soccer's big trophy
+PAPER: Disposable cup
+SIPPY: Toddler cup
+PUDDING: Snack cup
+COFFEE: Morning cup
+SUCTION: ___ cup
+
+# Words Before "Shop"
+BARBER: Haircut place
+COFFEE: Cafe
+GIFT: Souvenir spot
+PAWN: Hock place
+SWEAT: Factory
+BODY: Auto repair
+WORK: ___shop class
+PET: Puppy store
+TOY: Kids' store
+BAKE: ___shop treats
+THRIFT: Secondhand store
+SHOE: Cobbler's place
+CANDY: Sweets store
+TEA: ___ shop scones
+
+# Words After "Paper"
+WEIGHT: Paper___ on a desk
+BACK: Paper___ novel
+CLIP: Paper ___ holder
+WORK: Paper___, forms
+TRAIL: Paper ___ of records
+ROUTE: Paper ___ for a delivery kid
+TOWEL: Paper ___ roll
+PLATE: Paper ___ at a picnic
+CUT: Paper ___, ouch
+DOLL: Paper ___ with outfits
+BOY: Paper___, delivery kid
+TIGER: Paper ___, empty threat
+MILL: Paper ___, pulp factory
+
+# Words Before "Ware"
+SOFT: Programs
+HARD: Tools and nails
+SILVER: Flatware
+GLASS: Drinking vessels
+TABLE: Dishes
+STONE: Pottery
+COOK: Pots and pans
+DINNER: Plates
+FLAT: Utensils
+
+# Shapes and Sizes
+CIRCLE: Round
+SQUARE: Four equal sides
+OVAL: Egg shape
+CUBE: Six-faced
+CONE: Ice cream holder
+STAR: Five points
+HEART: Love shape
+ARC: Curve
+PRISM: Light bender
+SPHERE: Ball shape
+CROSS: Plus shape
+DIAMOND: Rhombus
+ARROW: Pointer
+
+# Famous Fives
+HAND: Five fingers
+FOOT: Five toes
+STAR: Five points
+SENSE: Five of them
+NICKEL: Five cents
+VOWEL: A, E, I, O, U
+SIDES: Pentagon count
+TEAM: Basketball lineup
+HIGH: ___ five
+
+# Count to Ten
+ONE: First number
+TWO: Pair
+THREE: Trio
+FOUR: Quartet
+FIVE: Hand's fingers
+SIX: Half dozen
+SEVEN: Lucky number
+EIGHT: Octopus arms
+NINE: Cat's lives
+TEN: Perfect score
+ZERO: Nothing
+DOZEN: Twelve
+SCORE: Twenty
+PAIR: Two
+
+# The Seven Dwarfs, Minus Names
+SHORT: Small in height
+BEARD: Chin hair
+MINE: Dig site
+PICK: Miner's tool
+GEMS: Dug treasures
+HOME: Cottage
+SONG: Whistle while you work
+APPLE: Poisoned fruit
+WITCH: Wicked queen's form
+GLASS: Coffin material
+KISS: Wakes the princess
+PRINCE: Kisser
+LAMP: Miner's light
+
+# Words After "Ice"
+CREAM: Ice ___ cone
+CUBE: Ice ___ in a drink
+BERG: Ice___ for the Titanic
+SKATE: Ice ___ blade
+AGE: Ice ___ of mammoths
+CAP: Polar ice ___
+BOX: Ice___, old fridge
+PICK: Ice ___ for chipping
+PACK: Ice ___ for swelling
+TEA: Iced ___
+STORM: Ice ___, freezing rain
+BREAKER: Ice___, party game
+CHEST: Ice ___, cooler
+RINK: Ice ___ for hockey
+
+# Words Before "Tail"
+PONY: Hairstyle
+PIG: Braid
+FISH: ___tail, spin out
+DOVE: ___tail joint
+CAT: Marsh reed
+RAT: Long-tail
+DOG: Follow closely
+BOB: Short tail
+RING: Raccoon type
+
+# Things With Caps
+BOTTLE: Soda top
+PEN: Ink top
+KNEE: Kneecap
+TOOTH: Dental crown
+GRAD: Mortarboard wearer
+SNOW: ___cap on a peak
+ICE: Polar ___ cap
+LENS: Camera ___ cap
+NIGHT: ___cap drink
+TIRE: Valve ___
+
+# Hidden Cat
+CATCH: Grab
+CATER: Supply food
+SCAT: Shoo!
+CATS: Mousers
+CATTLE: Herd
+LOCATE: Find
+VACATE: Move out
+CATNAP: Short snooze
+CATTY: Spiteful
+
+# Hidden Pet
+PETAL: Flower part
+CARPET: Rug
+PETTY: Small-minded
+PETS: Furry friends
+PETITE: Small size
+PETER: ___ out, fade
+PUPPET: Marionette

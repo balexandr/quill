@@ -1,18 +1,24 @@
 import { useState, useCallback, useEffect, useRef, useMemo } from 'react';
 import puzzles from '../data/puzzles.json';
 
+// Storage keys keep the old "sprout" prefix on purpose: stats, streaks and
+// the leaderboard id all carry over from before the Quill rename.
 const STORAGE_KEY = 'sprout-game-state';
-// NOTE: this EPOCH must stay in sync with scripts/generate-puzzles.mjs —
-// that script computes each puzzle's difficulty from the same constant.
-const EPOCH = '2026-08-03';
+// Quill #1 is 2026-12-03, the first day of the mini crossword format.
+const EPOCH = '2026-12-03';
 
 function getTodayKey() {
+  // Dev only: ?date=YYYY-MM-DD previews any day's puzzle.
+  if (import.meta.env.DEV) {
+    const d = new URLSearchParams(window.location.search).get('date');
+    if (d && /^\d{4}-\d{2}-\d{2}$/.test(d)) return d;
+  }
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date());
 }
 
-function cellKey(r, c) { return `${r},${c}`; }
+export function cellKey(r, c) { return `${r},${c}`; }
 
-function cellsFor(word) {
+export function cellsFor(word) {
   const out = [];
   for (let k = 0; k < word.length; k++) {
     const [r, c] = word.direction === 'across' ? [word.row, word.col + k] : [word.row + k, word.col];
@@ -22,8 +28,7 @@ function cellsFor(word) {
 }
 
 // Cheap content fingerprint so a stale save from a puzzle that got edited
-// after someone may have already played it can never silently carry over —
-// same lesson Dial learned (see its useGameState.js).
+// after someone may have already played it can never silently carry over.
 function contentFingerprint(puzzle) {
   return puzzle.words.map((w) => w.answer).join('|');
 }
@@ -57,9 +62,7 @@ export function useGameState() {
 
   const timerRef = useRef(null);
   const elapsedRef = useRef(0);
-  const prevVisibleRef = useRef(new Set());
 
-  // Timer tick
   useEffect(() => {
     if (timerRunning) {
       timerRef.current = setInterval(() => {
@@ -72,10 +75,8 @@ export function useGameState() {
     return () => clearInterval(timerRef.current);
   }, [timerRunning]);
 
-  // Init
   useEffect(() => {
     if (!puzzle) { setInitialized(true); return; }
-
     const saved = loadState(dateKey, fingerprint);
     if (saved && saved.entries) {
       setEntriesState(saved.entries);
@@ -90,33 +91,10 @@ export function useGameState() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [dateKey]);
 
-  // Persist
   useEffect(() => {
     if (!initialized || !puzzle) return;
     saveState({ dateKey, fingerprint, entries, gameStatus, elapsedSeconds });
   }, [entries, gameStatus, elapsedSeconds, initialized, dateKey, fingerprint, puzzle]);
-
-  // Adjacency graph: two cross-direction words that share exactly one cell
-  // are neighbors at that cell.
-  const adjacency = useMemo(() => {
-    const map = {};
-    if (!puzzle) return map;
-    for (const w of puzzle.words) map[w.id] = [];
-    for (let i = 0; i < puzzle.words.length; i++) {
-      const a = puzzle.words[i];
-      const aCells = new Set(cellsFor(a).map(([r, c]) => cellKey(r, c)));
-      for (let j = i + 1; j < puzzle.words.length; j++) {
-        const b = puzzle.words[j];
-        if (a.direction === b.direction) continue;
-        const shared = cellsFor(b).filter(([r, c, _k]) => aCells.has(cellKey(r, c)));
-        if (shared.length === 1) {
-          map[a.id].push(b.id);
-          map[b.id].push(a.id);
-        }
-      }
-    }
-    return map;
-  }, [puzzle]);
 
   const solvedIds = useMemo(() => {
     const set = new Set();
@@ -131,47 +109,10 @@ export function useGameState() {
     return set;
   }, [puzzle, entries]);
 
-  // Visible set: BFS from the seed, gated by solved state. Seed + its first
-  // crossing partner are always shown, regardless of solved state.
-  const visibleIds = useMemo(() => {
-    const set = new Set();
-    if (!puzzle) return set;
-    const seed = puzzle.seedWordId;
-    set.add(seed);
-    const firstPartner = adjacency[seed]?.[0];
-    if (firstPartner) set.add(firstPartner);
+  const won = useMemo(() => !!puzzle && puzzle.words.every((w) => solvedIds.has(w.id)), [puzzle, solvedIds]);
 
-    const queue = [...set];
-    while (queue.length) {
-      const w = queue.pop();
-      if (solvedIds.has(w)) {
-        for (const n of adjacency[w] || []) {
-          if (!set.has(n)) { set.add(n); queue.push(n); }
-        }
-      }
-    }
-    return set;
-  }, [puzzle, adjacency, solvedIds]);
-
-  const justRevealed = useMemo(() => {
-    const prev = prevVisibleRef.current;
-    const fresh = new Set();
-    for (const id of visibleIds) if (!prev.has(id)) fresh.add(id);
-    return fresh;
-  }, [visibleIds]);
-
-  useEffect(() => {
-    prevVisibleRef.current = visibleIds;
-  }, [visibleIds]);
-
-  const won = useMemo(() => {
-    if (!puzzle) return false;
-    return puzzle.words.every((w) => solvedIds.has(w.id));
-  }, [puzzle, solvedIds]);
-
-  // Cells owned by an already-solved word. Locked at the state layer (not
-  // just in the grid's input handling) so a completed word can't be torn
-  // apart from any input path, present or future.
+  // Cells of a solved word lock at the state layer, so a finished word
+  // can't be torn apart from any input path.
   const solvedCellKeys = useMemo(() => {
     const set = new Set();
     if (!puzzle) return set;
@@ -191,7 +132,7 @@ export function useGameState() {
 
   const setCellLetter = useCallback((r, c, letter) => {
     if (gameStatus !== 'playing') return;
-    if (solvedCellKeys.has(cellKey(r, c))) return; // locked in by a solved word
+    if (solvedCellKeys.has(cellKey(r, c))) return;
     setEntriesState((prev) => {
       const key = cellKey(r, c);
       if (letter === null) {
@@ -209,7 +150,7 @@ export function useGameState() {
     if (!puzzle) return '';
     const mm = String(Math.floor(elapsedSeconds / 60)).padStart(2, '0');
     const ss = String(elapsedSeconds % 60).padStart(2, '0');
-    return `Sprout #${puzzleNumber} 🌱\n⏱ ${mm}:${ss}  •  ${puzzle.words.length} words grown`;
+    return `Quill #${puzzleNumber} ✒️\n⏱ ${mm}:${ss}  •  ${puzzle.size}x${puzzle.size} "${puzzle.category}"`;
   }, [puzzle, elapsedSeconds, puzzleNumber]);
 
   return {
@@ -219,10 +160,8 @@ export function useGameState() {
     initialized,
     entries,
     setCellLetter,
-    adjacency,
     solvedIds,
-    visibleIds,
-    justRevealed,
+    solvedCellKeys,
     gameStatus,
     elapsedSeconds,
     timerRunning,

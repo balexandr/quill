@@ -1,0 +1,441 @@
+# Things With a Tongue
+SHOE: Laced footwear with a tongue
+BELL: Its clapper is called a tongue
+FLAME: Tongue of fire
+WAGON: Pulled by its tongue
+SNAKE: Forked-tongue hisser
+DOG: Panting pet
+FROG: Catches flies with its tongue
+LIAR: Speaks with forked tongue
+BOOT: Hiking footwear
+CHEEK: Tongue-in-___
+TIED: Tongue-___, speechless
+
+# Things With Hands
+CLOCK: Has big and little hands
+WATCH: Wrist timepiece
+CREW: All hands on deck
+POKER: Game dealt in hands
+GLOVE: Fits a hand
+APE: Primate with hands
+FARM: ___ hand
+DECK: All hands on ___
+HELP: Lend a hand
+CARDS: Dealt hand
+TIMER: Kitchen countdown dial
+
+# Things With a Head
+NAIL: Hammered at the head
+BEER: Has a foamy head
+LETTUCE: Comes by the head
+PIN: Tiny-headed sewing item
+CABBAGE: Leafy head
+COIN: Heads or tails
+BED: Pillow end
+TABLE: Head of the ___
+DRUM: Struck on its head
+CLASS: Head of the ___
+GARLIC: Head of cloves
+BOSS: Head honcho
+
+# Things With a Bed
+RIVER: Its bed is under the water
+TRUCK: Pickup's cargo area
+ROSE: Garden flower bed
+SEA: Ocean floor bed
+OYSTER: Found in a bed
+CRIB: Baby's bed
+COT: Camp bed
+SOFA: Pull-out bed
+DOG: Pet bed user
+HOTEL: Room with a bed
+BUNK: Stacked bed
+
+# Things With a Spine
+BOOK: Shelved by its spine
+CACTUS: Spiky plant
+PORCUPINE: Spiny critter
+FISH: Bony swimmer
+SNAKE: Very long backbone
+HUMAN: Two-legged vertebrate
+RIDGE: Mountain spine
+COMIC: Bound strip book
+ATLAS: Map book
+
+# Things With Legs
+TABLE: Kitchen furniture
+CHAIR: Seat on four legs
+TRIP: Has legs, like a relay
+STOOL: Bar seat
+RACE: Relay legs
+ANT: Six-legged picnic pest
+SPIDER: Eight-legged spinner
+WINE: Has legs in the glass
+DESK: Writing table
+PANTS: Trousers
+BENCH: Park seat
+EASEL: Painter's stand
+
+# Things With Ears
+CORN: Grows on the ear
+BUNNY: Long-eared pet
+WALLS: Have ears, they say
+MUG: Handle is its ear
+ELF: Pointy-eared helper
+DOG: Floppy-eared pet
+DONKEY: Long-eared beast
+WHEAT: Grain with ears
+JUG: Handled pitcher
+BAT: Big-eared flier
+DEER: Ears turn at sounds
+MOUSE: Cartoon ears
+
+# Things With a Neck
+GUITAR: Fretted neck
+BOTTLE: Narrow top
+SHIRT: Has a collar at the neck
+VASE: Narrow-necked holder
+VIOLIN: Instrument with a scroll
+SWAN: Long-necked bird
+GIRAFFE: Longest neck
+TIE: Knotted at the neck
+LLAMA: Long-necked grazer
+WOODS: Neck of the ___
+GOOSE: Honking bird
+
+# Things With Feet
+YARD: Three feet
+RULER: Twelve inches long
+POEM: Has metrical feet
+SOCK: Foot cover
+BED: Foot of the ___
+HILL: Foot of the ___
+TABLE: Foot of the ___
+BILL: Foot the ___
+CLAW: ___-foot tub
+SHOE: Foot cover
+STOOL: Seat with feet
+
+# Things With an Arm
+CHAIR: Armchair
+SOFA: Has two arms
+SLEEVE: Arm cover
+CRANE: Lifting arm
+LAW: Long arm of the ___
+OCTOPUS: Eight-armed swimmer
+SEA: Inlet arm
+ROBOT: Machine arm
+SLING: Broken arm support
+SQUID: Ten-armed swimmer
+STAR: Five-armed sea creature
+
+# Things That Bloom
+ROSE: Thorny flower
+TULIP: Dutch flower
+LILY: Easter flower
+ALGAE: Pond bloom
+CACTUS: Desert bloomer
+LOVE: Young ___ in bloom
+DAISY: Petal-plucking flower
+IRIS: Eye part and flower
+LOTUS: Water flower
+POPPY: Red field flower
+LILAC: Purple shrub flower
+PEONY: Big fluffy bloom
+
+# Things on a Pizza
+CHEESE: Melted topping
+OLIVE: Black ring topping
+BASIL: Margherita herb
+ONION: Sliced topping
+BACON: Smoky topping
+HAM: Hawaiian topping
+TUNA: Fishy topping
+CORN: Sweet kernel topping
+EGG: Cracked on top in Europe
+KALE: Leafy green topping
+SAUCE: Tomato base
+CRUST: Pizza base
+FETA: Greek cheese
+
+# Words After "Pine"
+APPLE: Pine___ fruit
+CONE: Pine ___ in fall
+NUT: Pine ___ in pesto
+TAR: Pine ___, sticky stuff
+NEEDLE: Pine ___ on the floor
+TREE: Pine ___ in December
+
+# Things in a Fridge
+MILK: Gallon in the door
+EGGS: Dozen in a carton
+BUTTER: Toast spread
+JUICE: Breakfast drink
+SODA: Fizzy can
+CHEESE: Cheddar block
+JAM: Toast topper
+SALSA: Chip dip
+MAYO: Sandwich spread
+LEMON: Sour fruit
+CREAM: Coffee add-in
+YOGURT: Cultured snack
+
+# Things That Have a Point
+PEN: Writing tool
+KNIFE: Sharp blade
+ARROW: Shot from a bow
+NEEDLE: Sewing tool
+STORY: Has a point, hopefully
+PIN: Sewing needle cousin
+SPEAR: Hunter's weapon
+CROWN: Points on a royal hat
+STAR: Five-pointed shape
+TACK: Bulletin board pin
+NAIL: Hammered fastener
+THORN: Rose stabber
+
+# Things That Can Be Broken
+RECORD: Set and broken
+HEART: Broken by a breakup
+PROMISE: Broken word
+CODE: Cracked or broken
+GLASS: Shatters
+NEWS: Breaking ___
+LAW: Lawbreaker breaks it
+BREAD: Break it together
+ICE: Break it at parties
+RULE: Broken by a rebel
+SILENCE: Break the ___
+BONE: Cast-worthy break
+HABIT: Hard to break
+DAWN: Daybreak
+TIE: Break the ___
+
+# Things That Go Up and Down
+TIDE: Rises and falls
+SEESAW: Playground teeter
+ELEVATOR: Lift
+STOCK: Market price
+LIFT: Elevator in England
+SWING: Playground ride
+KNEE: Bends to walk
+PRICE: Rises and falls
+WAVE: Ocean swell
+PISTON: Engine part
+
+# Things That Are Rolled
+DICE: Rolled for a number
+EYES: Rolled at a bad joke
+SUSHI: Maki
+DOUGH: Rolled with a pin
+CARPET: Red ___ treatment
+SLEEVE: Rolled up to work
+CREDITS: Roll at movie's end
+LOG: Rolls down a hill
+TAPE: Roll of sticky stuff
+CAMERA: Lights, ___, action
+BALL: Rolls to the pins
+EGG: Easter roll item
+
+# Things With a Bill
+DUCK: Quacker
+PLATYPUS: Egg-laying mammal
+CAP: Baseball ___
+BIRD: Beaked flier
+SENATE: Votes on a bill
+CONGRESS: Passes bills
+PELICAN: Pouch-billed bird
+HERON: Long-billed wader
+GOOSE: Honker
+EMU: Big flightless bird
+DOLLAR: Buck
+TOUCAN: Colorful-billed bird
+
+# Things That Crash
+WAVE: Crashes on the beach
+CAR: Fender bender
+PARTY: Gatecrasher's target
+STOCK: Market falls
+SERVER: Computer goes down
+CYMBAL: Drum kit crash
+COUCH: Crash on it
+PLANE: Air disaster
+SITE: Website down
+THUNDER: Crashes in a storm
+SKIER: Wipes out on the slope
+
+# Words Before "Light"
+FLASH: Battery-powered beam
+SPOT: Stage beam
+STAR: Twinkler's light
+MOON: Lunar glow
+SUN: Daylight source
+TAIL: Car's rear light
+FIRE: Firefly's glow
+TRAFFIC: Red, yellow, green
+CANDLE: Wax light
+NIGHT: Kid's dim lamp
+HEAD: Car's front light
+BLACK: Party UV light
+LIME: Center of attention
+
+# Words After "Hot"
+DOG: Ballpark frank
+TUB: Spa soak
+CAKE: Selling like ___s
+SAUCE: Spicy condiment
+SEAT: In the hot ___
+SPOT: Popular place
+SHOT: Big deal person
+ROD: Souped-up car
+PLATE: Stovetop burner
+LINE: Emergency number
+HEAD: Short-tempered person
+TAMALE: Hot ___, spicy
+
+# Things in a Tackle Box
+HOOK: Barbed catcher
+LURE: Shiny bait
+BAIT: Worm, e.g.
+LINE: Fishing ___
+REEL: Line winder
+FLY: Feathered lure
+NET: Landing ___
+WORM: Wiggly bait
+BOBBER: Float
+SINKER: Weight
+KNIFE: Fillet tool
+PLIERS: Hook remover
+
+# Things That Get Folded
+LAUNDRY: Weekend chore
+NAPKIN: Dinner cloth
+MAP: Hard to refold
+CARDS: Fold in poker
+ARMS: Crossed limbs
+LETTER: Envelope stuffer
+CHAIR: Folding seat
+CRANE: Origami bird
+TOWEL: Bathroom linen
+FLAG: Folded into a triangle
+BATTER: Fold in egg whites
+TENT: Folded after camping
+
+# Things That Get Shuffled
+CARDS: Deck mixed before dealing
+DECK: Shuffled cards
+FEET: Shuffle along slowly
+PAPERS: Desk mess
+SONGS: Playlist mix
+DANCE: The ___ shuffle
+TILES: Mixed game pieces
+
+# Things That Have Holes
+DONUT: Glazed ring
+SWISS: Holey cheese
+GOLF: 18-hole game
+NET: Mesh catcher
+SOCK: Toe peeks through
+SIEVE: Strainer
+BAGEL: Chewy ring
+BUTTON: Sewn fastener
+FLUTE: Woodwind with holes
+SPONGE: Absorbent cleaner
+CHEESE: Swiss, for one
+BELT: Buckled strap
+
+# Things That Fall
+RAIN: Wet weather
+SNOW: Winter flakes
+LEAVES: Autumn tumblers
+NIGHT: Falls at dusk
+APPLE: Newton's inspiration
+PRICE: Drops at a sale
+DOMINO: Toppled tile
+TEARS: Fall when sad
+STARS: Shooting ones
+HAIL: Icy stones
+FACE: Falls on its ___
+FLAT: Fall ___, flop
+EMPIRE: Rome's fall
+
+# Things That Blink
+EYE: Winker
+LIGHT: Flashing one
+CURSOR: Text-box marker
+STAR: Twinkler
+OWL: Wise blinker
+TURN: ___ signal
+ALARM: Flashing clock
+FLASH: Camera burst
+SIGNAL: Car's blinker
+
+# Things With Tails
+DOG: Wagger
+COMET: Icy visitor
+KITE: Has a streamer
+COAT: Tails, formally
+COIN: Heads or ___
+PLANE: Fin at the back
+CAT: Swishing pet
+FOX: Bushy-tailed critter
+HORSE: Pony-tail owner
+SHIRT: Tucked-in end
+RAT: Long-tailed rodent
+MOUSE: Small rodent
+
+# Things That Get Peeled
+BANANA: Yellow fruit
+ORANGE: Citrus
+POTATO: Spud
+EGG: Hard-boiled
+APPLE: Pie fruit
+SHRIMP: Cocktail seafood
+LABEL: Sticker
+GRAPE: Peeled for a treat
+EYES: Keep 'em peeled
+ONION: Layered bulb
+CARROT: Bunny's root
+SKIN: Sunburn peels it
+
+# Things in a Barn
+COW: Milker
+HAY: Bale of grass
+HORSE: Stabled steed
+OWL: Barn ___
+GOAT: Bleater
+PIG: Oinker
+LOFT: Upper storage level
+STALL: Horse's room
+SHEEP: Wool giver
+TRACTOR: Farm vehicle
+HEN: Egg layer
+DOOR: Big sliding opening
+
+# Things That Melt
+ICE: Cube in a drink
+SNOW: Turns to slush
+BUTTER: Toast topper
+CHEESE: Grilled sandwich filling
+WAX: Candle stuff
+HEART: Melts at a puppy
+CHOCOLATE: Pocket mess
+GLACIER: Massive ice
+CANDLE: Burning wax stick
+CRAYON: Left in a hot car
+TAFFY: Chewy candy
+
+# Things That Need Batteries
+REMOTE: TV clicker
+CLOCK: Wall timer
+TOY: Kids' gadget
+PHONE: Mobile device
+WATCH: Wrist device
+RADIO: Portable tunes
+LAMP: Light
+CAMERA: Shutterbug's tool
+MOUSE: Wireless computer item
+TORCH: Flashlight, in Britain
+ALARM: Smoke ___
+SCALE: Bathroom weigher
+DRONE: Hovering gadget

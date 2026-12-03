@@ -1,0 +1,37 @@
+# Words After "Gold"
+FISH: Gold___, bowl swimmer
+MINE: Gold ___, jackpot
+RUSH: Gold ___ of 1849
+LEAF: Gold ___, gilding
+DUST: Gold ___, fine flakes
+BAR: Gold ___, bullion
+STAR: Gold ___, top mark
+MEDAL: Gold ___, first place
+FINCH: Gold___, yellow bird
+CREST: Gold___, tiny bird
+TOOTH: Gold ___, shiny grin
+CARD: Gold ___, premium plastic
+
+# Words After "Key"
+HOLE: Key___, peeping spot
+BOARD: Key___, typing tool
+NOTE: Key___, main speech
+PAD: Key___, number buttons
+STONE: Key___, arch top
+RING: Key ___, jingly loop
+CHAIN: Key___, trinket
+CARD: Key ___, hotel entry
+LIME: Key ___ pie
+WORD: Key ___, search term
+WEST: Key ___, Florida spot
+CODE: Key ___, cipher
+
+# Words After "Tooth"
+PASTE: Tooth___, minty tube
+BRUSH: Tooth___, bristled tool
+PICK: Tooth___, wooden sliver
+ACHE: Tooth___, dentist trip cause
+FAIRY: Tooth ___, coin leaver
+SOME: Tooth___, tasty
+LESS: Tooth___, gummy
+DECAY: Tooth ___, cavity cause
