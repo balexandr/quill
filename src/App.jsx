@@ -12,8 +12,9 @@ import { GameLogo } from './components/GameLogo';
 import { NoodleLogoIcon } from './components/NoodleLogo';
 import { recordTodayShare, getCompletedTodayCount, shareAllCompleted, TOTAL_GAMES } from './utils/shareAll';
 import { toLeaderboardScore } from './utils/leaderboardScore';
-import { fetchTodayBoard, findMyRow, wouldQualify } from './utils/leaderboard';
-import { IconCheckmark, IconShare, IconQuill, IconLeaderboard } from './components/Icons';
+import { fetchTodayBoard, findMyRow, wouldQualify, submitAllTimeScore } from './utils/leaderboard';
+import { getCurrentUser } from './lib/auth';
+import { IconCheckmark, IconShare, IconQuill, IconLeaderboard, IconTrophy } from './components/Icons';
 
 // v2: the rules changed with the Quill relaunch, so everyone sees them once more.
 const HOW_TO_PLAY_KEY = 'quill-how-to-play-seen';
@@ -52,6 +53,14 @@ export default function App() {
     } catch {}
   }, []);
 
+  // Brief heads-up when the background all-time submit lands a spot.
+  const [allTimeRank, setAllTimeRank] = useState(null);
+  useEffect(() => {
+    if (allTimeRank == null) return;
+    const t = setTimeout(() => setAllTimeRank(null), 4500);
+    return () => clearTimeout(t);
+  }, [allTimeRank]);
+
   const dismissHowToPlay = () => {
     setShowHowToPlay(false);
     try { localStorage.setItem(HOW_TO_PLAY_KEY, '1'); } catch {}
@@ -60,8 +69,20 @@ export default function App() {
   useEffect(() => {
     if (gameStatus === 'won') {
       recordGame(dateKey, elapsedSeconds);
-      recordTodayShare('sprout', dateKey, generateShareText());
+      recordTodayShare('quill', dateKey, generateShareText());
+      // Fire-and-forget all-time submission for signed-in players, same as
+      // Tandem. The RPC no-ops if it isn't a personal best or top 10.
+      getCurrentUser().then((user) => {
+        if (!user) return;
+        submitAllTimeScore('quill', toLeaderboardScore(elapsedSeconds))
+          .then((result) => {
+            if (result.error) { console.error('submitAllTimeScore failed:', result.error); return; }
+            if (result.accepted) setAllTimeRank(result.rank);
+          })
+          .catch((err) => console.error('submitAllTimeScore failed:', err));
+      });
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [gameStatus]);
 
   // Auto-opens the leaderboard (initials prompt included) a beat after
@@ -71,9 +92,9 @@ export default function App() {
     if (gameStatus !== 'won') return;
     const t = setTimeout(() => {
       const pending = toLeaderboardScore(elapsedSeconds);
-      fetchTodayBoard('sprout', dateKey).then((board) => {
+      fetchTodayBoard('quill', dateKey).then((board) => {
         if (!board.config) return;
-        if (findMyRow('sprout', board.rows)) return;
+        if (findMyRow('quill', board.rows)) return;
         if (wouldQualify(pending.score, board.rows, board.config)) {
           setShowLeaderboard(true);
         }
@@ -240,6 +261,13 @@ export default function App() {
           onDismiss={() => setWinDismissed(true)}
           onViewLeaderboard={() => setShowLeaderboard(true)}
         />
+      )}
+
+      {allTimeRank != null && (
+        <div className={styles.allTimeToast} role="status">
+          <IconTrophy size={18} />
+          <span>You're #{allTimeRank} on the All-Time board!</span>
+        </div>
       )}
 
       {showHowToPlay && <HowToPlay onClose={dismissHowToPlay} />}
