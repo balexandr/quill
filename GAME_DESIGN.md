@@ -9,8 +9,17 @@ standard mini crossword. Repo and folder renamed to `quill`.
 - **Size:** 5x5 every day, **6x6 on Saturday**. (7x7 was tried: with only common,
   clean words most 7x7 grids provably have no fill, so Saturday is 6x6.)
 - Whole grid visible from the start. No seed word, no reveal, no growing.
-- Every white cell belongs to both an Across and a Down word (fully checked).
-  Every word is 3+ letters. Block layouts may be asymmetric (common in minis).
+- **Grid shapes (from 2026-12-05):** real crossword layouts, not a solid block
+  with shaved corners. Every grid has at least one black square floating inside
+  (its black clump never touches the border). Rules: every word is 3+ letters,
+  no 2-letter runs, a white square may sit in only one word (the black square
+  beside it shows that), every word crosses at least half its letters, every
+  white square is in a word, no fully black row/column, no 2x2 black clump off
+  the edge, white area connected. Min 8 words on 5x5, 10 on 6x6. ~70% of days
+  use a symmetric layout; a shape can't repeat within 28 days.
+  (Math note: under the old "every square in both directions" rule, interior
+  black squares are impossible below 7x7, which is why the old grids were blobs.)
+  2026-12-03 and 2026-12-04 keep the old fully-checked layout (already played).
 - Timer runs from first load and stops when every cell is correct. No submit button.
 - A correct word locks in, same as before.
 - Input: tap a cell, tap again to flip direction. Typing advances, skipping
@@ -78,7 +87,9 @@ Black squares = cells no word covers. Puzzles before 2026-12-03 are dropped
 2. `scripts/themes.json`: `mini` (5x5, answers 3-5 letters) and `big` (6x6,
    answers 3-6 letters) lists. Each: title plus 8-14 candidate theme answers
    with category clues. The solver picks which answers fit. All titles unique.
-3. `scripts/generate-puzzles.mjs`: per day, picks a block pattern, marks 2-3
+3. `scripts/generate-puzzles.mjs`: per day, picks a block pattern (rules above;
+   fill limited to words that already have a clue in fill-clues.txt;
+   `--from=DATE` drops DATE and later and rebuilds them), marks 2-3
    slots as theme slots (domain = that theme's answers of the right length),
    then fills everything by constraint propagation + backtracking with cooldowns.
    No word repeats in a grid, and no word inside another (OWL/OWLS). Append-only

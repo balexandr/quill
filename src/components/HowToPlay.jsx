@@ -20,7 +20,7 @@ export default function HowToPlay({ onClose }) {
             <span className={styles.stepIcon}><IconTap /></span>
             <div>
               <p className={styles.stepTitle}>Tap a square, type a letter</p>
-              <p className={styles.stepDesc}>The clue for the highlighted word shows above the grid. Typing jumps to the next empty square.</p>
+              <p className={styles.stepDesc}>The clue for the highlighted word lights up beside the grid. Typing jumps to the next empty square.</p>
             </div>
           </div>
           <div className={styles.step}>

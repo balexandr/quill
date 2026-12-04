@@ -1,10 +1,13 @@
 /* Ink on paper: cream cells, ink-black blocks, indigo cursor. */
-/* Board left, clues right; stacks on phones. */
+/* Board left, clues right on every screen size, keyboard underneath.
+   Phones used to stack clues under the keyboard and players missed them. */
 .play {
   display: grid;
-  grid-template-columns: 100%;
-  grid-template-areas: "board" "kb" "clues";
-  gap: 14px;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  grid-template-areas: "board clues" "kb kb";
+  align-items: start;
+  column-gap: 10px;
+  row-gap: 14px;
   margin-top: 12px;
 }
 

@@ -58,11 +58,20 @@ const dayNum = (key) => Math.round(new Date(`${key}T00:00:00Z`) / 86400000);
 const isSaturday = (key) => new Date(`${key}T00:00:00Z`).getUTCDay() === 6;
 
 // ---------- patterns ----------
-// Slots of a block pattern (Set of "r,c"). Returns null if any white run < 3
-// or the white cells aren't connected.
+// Real-crossword layouts with black squares inside the grid, not just a
+// solid block with shaved corners. Rules for a block set:
+//   - white runs of 3+ are words; runs of 2 are banned; runs of 1 are fine
+//     (that square sits in only one word, which is what the black square
+//     next to it shows)
+//   - every white square belongs to at least one word
+//   - every word crosses at least half its letters
+//   - no fully black row/column, no 2x2 black clump off the edge
+//   - white area connected
+// Returns the slot list, or null if the layout breaks a rule.
 function slotsFor(n, blocks) {
   const white = (r, c) => r >= 0 && c >= 0 && r < n && c < n && !blocks.has(`${r},${c}`);
   const slots = [];
+  const cover = new Map();
   for (const dir of ['across', 'down']) {
     for (let a = 0; a < n; a++) {
       let b = 0;
@@ -71,15 +80,34 @@ function slotsFor(n, blocks) {
         if (!white(r, c)) { b++; continue; }
         let len = 0;
         while (b + len < n && (dir === 'across' ? white(a, b + len) : white(b + len, a))) len++;
-        if (len < 3) return null;
-        slots.push({ direction: dir, row: r, col: c, length: len });
+        if (len === 2) return null;
+        if (len >= 3) {
+          slots.push({ direction: dir, row: r, col: c, length: len });
+          for (let k = 0; k < len; k++) {
+            const key = dir === 'across' ? `${a},${b + k}` : `${b + k},${a}`;
+            cover.set(key, (cover.get(key) || 0) + 1);
+          }
+        }
         b += len;
       }
     }
   }
-  // connectivity
   const cells = [];
   for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (white(r, c)) cells.push(`${r},${c}`);
+  if (!cells.length || cells.some((k) => !cover.has(k))) return null;
+  for (const s of slots) {
+    const crossed = cellsOf(s).filter((k) => cover.get(k) === 2).length;
+    if (crossed < Math.ceil(s.length / 2)) return null;
+  }
+  for (let a = 0; a < n; a++) {
+    let row = true, col = true;
+    for (let b = 0; b < n; b++) { if (white(a, b)) row = false; if (white(b, a)) col = false; }
+    if (row || col) return null;
+  }
+  for (let r = 0; r < n - 1; r++) for (let c = 0; c < n - 1; c++) {
+    if (!white(r, c) && !white(r + 1, c) && !white(r, c + 1) && !white(r + 1, c + 1)
+      && r > 0 && c > 0 && r + 1 < n - 1 && c + 1 < n - 1) return null;
+  }
   const seen = new Set([cells[0]]);
   const q = [cells[0]];
   while (q.length) {
@@ -93,7 +121,60 @@ function slotsFor(n, blocks) {
   return slots;
 }
 
-function buildPatterns(n, maxBlocks) {
+// At least one black square floating inside the grid: its clump of black
+// squares never reaches the border. Corner bites alone still read as a blob.
+function hasInteriorBlock(n, blocks) {
+  const set = new Set(blocks);
+  const seen = new Set();
+  for (const start of blocks) {
+    if (seen.has(start)) continue;
+    let edge = false;
+    const q = [start];
+    seen.add(start);
+    while (q.length) {
+      const [r, c] = q.pop().split(',').map(Number);
+      if (r === 0 || c === 0 || r === n - 1 || c === n - 1) edge = true;
+      for (const [dr, dc] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
+        const k = `${r + dr},${c + dc}`;
+        if (set.has(k) && !seen.has(k)) { seen.add(k); q.push(k); }
+      }
+    }
+    if (!edge) return true;
+  }
+  return false;
+}
+
+// Rotational, mirror or diagonal symmetry: reads like a newspaper grid.
+function isSymmetric(n, blocks) {
+  const set = new Set(blocks);
+  const maps = [(r, c) => [n - 1 - r, n - 1 - c], (r, c) => [r, n - 1 - c], (r, c) => [n - 1 - r, c], (r, c) => [c, r], (r, c) => [n - 1 - c, n - 1 - r]];
+  return maps.some((f) => blocks.every((k) => { const [r, c] = k.split(',').map(Number); return set.has(f(r, c).join(',')); }));
+}
+
+function finishPattern(n, blocks) {
+  if (!hasInteriorBlock(n, blocks)) return null;
+  const slots = slotsFor(n, new Set(blocks));
+  if (!slots || slots.length < (n === 5 ? 8 : 10)) return null;
+  return { n, blocks, slots, key: [...blocks].sort().join(' '), sym: isSymmetric(n, blocks) };
+}
+
+// 5x5: every subset of minBlocks..maxBlocks cells.
+function buildFreePatterns(n, minBlocks, maxBlocks) {
+  const cells = [];
+  for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) cells.push(`${r},${c}`);
+  const out = [];
+  const rec = (start, chosen) => {
+    if (chosen.length >= minBlocks) { const p = finishPattern(n, chosen.slice()); if (p) out.push(p); }
+    if (chosen.length === maxBlocks) return;
+    for (let i = start; i < cells.length; i++) { chosen.push(cells[i]); rec(i + 1, chosen); chosen.pop(); }
+  };
+  rec(0, []);
+  return out;
+}
+
+// 6x6: full enumeration is too big, so every 180-degree-symmetric layout
+// plus a random sample of free ones.
+function buildSymPatterns(n, minBlocks, maxBlocks) {
   const orbits = [];
   const done = new Set();
   for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) {
@@ -104,85 +185,40 @@ function buildPatterns(n, maxBlocks) {
     orbits.push(k === m ? [k] : [k, m]);
   }
   const out = [];
-  const rec = (i, chosen, count) => {
+  const rec = (i, chosen) => {
     if (i === orbits.length) {
-      const blocks = new Set(chosen.flat());
-      const slots = slotsFor(n, blocks);
-      if (slots) out.push({ n, blocks: [...blocks], slots });
+      if (chosen.length >= minBlocks) { const p = finishPattern(n, chosen.slice()); if (p) out.push(p); }
       return;
     }
-    rec(i + 1, chosen, count);
-    const o = orbits[i];
-    if (count + o.length <= maxBlocks) rec(i + 1, [...chosen, o], count + o.length);
-  };
-  rec(0, [], 0);
-  return out;
-}
-
-// Any (not just symmetric) block layout for small grids: enumerate every
-// subset of up to maxBlocks cells. Keeps layouts where no full row/column is
-// black and the white area is connected with runs >= 3.
-function buildFreePatterns(n, maxBlocks) {
-  const cells = [];
-  for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) cells.push(`${r},${c}`);
-  const out = [];
-  const rec = (start, chosen) => {
-    const slots = slotsFor(n, new Set(chosen));
-    if (slots) out.push({ n, blocks: [...chosen], slots });
-    if (chosen.length === maxBlocks) return;
-    for (let i = start; i < cells.length; i++) rec(i + 1, [...chosen, cells[i]]);
+    rec(i + 1, chosen);
+    if (chosen.length + orbits[i].length <= maxBlocks) rec(i + 1, [...chosen, ...orbits[i]]);
   };
   rec(0, []);
   return out;
-}
-
-// Random block layouts for bigger grids, where full enumeration is too big.
-// Seed a few blocks (biased to edges), then repair: any white run shorter
-// than 3 gets blacked out, repeated until the layout is legal.
-function shortRunCells(n, blocks) {
-  const bad = [];
-  const white = (r, c) => !blocks.has(`${r},${c}`);
-  for (const dir of [0, 1]) for (let a = 0; a < n; a++) {
-    let b = 0;
-    while (b < n) {
-      const [r, c] = dir ? [b, a] : [a, b];
-      if (!white(r, c)) { b++; continue; }
-      let len = 0;
-      while (b + len < n && (dir ? white(b + len, a) : white(a, b + len))) len++;
-      if (len < 3) for (let k = 0; k < len; k++) bad.push(dir ? `${b + k},${a}` : `${a},${b + k}`);
-      b += len;
-    }
-  }
-  return bad;
 }
 function sampleFreePatterns(n, minBlocks, maxBlocks, want, seed) {
   const rng = mulberry32(seed);
   const out = [];
   const seen = new Set();
-  for (let tries = 0; tries < want * 50 && out.length < want; tries++) {
-    const set = new Set();
-    const seeds = 2 + Math.floor(rng() * 5);
-    for (let i = 0; i < seeds; i++) {
-      const edge = rng() < 0.7;
-      let r = Math.floor(rng() * n), c = Math.floor(rng() * n);
-      if (edge) { if (rng() < 0.5) r = rng() < 0.5 ? 0 : n - 1; else c = rng() < 0.5 ? 0 : n - 1; }
-      set.add(`${r},${c}`);
-      if (rng() < 0.6) set.add(`${n - 1 - r},${n - 1 - c}`);
-    }
-    let bad;
-    while ((bad = shortRunCells(n, set)).length && set.size <= maxBlocks) set.add(bad[Math.floor(rng() * bad.length)]);
-    if (set.size < minBlocks || set.size > maxBlocks) continue;
-    const key = [...set].sort().join(' ');
-    if (seen.has(key)) continue;
-    seen.add(key);
-    const slots = slotsFor(n, set);
-    if (slots) out.push({ n, blocks: [...set], slots });
+  const cells = [];
+  for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) cells.push(`${r},${c}`);
+  for (let tries = 0; tries < want * 2000 && out.length < want; tries++) {
+    const k = minBlocks + Math.floor(rng() * (maxBlocks - minBlocks + 1));
+    const blocks = shuffle(cells, rng).slice(0, k);
+    const p = finishPattern(n, blocks);
+    if (!p || seen.has(p.key)) continue;
+    seen.add(p.key);
+    out.push(p);
   }
   return out;
 }
 
 // ---------- fill ----------
-const FILL = JSON.parse(readFileSync(join(__dirname, 'fill-words.json'), 'utf8'));
+// Only words with a written clue in fill-clues.txt, so every new grid ships
+// fully clued.
+const CLUED = new Set(readFileSync(join(__dirname, 'fill-clues.txt'), 'utf8').split('\n')
+  .map((l) => l.match(/^([A-Z]+):/)?.[1]).filter(Boolean));
+const FILL = JSON.parse(readFileSync(join(__dirname, 'fill-words.json'), 'utf8')).filter((w) => CLUED.has(w));
 const RANK = new Map(FILL.map((w, i) => [w, i]));
 const byLen = {};
 for (const w of FILL) (byLen[w.length] ||= []).push(w);
@@ -337,18 +373,18 @@ function numberSlots(n, slots) {
   return nums;
 }
 
-function tryBuild(theme, patterns, rng, recentFill, recentTheme) {
+function tryBuild(theme, patterns, rng, recentFill, recentTheme, recentShapes = new Set()) {
   const usable = theme.answers.filter((a) => !recentTheme.has(a.answer));
   const byLenT = {};
   for (const t of usable) (byLenT[t.answer.length] ||= []).push(t.answer);
   const allTheme = new Set(theme.answers.map((a) => a.answer));
   const tries = Number(args.attempts || (patterns[0].n === 6 ? 1500 : 1000));
   for (let attempt = 0; attempt < tries; attempt++) {
-    // start with open layouts, allow more black squares as attempts fail
-    const minB = patterns.minBlocks ?? (patterns.minBlocks = Math.min(...patterns.map((p) => p.blocks.length)));
-    const maxB = patterns.maxBlocks ?? (patterns.maxBlocks = Math.max(...patterns.map((p) => p.blocks.length)));
-    const cap = minB + 2 + Math.floor((attempt / tries) * 1.5 * (maxB - minB));
-    const pool = patterns.filter((p) => p.blocks.length <= cap);
+    // Mostly symmetric (newspaper look), sometimes free-form; never a shape
+    // used in the last few weeks.
+    const fresh = patterns.filter((p) => !recentShapes.has(p.key));
+    const symPool = fresh.filter((p) => p.sym);
+    const pool = symPool.length && rng() < 0.7 ? symPool : fresh;
     const pat = pool[Math.floor(rng() * pool.length)];
     const want = attempt % 3 === 2 ? 2 : Math.min(3, usable.length); // mostly aim for 3
     const slots = pat.slots;
@@ -428,7 +464,9 @@ function loadThemes() {
 const themes = loadThemes();
 const existing = existsSync(OUT) && !args.fresh ? JSON.parse(readFileSync(OUT, 'utf8')) : {};
 const puzzles = {};
-for (const [k, v] of Object.entries(existing)) if (k >= FIRST_DAY) puzzles[k] = v;
+// --from=DATE throws away DATE and later so they get rebuilt. Never pass a
+// date players have already seen.
+for (const [k, v] of Object.entries(existing)) if (k >= FIRST_DAY && (!args.from || k < args.from)) puzzles[k] = v;
 
 const usedTitles = new Set(Object.values(puzzles).map((p) => p.category));
 const queue = {
@@ -436,16 +474,27 @@ const queue = {
   big: themes.big.filter((t) => !usedTitles.has(t.title)),
 };
 
-const P5 = buildFreePatterns(5, Number(args.max5 || 5)).filter((p) => p.blocks.length >= 2);
+const P5 = buildFreePatterns(5, 4, Number(args.max5 || 9));
 // Saturday: 6x6. Sampled layouts with at most 11 blocks.
-const P6 = [...buildPatterns(6, 11), ...sampleFreePatterns(6, 4, 11, 3000, 7)];
-if (args.progress) console.error(`patterns: 5x5=${P5.length} 6x6=${P6.length}`);
+const P6sym = buildSymPatterns(6, 6, 12);
+const P6 = [...P6sym, ...sampleFreePatterns(6, 6, 12, 3000, 7).filter((p) => !P6sym.some((q) => q.key === p.key))];
+if (args.progress) console.error(`patterns: 5x5=${P5.length} (${P5.filter((p) => p.sym).length} sym) 6x6=${P6.length} (${P6.filter((p) => p.sym).length} sym)`);
 
+const SHAPE_REST = 28; // days before a block layout may reappear
+function shapeKey(p) {
+  const white = new Set();
+  for (const w of p.words) for (let i = 0; i < w.length; i++) white.add(w.direction === 'across' ? `${w.row},${w.col + i}` : `${w.row + i},${w.col}`);
+  const blocks = [];
+  for (let r = 0; r < p.size; r++) for (let c = 0; c < p.size; c++) if (!white.has(`${r},${c}`)) blocks.push(`${r},${c}`);
+  return blocks.sort().join(' ');
+}
+const shapeLast = new Map();
 const fillLast = new Map();
 const themeLast = new Map();
 const keys = Object.keys(puzzles).sort();
 for (const k of keys) {
   for (const w of puzzles[k].words) (w.theme ? themeLast : fillLast).set(w.answer, dayNum(k));
+  shapeLast.set(shapeKey(puzzles[k]), dayNum(k));
 }
 
 // --redo=DATE,DATE: rebuild those days in place (same category), honoring
@@ -486,6 +535,7 @@ while (day <= TO) {
   const dn = dayNum(day);
   const recentFill = new Set([...fillLast].filter(([, d]) => dn - d < FILL_REST).map(([w]) => w));
   const recentTheme = new Set([...themeLast].filter(([, d]) => dn - d < THEME_REST).map(([w]) => w));
+  const recentShapes = new Set([...shapeLast].filter(([, d]) => dn - d < SHAPE_REST).map(([w]) => w));
   let built = null;
   // Themes that just failed sit out a while (doubling) instead of eating
   // 1000 attempts every single day.
@@ -494,7 +544,7 @@ while (day <= TO) {
   for (let ti = 0; ti < order.length && !built; ti++) {
     const t = order[ti];
     const rng = mulberry32(hashSeed(`${day}:${ti}:${args.salt || ''}`));
-    built = tryBuild(t, big ? P6 : P5, rng, recentFill, recentTheme);
+    built = tryBuild(t, big ? P6 : P5, rng, recentFill, recentTheme, recentShapes);
     if (built) { q.splice(q.indexOf(t), 1); backoff.delete(t.title); }
     else {
       const b = backoff.get(t.title) || { wait: 4 };
@@ -507,6 +557,7 @@ while (day <= TO) {
   if (!built) { save(); console.error(`FAILED ${day}: no theme fit (queue ${q.length})`); process.exit(1); }
   puzzles[day] = built;
   for (const w of built.words) (w.theme ? themeLast : fillLast).set(w.answer, dn);
+  shapeLast.set(shapeKey(built), dn);
   made++;
   if (made % 15 === 0) save(); // checkpoint: a rerun without --fresh resumes here
   if (args.progress) process.stderr.write(`\r${day} ${made}`);

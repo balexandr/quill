@@ -119,3 +119,14 @@
   color: var(--accent);
   font-weight: 800;
 }
+
+/* Phones: clues sit in a narrow column beside the board, so stack
+   Across over Down and tighten everything. */
+@media (max-width: 639px) {
+  .container { grid-template-columns: 1fr; gap: 8px; padding-right: 0; }
+  .list { gap: 0; }
+  .item { gap: 5px; padding: 2px 4px; }
+  .itemLength { width: 16px; height: 16px; font-size: 0.6rem; }
+  .itemClue { font-size: 0.72rem; line-height: 1.25; }
+  .itemTheme { font-size: 0.6rem; letter-spacing: 0.04em; }
+}

@@ -76,7 +76,16 @@ for (const k of keys) {
       lastFill.set(w.answer, day(k));
     }
   }
-  for (const [key, dirs] of cover) if (dirs.size !== 2) err(k, `cell ${key} not fully checked`);
+  // every word crosses at least half its letters (single-word squares are
+  // allowed, shown by the black square beside them)
+  for (const w of p.words) {
+    let crossed = 0;
+    for (let i = 0; i < w.length; i++) {
+      const key = w.direction === 'across' ? `${w.row},${w.col + i}` : `${w.row + i},${w.col}`;
+      if (cover.get(key).size === 2) crossed++;
+    }
+    if (crossed < Math.ceil(w.length / 2)) err(k, `${w.id} only ${crossed} crossings`);
+  }
   // maximal runs: each white run in the grid must be exactly one word
   for (const dir of ['across', 'down']) {
     for (let a = 0; a < p.size; a++) {
@@ -87,7 +96,8 @@ for (const k of keys) {
         let len = 0;
         while (b + len < p.size && grid.has(at(b + len))) len++;
         const [r, c] = dir === 'across' ? [a, b] : [b, a];
-        if (!p.words.some((w) => w.direction === dir && w.row === r && w.col === c && w.length === len)) err(k, `${dir} run at ${r},${c} len ${len} has no word`);
+        if (len === 2) err(k, `${dir} 2-letter run at ${r},${c}`);
+        if (len >= 3 && !p.words.some((w) => w.direction === dir && w.row === r && w.col === c && w.length === len)) err(k, `${dir} run at ${r},${c} len ${len} has no word`);
         b += len;
       }
     }
