@@ -15,6 +15,7 @@ import { toLeaderboardScore } from './utils/leaderboardScore';
 import { fetchTodayBoard, findMyRow, wouldQualify, submitAllTimeScore } from './utils/leaderboard';
 import { getCurrentUser } from './lib/auth';
 import { IconCheckmark, IconShare, IconQuill, IconLeaderboard, IconTrophy } from './components/Icons';
+import { recordHistory } from './lib/history';
 
 // v2: the rules changed with the Quill relaunch, so everyone sees them once more.
 const HOW_TO_PLAY_KEY = 'quill-how-to-play-seen';
@@ -70,6 +71,7 @@ export default function App() {
     if (gameStatus === 'won') {
       recordGame(dateKey, elapsedSeconds);
       recordTodayShare('quill', dateKey, generateShareText());
+      recordHistory('quill', 'won', `${toLeaderboardScore(elapsedSeconds).scoreDisplay} · ${puzzle.size}x${puzzle.size}`);
       // Fire-and-forget all-time submission for signed-in players, same as
       // Tandem. The RPC no-ops if it isn't a personal best or top 10.
       getCurrentUser().then((user) => {
