@@ -1,161 +1,91 @@
-.overlay {
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.78);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+/* Tutorial demos. Keyframes live here: CSS Modules rename them. */
+.demo { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 38px);
+  grid-auto-rows: 38px;
+  gap: 1px;
+  padding: 1px;
+  background: var(--ink);
+  border: 2px solid var(--ink);
+}
+.cell {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  z-index: 200;
-  padding: 20px;
-  animation: fadeInOverlay 0.2s ease;
-}
-
-.modal {
-  background: var(--bg-surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-xl);
-  padding: 28px 22px 22px;
-  max-width: 400px;
-  width: 100%;
-  animation: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
-  max-height: 90dvh;
-  overflow-y: auto;
-}
-
-.title {
-  font-size: 1.3rem;
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  text-align: center;
-  margin-bottom: 4px;
-}
-
-.intro {
-  font-size: 0.84rem;
-  color: var(--text-secondary);
-  text-align: center;
-  margin-bottom: 20px;
-  font-weight: 500;
-}
-
-.steps {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  margin-bottom: 20px;
-}
-
-.step {
-  display: flex;
-  gap: 12px;
-  align-items: flex-start;
-}
-
-.stepIcon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  width: 22px;
-  height: 22px;
-  margin-top: 1px;
-  color: var(--accent);
-}
-
-.stepTitle {
-  font-size: 0.88rem;
-  font-weight: 700;
-  margin-bottom: 2px;
-}
-
-.stepDesc {
-  font-size: 0.78rem;
-  color: var(--text-secondary);
-  line-height: 1.45;
-}
-
-/* Example grid */
-.example {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  padding: 12px 14px;
-  margin-bottom: 20px;
-}
-
-.exampleLabel {
-  font-size: 0.68rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--text-dim);
-  margin-bottom: 10px;
-}
-
-.exampleGrid {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  margin-bottom: 8px;
-  max-width: 180px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.exRow {
-  display: flex;
-  gap: 4px;
-}
-
-.exCell {
-  flex: 1;
-  aspect-ratio: 1 / 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 3px;
-  font-size: 0.9rem;
-  font-weight: 700;
-  color: var(--ink);
   background: var(--paper);
+  color: var(--ink);
 }
+.num { position: absolute; top: 1px; left: 3px; font-size: 0.5rem; font-weight: 600; }
+.letter { font-size: 1.25rem; font-weight: 500; margin-top: 4px; }
 
-.exCellHighlight {
+.clue {
+  padding: 5px 10px;
+  border-radius: 8px;
   background: var(--paper-highlight);
+  color: var(--ink);
+  font-size: 0.76rem;
+  white-space: nowrap;
+}
+.clue b { margin-right: 4px; }
+
+/* Card 1: cursor walks the row, letters pop in, row clears, repeat. */
+.hl { background: var(--paper-highlight); }
+.cur0, .cur1, .cur2 { animation: 4s steps(1) infinite; }
+.cur0 { animation-name: cur0; }
+.cur1 { animation-name: cur1; }
+.cur2 { animation-name: cur2; }
+@keyframes cur0 { 0% { background: var(--cursor); } 20%, 100% { background: var(--paper-highlight); } }
+@keyframes cur1 { 0% { background: var(--paper-highlight); } 20% { background: var(--cursor); } 40%, 100% { background: var(--paper-highlight); } }
+@keyframes cur2 { 0% { background: var(--paper-highlight); } 40% { background: var(--cursor); } 60%, 100% { background: var(--paper-highlight); } }
+.let0, .let1, .let2 { animation: 4s var(--ease-spring) infinite both; }
+.let0 { animation-name: let0; }
+.let1 { animation-name: let1; }
+.let2 { animation-name: let2; }
+@keyframes let0 { 0%, 15% { transform: scale(0); } 21%, 88% { transform: none; } 94%, 100% { transform: scale(0); } }
+@keyframes let1 { 0%, 35% { transform: scale(0); } 41%, 88% { transform: none; } 94%, 100% { transform: scale(0); } }
+@keyframes let2 { 0%, 55% { transform: scale(0); } 61%, 88% { transform: none; } 94%, 100% { transform: scale(0); } }
+
+/* Card 2: highlight flips from the row to the column and back. */
+.cursor { background: var(--cursor); }
+.rowHl { animation: rowHl 3.6s steps(1) infinite; }
+.colHl { animation: colHl 3.6s steps(1) infinite; }
+@keyframes rowHl { 0% { background: var(--paper-highlight); } 50% { background: var(--paper); } }
+@keyframes colHl { 0% { background: var(--paper); } 50% { background: var(--paper-highlight); } }
+.clueStack { display: grid; }
+.clueStack > * { grid-area: 1 / 1; justify-self: center; }
+.clueA { animation: clueA 3.6s steps(1) infinite; }
+.clueD { animation: clueD 3.6s steps(1) infinite; }
+@keyframes clueA { 0% { visibility: visible; } 50% { visibility: hidden; } }
+@keyframes clueD { 0% { visibility: hidden; } 50% { visibility: visible; } }
+
+/* Card 3: timer ticks, freezes, starred answer gilds. */
+.themeDemo { display: flex; align-items: center; gap: 18px; }
+.side { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.star { font-size: 0.85rem; font-weight: 700; color: var(--accent); }
+.timer {
+  display: flex;
+  font-size: 1.6rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 2rem;
+  color: var(--text);
+  animation: timer 4s steps(1) infinite;
+}
+@keyframes timer { 0% { color: var(--text); } 50% { color: var(--accent); } 92% { color: var(--text); } }
+.reelBox { display: block; height: 2rem; overflow: hidden; }
+.reel { display: block; width: 1ch; word-spacing: 1ch; white-space: normal; animation: reel 4s steps(1) infinite; }
+@keyframes reel { 0% { transform: none; } 22% { transform: translateY(-2rem); } 44%, 100% { transform: translateY(-4rem); } }
+.gild { animation: gild 4s var(--ease-out) infinite; }
+@keyframes gild {
+  0%, 46% { background: var(--paper); }
+  54%, 90% { background: var(--gilt); }
+  100% { background: var(--paper); }
 }
 
-.exampleCaption {
-  font-size: 0.68rem;
-  color: var(--text-dim);
-  line-height: 1.4;
-  text-align: center;
-}
-
-.playButton {
-  width: 100%;
-  padding: 14px;
-  background: var(--accent);
-  color: var(--on-accent);
-  font-size: 0.95rem;
-  font-weight: 700;
-  border-radius: var(--radius-md);
-  transition: background 0.15s, transform 0.1s;
-  box-shadow: 0 2px 8px rgba(255, 207, 51, 0.25);
-}
-
-.playButton:hover { background: var(--accent-hover); }
-.playButton:active { transform: scale(0.98); }
-
-/* Keyframes live in this module: a CSS Modules animation name is
-   renamed, so it can never match a keyframe defined in index.css. */
-@keyframes fadeInOverlay {
-  from { opacity: 0; }
-  to   { opacity: 1; }
-}
-
-@keyframes slideUp {
-  from { opacity: 0; transform: translateY(30px) scale(0.97); }
-  to   { opacity: 1; transform: translateY(0) scale(1); }
+@media (prefers-reduced-motion: reduce) {
+  .cur0, .cur1, .cur2, .let0, .let1, .let2, .rowHl, .colHl, .clueA, .clueD, .timer, .reel, .gild { animation: none; }
+  .clueD { visibility: hidden; }
 }

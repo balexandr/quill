@@ -1,69 +1,80 @@
-import { IconTap, IconToggleDirection, IconFlag, IconQuill } from './Icons';
+import Tutorial from './Tutorial';
 import styles from './HowToPlay.module.css';
 
-// A 3x3 word square: CAT / ARE / PEN across, CAP / ARE / TEN down.
-const EXAMPLE = [
-  ['C', 'A', 'T'],
-  ['A', 'R', 'E'],
-  ['P', 'E', 'N'],
-];
+// 3x3 mini: CAT / ARE / PEN across, CAP / ARE / TEN down.
+const ROWS = ['CAT', 'ARE', 'PEN'];
 
-export default function HowToPlay({ onClose }) {
+function Grid({ cellClass = () => '', letterClass = () => '', show = () => true, num = true }) {
   return (
-    <div className={styles.overlay} onClick={onClose}>
-      <div className={styles.modal} onClick={(e) => e.stopPropagation()}>
-        <h2 className={styles.title}>How to Play</h2>
-        <p className={styles.intro}>A daily mini crossword. 5x5 most days, a bigger 6x6 on Saturdays.</p>
+    <div className={styles.grid}>
+      {ROWS.flatMap((row, r) => row.split('').map((ch, c) => (
+        <span key={`${r}${c}`} className={`${styles.cell} ${cellClass(r, c)}`}>
+          {num && r === 0 && <small className={styles.num}>{c + 1}</small>}
+          {num && c === 0 && r > 0 && <small className={styles.num}>{r + 3}</small>}
+          {show(r, c) && <span className={`${styles.letter} ${letterClass(r, c)}`}>{ch}</span>}
+        </span>
+      )))}
+    </div>
+  );
+}
 
-        <div className={styles.steps}>
-          <div className={styles.step}>
-            <span className={styles.stepIcon}><IconTap /></span>
-            <div>
-              <p className={styles.stepTitle}>Tap a square, type a letter</p>
-              <p className={styles.stepDesc}>The clue for the highlighted word lights up beside the grid. Typing jumps to the next empty square.</p>
-            </div>
-          </div>
-          <div className={styles.step}>
-            <span className={styles.stepIcon}><IconToggleDirection /></span>
-            <div>
-              <p className={styles.stepTitle}>Tap again to switch direction</p>
-              <p className={styles.stepDesc}>Flip between Across and Down. On a keyboard, arrows and Tab move you around.</p>
-            </div>
-          </div>
-          <div className={styles.step}>
-            <span className={styles.stepIcon}><IconQuill /></span>
-            <div>
-              <p className={styles.stepTitle}>Crack the theme</p>
-              <p className={styles.stepDesc}>Clues marked ★ fit today's theme. The rest are regular crossword answers. Theme answers light up when you finish.</p>
-            </div>
-          </div>
-          <div className={styles.step}>
-            <span className={styles.stepIcon}><IconFlag /></span>
-            <div>
-              <p className={styles.stepTitle}>Beat the clock</p>
-              <p className={styles.stepDesc}>The timer stops the instant every square is right. No submit button.</p>
-            </div>
-          </div>
-        </div>
+function Clue({ children, className = '' }) {
+  return <div className={`${styles.clue} ${className}`}>{children}</div>;
+}
 
-        <div className={styles.example}>
-          <p className={styles.exampleLabel}>Example</p>
-          <div className={styles.exampleGrid}>
-            {EXAMPLE.map((row, r) => (
-              <div key={r} className={styles.exRow}>
-                {row.map((letter, c) => (
-                  <span key={c} className={`${styles.exCell} ${r === 0 ? styles.exCellHighlight : ''}`}>{letter}</span>
-                ))}
-              </div>
-            ))}
-          </div>
-          <p className={styles.exampleCaption}>Across and Down answers share letters, so solving one helps with the other. Here: CAT, ARE, PEN across and CAP, ARE, TEN down.</p>
-        </div>
+function TapType() {
+  const cur = [styles.cur0, styles.cur1, styles.cur2];
+  const let_ = [styles.let0, styles.let1, styles.let2];
+  return (
+    <div className={styles.demo}>
+      <Clue><b>1A</b> Pet that purrs</Clue>
+      <Grid
+        cellClass={(r, c) => (r === 0 ? `${styles.hl} ${cur[c]}` : '')}
+        letterClass={(r, c) => let_[c]}
+        show={(r) => r === 0}
+      />
+    </div>
+  );
+}
 
-        <button className={styles.playButton} onClick={onClose}>
-          Start playing
-        </button>
+function Turn() {
+  return (
+    <div className={styles.demo}>
+      <div className={styles.clueStack}>
+        <Clue className={styles.clueA}><b>1A</b> Pet that purrs</Clue>
+        <Clue className={styles.clueD}><b>1D</b> Baseball ___</Clue>
+      </div>
+      <Grid
+        cellClass={(r, c) => {
+          if (r === 0 && c === 0) return styles.cursor;
+          if (r === 0) return styles.rowHl;
+          if (c === 0) return styles.colHl;
+          return '';
+        }}
+      />
+    </div>
+  );
+}
+
+function Theme() {
+  return (
+    <div className={styles.themeDemo}>
+      <Grid cellClass={(r) => (r === 0 ? styles.gild : '')} />
+      <div className={styles.side}>
+        <span className={styles.star}>★ 1A</span>
+        <span className={styles.timer}>
+          0:4<span className={styles.reelBox}><span className={styles.reel}>0 1 2</span></span>
+        </span>
       </div>
     </div>
   );
+}
+
+export default function HowToPlay({ onClose }) {
+  const cards = [
+    { demo: <TapType />, title: 'Tap and type', text: 'The clue for your word lights up.' },
+    { demo: <Turn />, title: 'Tap again to turn', text: 'Switch between Across and Down.' },
+    { demo: <Theme />, title: '★ is the theme', text: "Starred answers share today's theme. The clock stops when it's right." },
+  ];
+  return <Tutorial cards={cards} onClose={onClose} />;
 }
