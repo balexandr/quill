@@ -1,10 +1,8 @@
 import styles from './Keyboard.module.css';
 
-// On-screen QWERTY keyboard. Replaces the old hidden-input-focus trick that
-// summoned (and dismissed) the native mobile keyboard on every cell tap,
-// which yanked the viewport around. This is the only touch input surface
-// now — physical/bluetooth keyboards are still handled separately by a
-// window-level keydown listener in SproutGrid.
+// On-screen QWERTY keyboard, the only touch input surface (no native mobile
+// keyboard, which yanked the viewport around). Physical keyboards are handled
+// by a window-level keydown listener in CrosswordGrid.
 const ROWS = [
   ['Q', 'W', 'E', 'R', 'T', 'Y', 'U', 'I', 'O', 'P'],
   ['A', 'S', 'D', 'F', 'G', 'H', 'J', 'K', 'L'],

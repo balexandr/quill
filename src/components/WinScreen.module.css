@@ -317,3 +317,10 @@
   font-size: 0.85rem;
   letter-spacing: 0.06em;
 }
+
+/* Keyframes live in this module: a CSS Modules animation name is
+   renamed, so it can never match a keyframe defined in index.css. */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}

@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { useGameState } from './hooks/useGameState';
 import { useStats } from './hooks/useStats';
 import CrosswordGrid from './components/CrosswordGrid';
@@ -16,8 +16,9 @@ import { fetchTodayBoard, findMyRow, wouldQualify, submitAllTimeScore } from './
 import { getCurrentUser } from './lib/auth';
 import { IconCheckmark, IconShare, IconQuill, IconLeaderboard, IconTrophy } from './components/Icons';
 import { recordHistory } from './lib/history';
+import { formatTime } from './lib/puzzle';
 
-// v2: the rules changed with the Quill relaunch, so everyone sees them once more.
+// New key for the Quill relaunch (rules changed), so everyone sees How to Play once more.
 const HOW_TO_PLAY_KEY = 'quill-how-to-play-seen';
 
 export default function App() {
@@ -34,9 +35,11 @@ export default function App() {
     elapsedSeconds,
     timerRunning,
     generateShareText,
+    winRecorded,
+    markWinRecorded,
   } = useGameState();
 
-  const { stats, winPct, recordGame } = useStats();
+  const { stats, recordGame } = useStats(dateKey);
 
   const [showHowToPlay, setShowHowToPlay] = useState(false);
   const [showStats, setShowStats] = useState(false);
@@ -67,34 +70,42 @@ export default function App() {
     try { localStorage.setItem(HOW_TO_PLAY_KEY, '1'); } catch {}
   };
 
+  // One-time win side effects. winRecorded is saved with the game, so a
+  // reload of an already-won day doesn't record, submit or pop the board again.
+  // The ref also covers StrictMode's double effect run in dev.
+  const [checkLeaderboard, setCheckLeaderboard] = useState(false);
+  const winHandledFor = useRef(null);
   useEffect(() => {
-    if (gameStatus === 'won') {
-      recordGame(dateKey, elapsedSeconds);
-      recordTodayShare('quill', dateKey, generateShareText());
-      recordHistory('quill', 'won', `${toLeaderboardScore(elapsedSeconds).scoreDisplay} · ${puzzle.size}x${puzzle.size}`);
-      // Fire-and-forget all-time submission for signed-in players, same as
-      // Tandem. The RPC no-ops if it isn't a personal best or top 10.
-      getCurrentUser().then((user) => {
-        if (!user) return;
-        // All-time mixes 5x5 and 6x6 days, so the row shows which grid it was.
-        const s = toLeaderboardScore(elapsedSeconds);
-        submitAllTimeScore('quill', { ...s, scoreDisplay: `${s.scoreDisplay} · ${puzzle.size}x${puzzle.size}` })
-          .then((result) => {
-            if (result.error) { console.error('submitAllTimeScore failed:', result.error); return; }
-            if (result.accepted) setAllTimeRank(result.rank);
-          })
-          .catch((err) => console.error('submitAllTimeScore failed:', err));
-      });
-    }
+    if (gameStatus !== 'won' || winRecorded || winHandledFor.current === dateKey) return;
+    winHandledFor.current = dateKey;
+    markWinRecorded();
+    recordGame(dateKey, elapsedSeconds);
+    recordTodayShare('quill', dateKey, generateShareText());
+    recordHistory('quill', 'won', `${toLeaderboardScore(elapsedSeconds).scoreDisplay} · ${puzzle.size}x${puzzle.size}`);
+    // Fire-and-forget all-time submission for signed-in players, same as
+    // Tandem. The RPC no-ops if it isn't a personal best or top 10.
+    getCurrentUser().then((user) => {
+      if (!user) return;
+      // All-time mixes 5x5 and 6x6 days, so the row shows which grid it was.
+      const s = toLeaderboardScore(elapsedSeconds);
+      submitAllTimeScore('quill', { ...s, scoreDisplay: `${s.scoreDisplay} · ${puzzle.size}x${puzzle.size}` })
+        .then((result) => {
+          if (result.error) { console.error('submitAllTimeScore failed:', result.error); return; }
+          if (result.accepted) setAllTimeRank(result.rank);
+        })
+        .catch((err) => console.error('submitAllTimeScore failed:', err));
+    });
+    setCheckLeaderboard(true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [gameStatus]);
+  }, [gameStatus, winRecorded, dateKey]);
 
   // Auto-opens the leaderboard (initials prompt included) a beat after
   // a qualifying win, instead of making the player click "today's
   // leaderboard" to find out they made the cut.
   useEffect(() => {
-    if (gameStatus !== 'won') return;
+    if (!checkLeaderboard) return;
     const t = setTimeout(() => {
+      setCheckLeaderboard(false);
       const pending = toLeaderboardScore(elapsedSeconds);
       fetchTodayBoard('quill', dateKey).then((board) => {
         if (!board.config) return;
@@ -106,7 +117,7 @@ export default function App() {
     }, 2000);
     return () => clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [gameStatus]);
+  }, [checkLeaderboard]);
 
   useEffect(() => {
     setShareAllCount(getCompletedTodayCount(dateKey));
@@ -119,16 +130,14 @@ export default function App() {
     setTimeout(() => setShareAllCopied(false), 2500);
   };
 
-  // Start on 1-Across.
+  // Start on 1-Across, and again when a new day's puzzle loads.
   useEffect(() => {
-    if (puzzle && !activeWordId) {
-      const first = puzzle.words.find((w) => w.direction === 'across') || puzzle.words[0];
-      setActiveWordId(first.id);
-      setActiveCell({ r: first.row, c: first.col });
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    setWinDismissed(false);
+    if (!puzzle) return;
+    const first = puzzle.words.find((w) => w.direction === 'across') || puzzle.words[0];
+    setActiveWordId(first.id);
+    setActiveCell({ r: first.row, c: first.col });
   }, [puzzle]);
-
 
   const handleSetActive = (wordId, cell) => {
     setActiveWordId(wordId);
@@ -251,7 +260,6 @@ export default function App() {
             />
           }
         />
-
       </main>
 
       {gameStatus === 'won' && !winDismissed && (
@@ -261,7 +269,6 @@ export default function App() {
           elapsedSeconds={elapsedSeconds}
           generateShareText={generateShareText}
           stats={stats}
-          winPct={winPct}
           onDismiss={() => setWinDismissed(true)}
           onViewLeaderboard={() => setShowLeaderboard(true)}
         />
@@ -275,7 +282,7 @@ export default function App() {
       )}
 
       {showHowToPlay && <HowToPlay onClose={dismissHowToPlay} />}
-      {showStats && <StatsScreen stats={stats} winPct={winPct} onClose={() => setShowStats(false)} />}
+      {showStats && <StatsScreen stats={stats} onClose={() => setShowStats(false)} />}
       {showLeaderboard && (
         <LeaderboardPanel
           dateKey={dateKey}
@@ -287,10 +294,4 @@ export default function App() {
       {footer}
     </div>
   );
-}
-
-function formatTime(s) {
-  const m = Math.floor(s / 60);
-  const sec = s % 60;
-  return `${String(m).padStart(2, '0')}:${String(sec).padStart(2, '0')}`;
 }

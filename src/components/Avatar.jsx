@@ -1,8 +1,8 @@
-// Preset avatar set — see PROFILE_DESIGN.md. Meant to be the same
+// Preset avatar set, see PROFILE_DESIGN.md. Meant to be the same
 // shape in every game that shows an all-time leaderboard, same
 // convention as shareAll.js/leaderboard.js: copied byte-for-byte, kept
 // in sync, never diverges per-game. The known-good id list lives here,
-// not in the database (set_avatar only checks shape) — adding a 13th
+// not in the database (set_avatar only checks shape), so adding a 13th
 // avatar later is a client-only change, no migration.
 const ICONS = {
   fox: { color: '#f97316', path: (
@@ -14,7 +14,7 @@ const ICONS = {
       <path d="M12 15.5 10.5 17h3z" />
     </>
   ) },
-  owl: { color: '#8b5cf6', path: (
+  owl: { color: '#b45309', path: (
     <>
       <path d="M12 3c-4.5 0-7 3-7 7.5S7.5 21 12 21s7-6 7-10.5S16.5 3 12 3Z" />
       <circle cx="9" cy="11" r="2" />
@@ -42,7 +42,7 @@ const ICONS = {
       <path d="M9 17h6" />
     </>
   ) },
-  ghost: { color: '#a5b4fc', path: (
+  ghost: { color: '#cbd5e1', path: (
     <>
       <path d="M6 20V11a6 6 0 0 1 12 0v9l-2.5-2-2 2-1.5-1.5-1.5 1.5-2-2Z" />
       <circle cx="9.5" cy="11.5" r="0.9" fill="currentColor" stroke="none" />
@@ -71,7 +71,7 @@ const ICONS = {
   diamond: { color: '#14b8a6', path: (
     <path d="M12 2 4 9l8 13 8-13Zm-5.5 7h11M9 9l-1.5-5M15 9l1.5-5M9 9l3 6 3-6" />
   ) },
-  moon: { color: '#6366f1', path: (
+  moon: { color: '#3b82f6', path: (
     <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4 7 7 0 0 0 20 14.5Z" />
   ) },
   sun: { color: '#fb923c', path: (

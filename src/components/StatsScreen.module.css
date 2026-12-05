@@ -105,12 +105,6 @@
   gap: 4px;
 }
 
-.timeDivider {
-  width: 1px;
-  height: 32px;
-  background: var(--border);
-}
-
 .timeLabel {
   font-size: 0.62rem;
   font-weight: 600;
@@ -140,3 +134,15 @@
 
 .doneButton:hover { background: var(--accent-hover); }
 .doneButton:active { transform: scale(0.98); }
+
+/* Keyframes live in this module: a CSS Modules animation name is
+   renamed, so it can never match a keyframe defined in index.css. */
+@keyframes fadeInOverlay {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}

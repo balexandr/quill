@@ -1,7 +1,7 @@
 // Small line-art icon set replacing emoji in Quill's UI. Matches the
 // 24x24 viewBox / stroke / currentColor style the rest of the suite
-// uses. Share text is NOT touched by this: generateShareText() in
-// useGameState.js builds the actual shared result string (✒️ header),
+// uses. Share text is NOT touched by this: buildShareText() in
+// lib/puzzle.js builds the actual shared result string (✒️ header),
 // plain text sent via SMS/clipboard, a custom icon can't survive that
 // trip, so it stays real Unicode there.
 function base(props) {
@@ -84,8 +84,6 @@ export function IconLeaderboard({ size = 20, ...props }) {
   );
 }
 
-// Fuller plant: two leaf clusters, for the "Thriving" tier.
-// Single leaf, for the "Grown" tier.
 export function IconQuill({ size = 20, ...props }) {
   return (
     <svg width={size} height={size} {...base(props)}>

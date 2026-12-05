@@ -52,12 +52,12 @@ export default function HowToPlay({ onClose }) {
             {EXAMPLE.map((row, r) => (
               <div key={r} className={styles.exRow}>
                 {row.map((letter, c) => (
-                  <span key={c} className={`${styles.exCell} ${r === 0 ? styles.exCellSeed : ''}`}>{letter}</span>
+                  <span key={c} className={`${styles.exCell} ${r === 0 ? styles.exCellHighlight : ''}`}>{letter}</span>
                 ))}
               </div>
             ))}
           </div>
-          <p className={styles.exampleCaption}>Every square is part of an Across and a Down word: CAT, ARE, PEN across, CAP, ARE, TEN down.</p>
+          <p className={styles.exampleCaption}>Across and Down answers share letters, so solving one helps with the other. Here: CAT, ARE, PEN across and CAP, ARE, TEN down.</p>
         </div>
 
         <button className={styles.playButton} onClick={onClose}>

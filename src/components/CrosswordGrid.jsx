@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useCallback } from 'react';
 import Keyboard from './Keyboard';
-import { cellKey, cellsFor } from '../hooks/useGameState';
+import { cellKey, cellsFor } from '../lib/puzzle';
 import styles from './CrosswordGrid.module.css';
 
 export default function CrosswordGrid({
@@ -172,16 +172,12 @@ export default function CrosswordGrid({
   }
 
   return (
-    <>
-      <div className={styles.play} style={{ '--n': n }}>
-        <div className={styles.board}>
-          {cells}
-        </div>
-        {aside && <div className={styles.aside}>{aside}</div>}
-        <div className={styles.kb}>
-          <Keyboard onKey={typeLetter} onBackspace={doBackspace} disabled={locked} />
-        </div>
+    <div className={styles.play} style={{ '--n': n }}>
+      <div className={styles.board}>{cells}</div>
+      {aside && <div className={styles.aside}>{aside}</div>}
+      <div className={styles.kb}>
+        <Keyboard onKey={typeLetter} onBackspace={doBackspace} disabled={locked} />
       </div>
-    </>
+    </div>
   );
 }

@@ -1,13 +1,11 @@
 import { useState, useEffect } from 'react';
 import { IconClose, IconCheckmark, IconShare, IconTrophy, IconQuill, IconInkDrop, IconGrid, IconLeaderboard } from './Icons';
+import { formatTime, msUntilNextEtMidnight } from '../lib/puzzle';
 import styles from './WinScreen.module.css';
 
+// Counts down to midnight ET, when the next puzzle unlocks for everyone.
 function getTimeToMidnight() {
-  const now = new Date();
-  const tomorrow = new Date(now);
-  tomorrow.setDate(tomorrow.getDate() + 1);
-  tomorrow.setHours(0, 0, 0, 0);
-  const diff = tomorrow - now;
+  const diff = msUntilNextEtMidnight();
   return {
     hours: Math.floor(diff / 3600000),
     minutes: Math.floor((diff % 3600000) / 60000),
@@ -17,10 +15,6 @@ function getTimeToMidnight() {
 
 function pad(n) { return String(n).padStart(2, '0'); }
 
-function formatTime(s) {
-  return `${pad(Math.floor(s / 60))}:${pad(s % 60)}`;
-}
-
 function getRating(seconds) {
   if (seconds < 60) return { Icon: IconTrophy, label: 'Masterpiece' };
   if (seconds < 150) return { Icon: IconQuill, label: 'Well Penned' };
@@ -28,7 +22,7 @@ function getRating(seconds) {
   return { Icon: IconGrid, label: 'Solved' };
 }
 
-export default function WinScreen({ puzzle, puzzleNumber, elapsedSeconds, generateShareText, stats, winPct, onDismiss, onViewLeaderboard }) {
+export default function WinScreen({ puzzle, puzzleNumber, elapsedSeconds, generateShareText, stats, onDismiss, onViewLeaderboard }) {
   const [copied, setCopied] = useState(false);
   const [countdown, setCountdown] = useState(getTimeToMidnight());
   const [showContent, setShowContent] = useState(false);
@@ -121,8 +115,8 @@ export default function WinScreen({ puzzle, puzzleNumber, elapsedSeconds, genera
             <span className={styles.statLabel}>Played</span>
           </div>
           <div className={styles.statItem}>
-            <span className={styles.statValue}>{winPct}%</span>
-            <span className={styles.statLabel}>Win %</span>
+            <span className={styles.statValue}>{formatTime(stats.bestTime)}</span>
+            <span className={styles.statLabel}>Best time</span>
           </div>
           <div className={styles.statItem}>
             <span className={styles.statValue}>{stats.currentStreak}</span>
@@ -130,7 +124,7 @@ export default function WinScreen({ puzzle, puzzleNumber, elapsedSeconds, genera
           </div>
           <div className={styles.statItem}>
             <span className={styles.statValue}>{stats.maxStreak}</span>
-            <span className={styles.statLabel}>Best</span>
+            <span className={styles.statLabel}>Max streak</span>
           </div>
         </div>
 

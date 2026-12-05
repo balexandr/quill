@@ -1,11 +1,14 @@
 import { useState, useCallback, useEffect, useRef, useMemo } from 'react';
 import puzzles from '../data/puzzles.json';
+import {
+  easternDateKey, getPuzzleNumber, cellKey, cellsFor,
+  solvedWordIds, buildShareText, contentFingerprint, parseSavedState, freshGame,
+} from '../lib/puzzle';
 
-// Storage keys keep the old "sprout" prefix on purpose: stats, streaks and
-// the leaderboard id all carry over from before the Quill rename.
+// Keeps the old "sprout" prefix on purpose so in-progress games carry over.
 const STORAGE_KEY = 'sprout-game-state';
-// Quill #1 is 2026-12-03, the first day of the mini crossword format.
-const EPOCH = '2026-12-03';
+// How often an open tab checks whether the ET day has rolled over.
+const DAY_CHECK_MS = 15000;
 
 function getTodayKey() {
   // Dev only: ?date=YYYY-MM-DD previews any day's puzzle.
@@ -13,35 +16,11 @@ function getTodayKey() {
     const d = new URLSearchParams(window.location.search).get('date');
     if (d && /^\d{4}-\d{2}-\d{2}$/.test(d)) return d;
   }
-  return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date());
-}
-
-export function cellKey(r, c) { return `${r},${c}`; }
-
-export function cellsFor(word) {
-  const out = [];
-  for (let k = 0; k < word.length; k++) {
-    const [r, c] = word.direction === 'across' ? [word.row, word.col + k] : [word.row + k, word.col];
-    out.push([r, c, k]);
-  }
-  return out;
-}
-
-// Cheap content fingerprint so a stale save from a puzzle that got edited
-// after someone may have already played it can never silently carry over.
-function contentFingerprint(puzzle) {
-  return puzzle.words.map((w) => w.answer).join('|');
+  return easternDateKey();
 }
 
 function loadState(dateKey, fingerprint) {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return null;
-    const saved = JSON.parse(raw);
-    if (saved.dateKey !== dateKey) return null;
-    if (saved.fingerprint !== fingerprint) return null;
-    return saved;
-  } catch { return null; }
+  try { return parseSavedState(localStorage.getItem(STORAGE_KEY), dateKey, fingerprint); } catch { return null; }
 }
 
 function saveState(state) {
@@ -49,19 +28,37 @@ function saveState(state) {
 }
 
 export function useGameState() {
-  const dateKey = getTodayKey();
+  const [dateKey, setDateKey] = useState(getTodayKey);
   const puzzle = puzzles[dateKey] || null;
-  const puzzleNumber = Math.floor((new Date(dateKey) - new Date(EPOCH)) / 86400000) + 1;
+  const puzzleNumber = getPuzzleNumber(dateKey);
   const fingerprint = puzzle ? contentFingerprint(puzzle) : null;
 
   const [entries, setEntriesState] = useState({});
   const [gameStatus, setGameStatus] = useState('playing');
   const [elapsedSeconds, setElapsedSeconds] = useState(0);
   const [timerRunning, setTimerRunning] = useState(false);
-  const [initialized, setInitialized] = useState(false);
+  const [winRecorded, setWinRecorded] = useState(false);
+  // The day whose game is in state. Differs from dateKey for the one render
+  // after midnight, before the new day's game loads.
+  const [loadedKey, setLoadedKey] = useState(null);
+  const initialized = loadedKey !== null;
+  const current = loadedKey === dateKey;
 
   const timerRef = useRef(null);
   const elapsedRef = useRef(0);
+
+  // A tab left open past midnight ET moves on to the new day's puzzle.
+  useEffect(() => {
+    const check = () => setDateKey(getTodayKey());
+    const id = setInterval(check, DAY_CHECK_MS);
+    document.addEventListener('visibilitychange', check);
+    window.addEventListener('focus', check);
+    return () => {
+      clearInterval(id);
+      document.removeEventListener('visibilitychange', check);
+      window.removeEventListener('focus', check);
+    };
+  }, []);
 
   useEffect(() => {
     if (timerRunning) {
@@ -75,39 +72,25 @@ export function useGameState() {
     return () => clearInterval(timerRef.current);
   }, [timerRunning]);
 
+  // Load the day's save, or start fresh. Runs on mount and on every new day.
   useEffect(() => {
-    if (!puzzle) { setInitialized(true); return; }
-    const saved = loadState(dateKey, fingerprint);
-    if (saved && saved.entries) {
-      setEntriesState(saved.entries);
-      setGameStatus(saved.gameStatus || 'playing');
-      elapsedRef.current = saved.elapsedSeconds || 0;
-      setElapsedSeconds(elapsedRef.current);
-      if ((saved.gameStatus || 'playing') === 'playing') setTimerRunning(true);
-    } else {
-      setTimerRunning(true);
-    }
-    setInitialized(true);
+    const game = (puzzle && loadState(dateKey, fingerprint)) || freshGame();
+    setEntriesState(game.entries);
+    setGameStatus(game.gameStatus);
+    elapsedRef.current = game.elapsedSeconds;
+    setElapsedSeconds(game.elapsedSeconds);
+    setWinRecorded(game.winRecorded);
+    setTimerRunning(!!puzzle && game.gameStatus === 'playing');
+    setLoadedKey(dateKey);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [dateKey]);
 
   useEffect(() => {
-    if (!initialized || !puzzle) return;
-    saveState({ dateKey, fingerprint, entries, gameStatus, elapsedSeconds });
-  }, [entries, gameStatus, elapsedSeconds, initialized, dateKey, fingerprint, puzzle]);
+    if (!current || !puzzle) return;
+    saveState({ dateKey, fingerprint, entries, gameStatus, elapsedSeconds, winRecorded });
+  }, [entries, gameStatus, elapsedSeconds, winRecorded, current, dateKey, fingerprint, puzzle]);
 
-  const solvedIds = useMemo(() => {
-    const set = new Set();
-    if (!puzzle) return set;
-    for (const w of puzzle.words) {
-      let solved = true;
-      for (const [r, c, k] of cellsFor(w)) {
-        if (entries[cellKey(r, c)] !== w.answer[k]) { solved = false; break; }
-      }
-      if (solved) set.add(w.id);
-    }
-    return set;
-  }, [puzzle, entries]);
+  const solvedIds = useMemo(() => solvedWordIds(puzzle, entries), [puzzle, entries]);
 
   const won = useMemo(() => !!puzzle && puzzle.words.every((w) => solvedIds.has(w.id)), [puzzle, solvedIds]);
 
@@ -124,11 +107,13 @@ export function useGameState() {
   }, [puzzle, solvedIds]);
 
   useEffect(() => {
-    if (won && gameStatus === 'playing') {
+    if (current && won && gameStatus === 'playing') {
       setGameStatus('won');
       setTimerRunning(false);
     }
-  }, [won, gameStatus]);
+  }, [current, won, gameStatus]);
+
+  const markWinRecorded = useCallback(() => setWinRecorded(true), []);
 
   const setCellLetter = useCallback((r, c, letter) => {
     if (gameStatus !== 'playing') return;
@@ -146,12 +131,10 @@ export function useGameState() {
     });
   }, [gameStatus, solvedCellKeys]);
 
-  const generateShareText = useCallback(() => {
-    if (!puzzle) return '';
-    const mm = String(Math.floor(elapsedSeconds / 60)).padStart(2, '0');
-    const ss = String(elapsedSeconds % 60).padStart(2, '0');
-    return `Quill #${puzzleNumber} ✒️\n⏱ ${mm}:${ss}  •  ${puzzle.size}x${puzzle.size} "${puzzle.category}"`;
-  }, [puzzle, elapsedSeconds, puzzleNumber]);
+  const generateShareText = useCallback(
+    () => buildShareText(puzzle, puzzleNumber, elapsedSeconds),
+    [puzzle, elapsedSeconds, puzzleNumber],
+  );
 
   return {
     puzzle,
@@ -166,5 +149,7 @@ export function useGameState() {
     elapsedSeconds,
     timerRunning,
     generateShareText,
+    winRecorded,
+    markWinRecorded,
   };
 }

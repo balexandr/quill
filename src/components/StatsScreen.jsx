@@ -1,14 +1,12 @@
 import { IconClose } from './Icons';
+import { formatTime } from '../lib/puzzle';
 import styles from './StatsScreen.module.css';
 
-function pad(n) { return String(n).padStart(2, '0'); }
+// Every finished game is a win (there's no way to lose), so a win rate would
+// always read 100%. Average time takes that tile instead.
+export default function StatsScreen({ stats, onClose }) {
+  const avgTime = stats.gamesPlayed > 0 ? Math.round(stats.totalTime / stats.gamesPlayed) : null;
 
-function formatTime(s) {
-  if (s === null || s === undefined) return '--:--';
-  return `${pad(Math.floor(s / 60))}:${pad(s % 60)}`;
-}
-
-export default function StatsScreen({ stats, winPct, onClose }) {
   return (
     <div className={styles.overlay} onClick={onClose}>
       <div className={styles.modal} onClick={(e) => e.stopPropagation()}>
@@ -23,8 +21,8 @@ export default function StatsScreen({ stats, winPct, onClose }) {
             <span className={styles.statLabel}>Played</span>
           </div>
           <div className={styles.statItem}>
-            <span className={styles.statValue}>{winPct}%</span>
-            <span className={styles.statLabel}>Win rate</span>
+            <span className={styles.statValue}>{formatTime(avgTime)}</span>
+            <span className={styles.statLabel}>Avg time</span>
           </div>
           <div className={styles.statItem}>
             <span className={styles.statValue}>{stats.currentStreak}</span>
@@ -40,13 +38,6 @@ export default function StatsScreen({ stats, winPct, onClose }) {
           <div className={styles.timeItem}>
             <span className={styles.timeLabel}>Best time</span>
             <span className={styles.timeValue}>{formatTime(stats.bestTime)}</span>
-          </div>
-          <div className={styles.timeDivider} />
-          <div className={styles.timeItem}>
-            <span className={styles.timeLabel}>Avg time</span>
-            <span className={styles.timeValue}>
-              {stats.gamesPlayed > 0 ? formatTime(Math.round(stats.totalTime / stats.gamesPlayed)) : '--:--'}
-            </span>
           </div>
         </div>
 

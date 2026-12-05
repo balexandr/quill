@@ -102,10 +102,9 @@ export default function LeaderboardPanel({ dateKey, pendingScore, onClose }) {
     submitWith(savedInitials);
   }, [qualifies, savedInitials, submitWith]);
 
-  // Not tied to a score submission — just changes what prefills next
+  // Not tied to a score submission: just changes what prefills next
   // time, so a player who's already on the board (or never qualifies
   // again) still has a way to fix a mistyped set of initials.
-  // Changes the saved initials used for the next win.
   const handleEditSave = (e) => {
     e.preventDefault();
     if (initials.length < 2) return;
@@ -191,7 +190,7 @@ export default function LeaderboardPanel({ dateKey, pendingScore, onClose }) {
             )}
 
             {outcome === 'error' && (
-              <p className={styles.outcomeMissed}>Couldn't save your score — try again in a bit.</p>
+              <p className={styles.outcomeMissed}>Couldn't save your score. Try again in a bit.</p>
             )}
 
             {!board && <p className={styles.loading}>Loading…</p>}
@@ -231,7 +230,7 @@ export default function LeaderboardPanel({ dateKey, pendingScore, onClose }) {
 
             {allTimeBoard?.error && (
               <p className={styles.outcomeMissed}>
-                Couldn't load the all-time board — try again in a bit.
+                Couldn't load the all-time board. Try again in a bit.
                 <br /><span className={styles.errorDetail}>{allTimeBoard.error}</span>
               </p>
             )}

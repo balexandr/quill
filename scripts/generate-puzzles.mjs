@@ -1,13 +1,15 @@
 // Offline puzzle generator for Quill (daily mini crossword).
 //
-// Per day: take the next unused category from themes.json (mini list for
-// Sun-Fri 5x5, big list for Saturday 6x6), pick a black-square pattern, mark
+// Per day: take the next unused category from themes/ (mini-*.txt for
+// Sun-Fri 5x5, big-*.txt for Saturday 6x6), pick a black-square pattern, mark
 // 2-3 slots as theme slots (their options = that theme's answers), then fill
 // the whole grid from fill-words.json by constraint propagation with
 // cross-day cooldowns. Append-only: existing dates in
-// src/data/puzzles.json are never touched.
+// src/data/puzzles.json are never touched (unless --from or --redo).
+// Fill clues are left null; run apply-clues.mjs afterwards.
 //
 //   node scripts/generate-puzzles.mjs --to=2028-03-31 [--dry] [--progress]
+//   --from=DATE  rebuild DATE and later   --redo=DATE,DATE  rebuild those days
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'fs';
 import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';

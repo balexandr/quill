@@ -13,7 +13,6 @@
   --bg-surface: #181818;
   --surface: #1f1f1f;
   --surface-hover: #2a2a2a;
-  --surface-elevated: #303030;
   --text: #f4f2ec;
   --text-secondary: #bdb9ae;
   --text-dim: #7a776f;
@@ -21,24 +20,16 @@
   --accent-hover: #ffdb66;
   --accent-deep: #1f4fbf;
   --accent-subtle: rgba(255, 207, 51, 0.13);
-  --accent-glow: rgba(255, 207, 51, 0.3);
   --on-accent: #111111;
   --correct: #ffcf33;
-  --correct-subtle: rgba(255, 207, 51, 0.12);
-  --wrong: #fb7185;
-  --wrong-subtle: rgba(251, 113, 133, 0.1);
   --border: rgba(244, 242, 236, 0.1);
   --border-hover: rgba(244, 242, 236, 0.22);
   /* the puzzle itself */
   --ink: #111111;
   --paper: #ffffff;
   --paper-highlight: #cfe5ff;
-  --paper-ink-dim: #555555;
   --cursor: #ffcf33;
   --gilt: #ffcf33;
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
-  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
-  --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.6);
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 16px;
@@ -79,30 +70,4 @@ button {
   cursor: pointer;
   border: none;
   outline: none;
-}
-
-@keyframes fadeIn {
-  from { opacity: 0; transform: translateY(8px); }
-  to   { opacity: 1; transform: translateY(0); }
-}
-
-@keyframes slideUp {
-  from { opacity: 0; transform: translateY(30px) scale(0.97); }
-  to   { opacity: 1; transform: translateY(0) scale(1); }
-}
-
-@keyframes fadeInOverlay {
-  from { opacity: 0; }
-  to   { opacity: 1; }
-}
-
-@keyframes pulse {
-  0%, 100% { opacity: 1; }
-  50%       { opacity: 0.5; }
-}
-
-@keyframes cellPop {
-  0%   { transform: scale(1); }
-  40%  { transform: scale(1.06); }
-  100% { transform: scale(1); }
 }

@@ -24,7 +24,8 @@ standard mini crossword. Repo and folder renamed to `quill`.
 - A correct word locks in, same as before.
 - Input: tap a cell, tap again to flip direction. Typing advances, skipping
   filled cells. Backspace goes back. Arrows and Tab move around. The on-screen keyboard stays.
-- Clue bar above the grid shows the active clue. Full Across/Down lists sit below it.
+- Across/Down clue lists sit to the right of the board on every screen size,
+  keyboard underneath. The active clue is highlighted, its crossing clue marked.
 
 ## Daily category
 
@@ -46,8 +47,9 @@ standard mini crossword. Repo and folder renamed to `quill`.
 
 ## Look
 
-- **Name:** Quill. **Accent:** ink indigo `#6366f1` (freed when Mirror was removed),
-  lighter `#a5b4fc`. Dark ink-blue background, warm paper-white cells.
+- **Name:** Quill. **Accent:** pencil yellow `#ffcf33` on a charcoal newsprint
+  background (faint grid), white cells, black blocks, pale blue `#cfe5ff` for the
+  active word.
 - **Logo:** feather quill with nib, unique among NoodleGames icons.
 - Same NoodleGames footer, logo font, share via text, and Share All.
 
@@ -71,22 +73,24 @@ standard mini crossword. Repo and folder renamed to `quill`.
     "size": 5,
     "category": "Things With Keys",
     "words": [
-      { "id": "a1", "answer": "PIANO", "clue": "...", "direction": "across",
+      { "id": "1A", "answer": "PIANO", "clue": "...", "direction": "across",
         "row": 0, "col": 0, "length": 5, "number": 1, "theme": true }
     ]
   }
 }
 ```
 
+`id` is number + A/D. `theme` is only present on theme answers.
 Black squares = cells no word covers. Puzzles before 2026-12-03 are dropped
 (the game only ever shows today).
 
 ## Pipeline
 
 1. `scripts/fill-words.json`: curated common-word fill list (3-7 letters).
-2. `scripts/themes.json`: `mini` (5x5, answers 3-5 letters) and `big` (6x6,
-   answers 3-6 letters) lists. Each: title plus 8-14 candidate theme answers
-   with category clues. The solver picks which answers fit. All titles unique.
+2. `scripts/themes/mini-*.txt` (5x5, answers 3-5 letters) and `big-*.txt`
+   (6x6, answers 3-6 letters). Each block: `# Title` then `ANSWER: clue` lines,
+   5-14 candidates. The solver picks which answers fit. All titles unique.
+   Lint with `scripts/check-themes.mjs`.
 3. `scripts/generate-puzzles.mjs`: per day, picks a block pattern (rules above;
    fill limited to words that already have a clue in fill-clues.txt;
    `--from=DATE` drops DATE and later and rebuilds them), marks 2-3
@@ -94,7 +98,8 @@ Black squares = cells no word covers. Puzzles before 2026-12-03 are dropped
    then fills everything by constraint propagation + backtracking with cooldowns.
    No word repeats in a grid, and no word inside another (OWL/OWLS). Append-only
    (`--to=`), never rewrites an existing date.
-4. `scripts/fill-clues.json`: clues for every fill word actually used.
+4. `scripts/fill-clues.txt` (`WORD: clue`) + `scripts/apply-clues.mjs`: writes
+   fill clues into the puzzle file (the generator leaves them null).
 5. `scripts/validate.mjs`: grid checked and connected, all words real and in
    the lists, every word has a clue that doesn't contain its answer, categories
    unique, cooldowns held, dates continuous through 2028-03-31.
