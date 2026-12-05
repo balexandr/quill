@@ -103,17 +103,14 @@
   padding: 10px 16px;
   border-radius: var(--radius-lg);
   border: 1px solid var(--border);
-  background:
-    linear-gradient(155deg, rgba(255, 255, 255, 0.03) 0%, transparent 45%),
-    var(--accent-subtle);
+  background: var(--accent-subtle);
   text-align: center;
 }
 
 .categoryLabel {
-  font-size: 0.6rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0;
   color: var(--text-dim);
 }
 
@@ -148,10 +145,9 @@
 }
 
 .timerLabel {
-  font-size: 0.58rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0;
   color: var(--text-dim);
 }
 
