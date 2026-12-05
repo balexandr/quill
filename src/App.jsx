@@ -18,6 +18,7 @@ import { IconCheckmark, IconShare, IconQuill, IconLeaderboard, IconTrophy } from
 import { recordHistory } from './lib/history';
 import { formatTime } from './lib/puzzle';
 import Presence from './components/Presence';
+import { haptic } from './utils/haptics';
 
 // Win sheet waits so the board's solve celebration plays first.
 const WIN_SHEET_DELAY = 900;
@@ -86,6 +87,7 @@ export default function App() {
     recordGame(dateKey, elapsedSeconds);
     recordTodayShare('quill', dateKey, generateShareText());
     recordHistory('quill', 'won', `${toLeaderboardScore(elapsedSeconds).scoreDisplay} · ${puzzle.size}x${puzzle.size}`);
+    haptic('success');
     // Fire-and-forget all-time submission for signed-in players, same as
     // Tandem. The RPC no-ops if it isn't a personal best or top 10.
     getCurrentUser().then((user) => {
