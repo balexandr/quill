@@ -95,3 +95,15 @@
   60%  { background: color-mix(in srgb, var(--gilt) 70%, #fff); }
   100% { background: var(--gilt); }
 }
+
+/* ── Motion: typed letter pops in (span is keyed by letter, so it remounts). ── */
+.letter:not(:empty) { animation: letterPop 0.24s var(--ease-spring) both; }
+
+@keyframes letterPop {
+  from { transform: scale(0.4); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .letter:not(:empty) { animation: none; }
+}

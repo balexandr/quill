@@ -165,7 +165,7 @@ export default function CrosswordGrid({
         <button key={key} type="button" className={cls.join(' ')} onClick={() => handleCellClick(r, c)}
           aria-label={`Row ${r + 1}, column ${c + 1}${letter ? `, ${letter}` : ''}`}>
           {numbers[key] && <span className={styles.num}>{numbers[key]}</span>}
-          <span className={styles.letter}>{letter}</span>
+          <span key={letter} className={styles.letter}>{letter}</span>
         </button>,
       );
     }
@@ -173,7 +173,7 @@ export default function CrosswordGrid({
 
   return (
     <div className={styles.play} style={{ '--n': n }}>
-      <div className={styles.board}>{cells}</div>
+      <div className={styles.board} data-board>{cells}</div>
       {aside && <div className={styles.aside}>{aside}</div>}
       <div className={styles.kb}>
         <Keyboard onKey={typeLetter} onBackspace={doBackspace} disabled={locked} />

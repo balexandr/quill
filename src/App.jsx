@@ -17,6 +17,10 @@ import { getCurrentUser } from './lib/auth';
 import { IconCheckmark, IconShare, IconQuill, IconLeaderboard, IconTrophy } from './components/Icons';
 import { recordHistory } from './lib/history';
 import { formatTime } from './lib/puzzle';
+import Presence from './components/Presence';
+
+// Win sheet waits so the board's solve celebration plays first.
+const WIN_SHEET_DELAY = 900;
 
 // New key for the Quill relaunch (rules changed), so everyone sees How to Play once more.
 const HOW_TO_PLAY_KEY = 'quill-how-to-play-seen';
@@ -262,7 +266,7 @@ export default function App() {
         />
       </main>
 
-      {gameStatus === 'won' && !winDismissed && (
+      <Presence show={gameStatus === 'won' && !winDismissed} delay={WIN_SHEET_DELAY}>{() => (
         <WinScreen
           puzzle={puzzle}
           puzzleNumber={puzzleNumber}
@@ -272,7 +276,7 @@ export default function App() {
           onDismiss={() => setWinDismissed(true)}
           onViewLeaderboard={() => setShowLeaderboard(true)}
         />
-      )}
+      )}</Presence>
 
       {allTimeRank != null && (
         <div className={styles.allTimeToast} role="status">
@@ -281,15 +285,15 @@ export default function App() {
         </div>
       )}
 
-      {showHowToPlay && <HowToPlay onClose={dismissHowToPlay} />}
-      {showStats && <StatsScreen stats={stats} onClose={() => setShowStats(false)} />}
-      {showLeaderboard && (
+      <Presence show={showHowToPlay}>{() => <HowToPlay onClose={dismissHowToPlay} />}</Presence>
+      <Presence show={showStats}>{() => <StatsScreen stats={stats} onClose={() => setShowStats(false)} />}</Presence>
+      <Presence show={showLeaderboard}>{() => (
         <LeaderboardPanel
           dateKey={dateKey}
           pendingScore={gameStatus === 'won' ? toLeaderboardScore(elapsedSeconds) : null}
           onClose={() => setShowLeaderboard(false)}
         />
-      )}
+      )}</Presence>
 
       {footer}
     </div>
