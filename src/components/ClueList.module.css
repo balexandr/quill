@@ -30,6 +30,7 @@
 
 .item {
   width: 100%;
+  min-height: 24px; /* WCAG 2.5.8 target size */
   display: flex;
   align-items: center;
   gap: 6px;
