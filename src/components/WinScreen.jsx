@@ -3,6 +3,7 @@ import { IconClose, IconCheckmark, IconShare, IconTrophy, IconQuill, IconInkDrop
 import { formatTime, msUntilNextEtMidnight } from '../lib/puzzle';
 import styles from './WinScreen.module.css';
 import { withLink } from '../utils/shareLink';
+import PlayNext from './PlayNext';
 
 // Counts down to midnight ET, when the next puzzle unlocks for everyone.
 function getTimeToMidnight() {
@@ -137,6 +138,7 @@ export default function WinScreen({ puzzle, puzzleNumber, elapsedSeconds, genera
           <IconLeaderboard size={16} /> View today's leaderboard
         </button>
 
+        <PlayNext current="quill" />
         <div className={styles.countdown}>
           <span className={styles.countdownLabel}>Next puzzle in</span>
           <span className={styles.countdownTime}>
