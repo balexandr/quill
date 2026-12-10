@@ -1,3 +1,4 @@
+import { withLink } from './shareLink'
 // Cross-game "Share All Completed" support.
 //
 // Every NoodleGames site now lives on its own noodlegames.co subdomain
@@ -106,12 +107,12 @@ export async function shareAllCompleted(dateKey) {
   const text = buildShareAllText(dateKey);
   if (!text) return 'empty';
   if (navigator.share) {
-    try { await navigator.share({ text }); return 'shared'; } catch {}
+    try { await navigator.share({ text: withLink(text) }); return 'shared'; } catch {}
   }
-  try { await navigator.clipboard.writeText(text); }
+  try { await navigator.clipboard.writeText(withLink(text)); }
   catch {
     const ta = document.createElement('textarea');
-    ta.value = text;
+    ta.value = withLink(text);
     ta.style.cssText = 'position:fixed;opacity:0';
     document.body.appendChild(ta);
     ta.select();

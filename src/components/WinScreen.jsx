@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { IconClose, IconCheckmark, IconShare, IconTrophy, IconQuill, IconInkDrop, IconGrid, IconLeaderboard } from './Icons';
 import { formatTime, msUntilNextEtMidnight } from '../lib/puzzle';
 import styles from './WinScreen.module.css';
+import { withLink } from '../utils/shareLink';
 
 // Counts down to midnight ET, when the next puzzle unlocks for everyone.
 function getTimeToMidnight() {
@@ -44,12 +45,12 @@ export default function WinScreen({ puzzle, puzzleNumber, elapsedSeconds, genera
 
   const handleShare = async () => {
     if (navigator.share) {
-      try { await navigator.share({ text: shareText }); return; } catch {}
+      try { await navigator.share({ text: withLink(shareText) }); return; } catch {}
     }
-    try { await navigator.clipboard.writeText(shareText); }
+    try { await navigator.clipboard.writeText(withLink(shareText)); }
     catch {
       const ta = document.createElement('textarea');
-      ta.value = shareText;
+      ta.value = withLink(shareText);
       ta.style.cssText = 'position:fixed;opacity:0';
       document.body.appendChild(ta);
       ta.select();
