@@ -114,7 +114,7 @@ export default function WinScreen({ puzzle, puzzleNumber, elapsedSeconds, genera
           </div>
           <div className={styles.statItem}>
             <span className={styles.statValue}>{stats.maxStreak}</span>
-            <span className={styles.statLabel}>Max streak</span>
+            <span className={styles.statLabel}>Best streak</span>
           </div>
         </div>
 

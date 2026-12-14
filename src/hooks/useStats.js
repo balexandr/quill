@@ -1,4 +1,5 @@
 import { useState, useCallback, useEffect } from 'react';
+import { syncStats, mergeStats } from '../lib/statsSync';
 import { parseStats, applyWin, expireStreak } from '../lib/stats';
 
 // Keeps the old "sprout" prefix on purpose so stats and streaks carry over.
@@ -29,6 +30,21 @@ export function useStats(todayKey) {
       return next;
     });
   }, [todayKey]);
+
+  // Signed in: fold in this game's account history so streaks follow the
+  // player across devices (hub STATS_SYNC_DESIGN.md).
+  useEffect(() => {
+    let live = true;
+    syncStats('quill').then((server) => {
+      if (!live || !server) return;
+      setStats((prev) => {
+        const next = mergeStats(prev, server);
+        if (next !== prev) saveStats(next);
+        return next;
+      });
+    });
+    return () => { live = false; };
+  }, []);
 
   const recordGame = useCallback((dateKey, elapsedSeconds) => {
     setStats((prev) => {
