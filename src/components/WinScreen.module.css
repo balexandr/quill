@@ -202,6 +202,7 @@
 }
 
 .shareButton:hover { background: var(--accent-hover); }
+.backLink { text-decoration: none; }
 .shareButton:active { transform: scale(0.98); }
 
 .copied {

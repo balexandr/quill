@@ -3,6 +3,7 @@ import { IconClose, IconCheckmark, IconShare, IconTrophy, IconQuill, IconInkDrop
 import { formatTime, msUntilNextEtMidnight } from '../lib/puzzle';
 import styles from './WinScreen.module.css';
 import { withLink } from '../utils/shareLink';
+import { cameFromLightbulb, lightbulbReturnUrl } from '../lib/lightbulb';
 import PlayNext from './PlayNext';
 
 // Counts down to midnight ET, when the next puzzle unlocks for everyone.
@@ -24,7 +25,7 @@ function getRating(seconds) {
   return { Icon: IconGrid, label: 'Solved' };
 }
 
-export default function WinScreen({ puzzle, puzzleNumber, elapsedSeconds, generateShareText, stats, onDismiss, onViewLeaderboard }) {
+export default function WinScreen({ puzzle, puzzleNumber, dateKey, elapsedSeconds, generateShareText, stats, onDismiss, onViewLeaderboard }) {
   const [copied, setCopied] = useState(false);
   const [countdown, setCountdown] = useState(getTimeToMidnight());
   const [showContent, setShowContent] = useState(false);
@@ -126,6 +127,15 @@ export default function WinScreen({ puzzle, puzzleNumber, elapsedSeconds, genera
             ))}
           </div>
         </div>
+
+        {cameFromLightbulb() && dateKey && (
+          <a
+            className={`${styles.shareButton} ${styles.backLink}`}
+            href={lightbulbReturnUrl({ date: dateKey, shareText, streak: stats.currentStreak, best: stats.maxStreak })}
+          >
+            Back to Lightbulb
+          </a>
+        )}
 
         <button
           className={`${styles.shareButton} ${copied ? styles.copied : ''}`}

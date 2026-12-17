@@ -274,6 +274,7 @@ export default function App() {
         <WinScreen
           puzzle={puzzle}
           puzzleNumber={puzzleNumber}
+          dateKey={dateKey}
           elapsedSeconds={elapsedSeconds}
           generateShareText={generateShareText}
           stats={stats}
